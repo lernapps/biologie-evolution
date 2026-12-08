@@ -255,3 +255,40 @@ Recherche mit.
   > begründen. Melde je Seite den Anteil der Übungen, die mehr als Wiedergabe verlangen.
 
 - Prüf die Übungen deiner schon gebauten Seiten selbst nach dieser Regel, bevor du weiterbaust, und ersetz triviale.
+
+**5 · 2026-12-08 · 3D-Modelle und neue Tooling-Version (Orchestrator)**
+- **Version:** `@lernapps/tooling` 0.24.1 bringt `@lernapps/app-templates` 0.39.0 und die neuen Prüftexte (Lernende
+  fragen nach trivialen Übungen; neuer Prüftext `subject.md` für den Fachprüfer, ein Sub-Agent in der Rolle einer
+  Fachlehrkraft). Heb deine App mit `npx --no -- lernapps update` darauf (vorher `.epic/` kurz wegschieben, falls es
+  abbricht) und lies danach `AGENTS.md` und die geänderten Skills. Nachtrag 4 bleibt zusätzlich gültig.
+- **3D ist eine Option von `labelled-figure`**, kein eigener Block. Nachtrag 1 und der Abschnitt „3D“ in Abschnitt 5
+  sind damit überholt, soweit sie `model-3d` nennen:
+  ```yaml
+  - type: labelled-figure
+    image: images/zelle.svg        # Poster: Modell von vorn, Marker an den Teilen
+    alt: …
+    caption: …
+    source: …
+    licence: …
+    model: models/zelle.glb
+    labels:
+      - { x: 44, y: 46, node: Zellkern, text: Zellkern }   # node = Name des Teils im Modell
+  ```
+  - Datei `src/models/<name>.glb` (glTF 2.0 binär) und daneben `src/models/<name>.yaml` mit `title`, `source`,
+    `author`, `licence` (alle Pflicht).
+  - In der App: `npm install --save-dev --save-exact three@0.187.0`.
+  - Der Build bricht ab: Marker ohne `node`, `node` fehlt im Modell oder doppelt, Modell unbenutzt oder ohne Nachweis,
+    Nachladen von außen oder Dekoder (Draco, meshopt, KTX2), über 3 MB (Warnung ab 1,5 MB), 150 000 Dreiecke, Texturen
+    über 2048 px.
+  - Ohne JavaScript und vor dem Klick zeigt die Seite das Poster mit Markern und Legende. Der Klick lädt three.js und
+    das Modell. Drehen, Zoomen, Teile ein- und ausblenden.
+  - Übung „Benenne die Teile“: `matching` mit der Abbildung als `material`, `legend: false`, `pairsFrom: material`.
+    Das Modell zeigt nur.
+  - Beispiel: lernapps/app-templates `test/fixtures/explainer-biology`.
+  - Nachtrag 3 gilt auch hier: Prüf zuerst freie Modelle (NIH 3D, Sketchfab nur CC BY/CC BY-SA/CC0,
+    Smithsonian 3D CC0). Fable baut nur, was es nicht gibt. Die Teile brauchen eindeutige Namen (`node`).
+  - 3D nur, wo der Raum der Inhalt ist. Prüf es auf einem schwachen Gerät (Playwright mit CPU-Drosselung); ungeprüft
+    ist der Lauf auf echten Schul-Tablets.
+- **Reihenfolge-Übung** (`ordering+`): kommt nicht in diesem Release. Bleib beim heutigen `ordering` und deinen
+  Markierungen `# ordering+`.
+
