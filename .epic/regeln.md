@@ -83,6 +83,12 @@
 ## 4. Aufgaben und Rückmeldungen
 
 - Jede Seite außer einer Wiederholung hat eine Pflichtübung, wie die Runtime es verlangt.
+- **Keine trivialen Übungen (Mensch, 2026-12-08):** Eine Übung, deren Antwort jedes Kind ohne die Seite weiß, macht
+  die Seite lächerlich (Beispiel: „Was passiert, wenn ich einer Pflanze die Wurzel abschneide?“). Jede Übung verlangt
+  etwas, das die Seite lehrt. Mindestens die Hälfte der Übungen einer Seite verlangt Anwenden, Erklären oder Deuten
+  (Anforderungsbereich II/III): ein neuer Fall, eine Beobachtung oder Messung deuten, eine Vorhersage begründen, einen
+  Fehler in einer Aussage finden, zwei Fälle vergleichen. Falsche Antworten sind Fehlvorstellungen, die Kinder
+  wirklich haben, keine absurden Optionen.
 - **Rückmeldung sagt, warum.** Jede falsche Antwort mit typischem Fehler bekommt einen eigenen Hinweis. Typische
   Fehlvorstellungen der Biologie gehören hinein (z. B. „Pflanzen holen ihre Nahrung aus dem Boden“, „Pflanzen atmen
   nicht“, „Wale sind Fische“).
@@ -199,7 +205,8 @@ Recherche mit.
   `plan done --answer "Orchestrator: …"` ein, damit die Retrospektive sie von menschlichen Antworten trennt.
 - **Prüfen durch Dritte:** Zwei Prüfer startest du selbst, bevor du „Veröffentlichen“ meldest: einer in der Rolle der
   Lernenden (Alter der Welle), einer fachlich (Biologie). Beide über die Musterseite **und** über die ganze App; die
-  meisten Funde liegen zwischen den Seiten. Ihre Funde und deine Änderungen stehen im PR.
+  meisten Funde liegen zwischen den Seiten. Ihre Funde und deine Änderungen stehen im PR. Beide bekommen zusätzlich
+  den Prüfauftrag **„Anspruch der Übungen“** aus Nachtrag 4, wörtlich.
 - **Prüfen über Eigenschaften:** Probier per Skript alle möglichen Antworten jeder Übung durch. Leite falsche Antworten
   aus der richtigen ab; jede muss scheitern. Typische Fehler müssen paarweise unterscheidbar sein.
 - **Geteilte Komponenten:** Nach jeder Änderung alle Kapitel bei 360 und 1280 px ansehen (kleine Playwright-Skripte).
@@ -234,3 +241,17 @@ Recherche mit.
 - CC BY-SA 3.0 und 2.x darfst du übernehmen und bearbeiten. Die Bearbeitung steht dann unter CC BY-SA 4.0, wie
   unsere Inhalte. Nenne Urheber, ursprüngliche Lizenz und Bearbeitung im Nachweis.
 - Prüf deine schon gebauten Seiten: Jede selbst gezeichnete Abbildung, für die es eine gute Vorlage gibt, ersetzt du.
+
+**4 · 2026-12-08 · Anspruch der Übungen (Mensch)**
+- Neue Regel in Abschnitt 4: keine trivialen Übungen, mindestens die Hälfte im Anforderungsbereich II/III, falsche
+  Antworten aus echten Fehlvorstellungen.
+- Beide Prüfer (Lernende und Fachprüfer) bekommen diesen Auftrag zusätzlich, wörtlich:
+
+  > Prüf jede Übung der App auf ihren Anspruch. Beantworte für jede: (1) Könnte ein Kind der Klasse <Stufe> sie
+  > richtig lösen, ohne die Seite gelesen zu haben, nur mit Alltagswissen, aus dem Titel oder durch Ausschluss
+  > absurder Optionen? Dann ist sie trivial. (2) Was muss man dafür können: wiedergeben, anwenden, erklären oder deuten?
+  > (3) Sind die falschen Antworten Fehlvorstellungen, die Kinder wirklich haben? Melde jede triviale Übung mit Zitat
+  > und einem Vorschlag, was sie stattdessen fragen könnte: einen neuen Fall, eine Beobachtung deuten, eine Vorhersage
+  > begründen. Melde je Seite den Anteil der Übungen, die mehr als Wiedergabe verlangen.
+
+- Prüf die Übungen deiner schon gebauten Seiten selbst nach dieser Regel, bevor du weiterbaust, und ersetz triviale.
