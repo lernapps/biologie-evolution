@@ -303,3 +303,8 @@ Recherche mit.
 - Grenzen wie in Nachtrag 5; unter 1,5 MB je Modell anstreben. Prüf jedes Modell in vier Drehungen: Jeder Marker sitzt
   in mindestens einer Ansicht sichtbar am richtigen Teil, auch nach dem Drehen ist das Innere erkennbar.
 - #410 wird erst mit 3D veröffentlicht (Skelett, Schulter- und Ellbogengelenk).
+- Ergänzung (aus #407): **Poster und Modell zeigen dieselbe Ansicht.** Der Betrachter setzt jeden Marker im Modell auf
+  den Punkt des Teils, der den Poster-Koordinaten am nächsten liegt. Ein anderes Poster (z. B. ein Längsschnitt)
+  lässt Marker im Modell übereinanderrutschen. Darum: Poster = Rendering der ersten Modell-Ansicht; eine Zeichnung
+  (Schnitt, Schema) steht als eigene Abbildung daneben. Legendentexte kurz (nur der Name des Teils), die Erklärung
+  steht im Text. Bei 360 px prüfen, dass der Knopf „3D-Modell laden“ keine Marker verdeckt.
