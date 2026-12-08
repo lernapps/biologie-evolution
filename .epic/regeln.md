@@ -150,13 +150,16 @@ Recherche mit.
   4,5:1, nicht nur Farbe als Unterschied). Prüf das Ergebnis selbst bei 360 und 1280 px und lass nachbessern.
 - **Lizenz der Zeichnungen:** eigene Werke, CC BY-SA 4.0, Urheber Oliver Jägle. Vorlage aus einem fremden Bild nur,
   wenn dessen Lizenz die Bearbeitung erlaubt; dann wie oben nachweisen.
-- **3D** nur, wo der Raum der Inhalt ist (Bau der Zelle, Herz, Auge, Blüte, DNA-Doppelhelix). Die Runtime lädt keine
-  3D-Bibliothek: Eine Komponente hat höchstens 20 kB gzip und importiert nur `vue` und die Runtime. Darum:
-  1. **bevorzugt vorgerenderte Ansichten:** Der Fable-Agent baut das Modell und rendert daraus Bilder (mehrere
-     Ansichten oder eine Bildfolge, durch die ein Regler dreht). Modell-Quelle mit ins Repo (`assets/3d/`), Bilder
-     nach `src/images/`.
-  2. **live nur als eigene, kleine WebGL-Komponente** ohne Bibliothek, mit Bild für Lesende ohne JavaScript, im
-     Budget. Vorher beim Orchestrator anfragen.
+- **3D** nur, wo der Raum der Inhalt ist (Bau der Zelle, Herz, Auge, Blüte, DNA-Doppelhelix). Die Größe einer
+  3D-Ansicht darf dafür bewusst über dem üblichen Budget liegen (Mensch, 2026-12-08). Die Runtime kann aber noch keine
+  3D-Bibliothek laden: Eine Komponente hat im Build hart höchstens 20 kB gzip und importiert nur `vue` und die
+  Runtime. Ein 3D-Betrachter (glTF, lädt erst auf Klick, wie die SQL-Engine) kommt als Baustein in app-templates; der
+  Orchestrator meldet, wenn er da ist. Bis dahin:
+  1. Der Fable-Agent baut das Modell als **glTF/GLB** (CC BY-SA 4.0) und legt es mit Quelle nach `assets/3d/`, damit
+     es später in den Betrachter kommt.
+  2. Er rendert daraus **vorgerenderte Ansichten** nach `src/images/`: mehrere Ansichten oder eine Bildfolge, durch die
+     ein Regler dreht (Bilder zählen nicht zum Budget der Komponente).
+  3. Melde dem Orchestrator jede Seite, die mit echtem 3D deutlich besser würde, mit Modell und Grund.
   Fremde 3D-Modelle (z. B. NIH 3D, Smithsonian 3D, Sketchfab) nur mit CC0 oder CC BY / CC BY-SA, nachgewiesen wie
   Bilder.
 
