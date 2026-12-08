@@ -58,6 +58,8 @@
 
 ## 3. Prinzipien des Fachs (aus #417)
 
+- **Struktur und Funktion zuerst (Mensch, Nachtrag 7).** Zu jedem Teil erklärt die Seite vollständig und kindgerecht,
+  wie es gebaut ist, wozu es dient und warum es so gebaut ist, bevor eine Frage dazu kommt.
 - **Erst beobachten, dann erklären.** Jedes Kapitel beginnt, wo es geht, mit etwas, das man sehen, messen oder
   ausprobieren kann (virtuelles Mikroskop, Nährstoffnachweis, Puls messen, Keimungsversuch).
 - **Experimente planen die Lernenden mit:** Vermutung, Variable, Kontrolle, Ergebnis. Diese vier Wörter in allen
