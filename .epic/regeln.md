@@ -3,7 +3,7 @@
 > Gilt für jede Session eines Explainers aus diesem Epic. Die Quelle sind die Kommentare in lernapps/apps#417. Diese Datei
 > ist eine Abschrift für Sessions ohne Zugriff auf die Issue-API. Nachträge stehen unten mit Datum. Der Orchestrator
 > meldet jeden Nachtrag einmal an alle laufenden Sessions. Widerspricht eine Regel dem Text deines Issues, gilt diese
-> Liste. Stand: 2026-12-07.
+> Liste. Stand: 2026-12-08.
 
 ## 1. Zuschnitt
 
@@ -104,13 +104,73 @@
   und die Lehrpläne aus der Recherche (`.vibe/research-biologie.md` in lernapps/apps). Weitere Fakten nur aus
   zuverlässigen Quellen (Behörden wie BZgA/BIÖG, RKI, BfN, UBA; Lehrbücher; Fachgesellschaften), mit Link. Fakten
   übernehmen, keine Sätze (Wikipedia ist CC BY-SA).
-- **Bilder:** selbst gezeichnet (SVG), schematisch. Fremde Bilder nur mit freier Lizenz und Nachweis. Keine Fotos von
-  Menschen.
+
+### Bilder: Biologie ist ein Fach des Hinsehens (Mensch, 2026-12-08)
+
+Erkunden heißt hier meist: genau hinsehen. Gute Bilder sind darum Inhalt, nicht Schmuck. Jede Session plant sie in der
+Recherche mit.
+
+- **Recherche der Bilder ist Teil des Checkpoints „Recherche“.** Suche für jede Seite, die ein echtes Objekt zeigt
+  (Präparat unter dem Mikroskop, Tier, Pflanze, Blüte, Organ, Lebensraum), zuerst nach **echtem, gut lizenziertem
+  Material**: Foto, Mikrofoto, historische Tafel. Melde im Checkpoint eine Liste: Seite, Bild, Quelle (Link auf die
+  Seite der Datei), Lizenz, Urheber, warum es didaktisch passt. Was du nicht findest, steht als Lücke darin.
+- **Erlaubte Lizenzen** (verträglich mit CC BY-SA 4.0 der Inhalte): gemeinfrei / Public Domain, CC0, CC BY, CC BY-SA
+  (jede Version). **Nicht erlaubt:** NC (nicht kommerziell), ND (keine Bearbeitung), „frei für Bildung“, „nur mit
+  Genehmigung“, unklare Lizenz, Bilder aus Suchmaschinen ohne Lizenzseite. Prüf die Lizenz auf der Seite der
+  einzelnen Datei, nicht auf der Startseite der Sammlung.
+- **Gute Quellen** (Lizenz je Datei prüfen):
+  - Wikimedia Commons, besonders „Featured“/„Quality images“ und die Kategorien zu Mikroskopie und Arten;
+  - Biodiversity Heritage Library und historische Lehrtafeln (meist gemeinfrei);
+  - Servier Medical Art (CC BY 4.0, Zellen, Organe, Anatomie als Zeichnung);
+  - NIH BioArt und NIAID Visual & Medical Arts (meist gemeinfrei), CDC Public Health Image Library (viele gemeinfrei),
+    Wellcome Collection (viele CC BY);
+  - PhyloPic (Silhouetten von Arten, CC0/CC BY), Bioicons (Lizenz je Icon);
+  - iNaturalist und Pl@ntNet nur Fotos mit CC0, CC BY oder CC BY-SA (viele sind NC: nicht erlaubt);
+  - Fachartikel mit Open Access unter CC BY (z. B. PLOS, eLife) für Mikroskopie und Daten.
+- **Nachweis:** Jedes fremde Bild liegt in `src/images/` mit Quelle, Urheber, Lizenz und Link, wie die Runtime es für
+  die Seite „Medienübersicht“ verlangt. Bearbeitungen (Zuschnitt, Pfeile, Beschriftung) nennst du im Nachweis.
+  Gib dem Bild einen Alternativtext, der sagt, was man darauf sehen soll.
+- **Qualität:** scharf, ausreichend groß (mindestens 1200 px Breite für Fotos), ein klares Motiv, Maßstab bei
+  Mikrofotos (Vergrößerung oder Maßstabsbalken). Als WebP oder JPEG unter etwa 300 kB je Bild.
+- **Keine Fotos von Menschen** (auch nicht von Körperteilen) in #410–#414; dort schematische Zeichnungen.
+  Keine Bilder, die verletzen, ekeln oder ängstigen sollen (Krankheiten, Schlachtung, tote Tiere): sachlich, so viel
+  wie nötig.
+- **Videos** nur als YouTube-Einbindung hinter zwei Klicks, wie die Runtime es anbietet, und nur, wo Bewegung der
+  Inhalt ist (Zellteilung, Wimpern, Verhalten). Dann `fitness.thirdParty: on-click` im Katalog; melde es dem
+  Orchestrator.
+
+### Selbst zeichnen und 3D: mit einem Fable-Agenten
+
+- **Was du selbst zeichnen lässt:** Schemata, Modelle, Prozesse, Kreisläufe, Zoom-Stufen, Körperumriss,
+  Vergleichsbilder, also alles, was ein Foto nicht zeigt oder vereinfachen muss.
+- **Zeichnen, Illustrieren und 3D gibst du einem Agenten mit dem Modell Fable** (Werkzeug `Agent` mit
+  `model: "fable"`). Du zeichnest nicht selbst. Gib ihm einen vollständigen Auftrag: Zweck und Aussage des Bildes,
+  Zielgruppe (Alter), Format (SVG, Größe, viewBox), festgelegte Farben und Formen aus diesen Regeln, Beschriftung über
+  Legende oder Props, kein Text im SVG, freie Fläche für das Lizenz-Abzeichen, Barrierefreiheit (Kontrast mindestens
+  4,5:1, nicht nur Farbe als Unterschied). Prüf das Ergebnis selbst bei 360 und 1280 px und lass nachbessern.
+- **Lizenz der Zeichnungen:** eigene Werke, CC BY-SA 4.0, Urheber Oliver Jägle. Vorlage aus einem fremden Bild nur,
+  wenn dessen Lizenz die Bearbeitung erlaubt; dann wie oben nachweisen.
+- **3D** nur, wo der Raum der Inhalt ist (Bau der Zelle, Herz, Auge, Blüte, DNA-Doppelhelix). Die Runtime lädt keine
+  3D-Bibliothek: Eine Komponente hat höchstens 20 kB gzip und importiert nur `vue` und die Runtime. Darum:
+  1. **bevorzugt vorgerenderte Ansichten:** Der Fable-Agent baut das Modell und rendert daraus Bilder (mehrere
+     Ansichten oder eine Bildfolge, durch die ein Regler dreht). Modell-Quelle mit ins Repo (`assets/3d/`), Bilder
+     nach `src/images/`.
+  2. **live nur als eigene, kleine WebGL-Komponente** ohne Bibliothek, mit Bild für Lesende ohne JavaScript, im
+     Budget. Vorher beim Orchestrator anfragen.
+  Fremde 3D-Modelle (z. B. NIH 3D, Smithsonian 3D, Sketchfab) nur mit CC0 oder CC BY / CC BY-SA, nachgewiesen wie
+  Bilder.
+
+### Allgemein
+
 - **Kein übersetzbarer Text im SVG.** Beschriftung über `labelled-figure` mit Legende oder eine Anzeige-Komponente
   mit Texten als Props. SVG-Beschriftungen messen; unten rechts etwa 35 Einheiten frei für das Lizenz-Abzeichen.
+- Ein Bild, das zur Übung gehört, kommt als `material` in die Frage. Ein Bild verrät keine Lösung.
 
 ## 6. Ablauf, Rechte, Meldungen
 
+- **Session:** Sonnet, Umgebung „lernapps Explainer“ mit Internetzugriff (für Recherche und Bildquellen). Das
+  Setup-Skript dieser Umgebung (Sprachausgabe) schlägt fehl; das brauchst du nicht. Schlag keine Änderung der Umgebung
+  vor, sondern mach weiter.
 - **Werkzeug:** aktuelles `@lernapps/tooling` (Stand 0.23.4) und `@lernapps/app-templates` (Stand 0.38.0).
   `lernapps update` zu Beginn jedes Inkrements; prüf danach die Version von app-templates.
 - **Gerüst:** `npx --yes @lernapps/tooling init <repo-name>` mit **genau dem Repo-Namen** (er wird die id der App und
