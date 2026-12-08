@@ -292,3 +292,14 @@ Recherche mit.
 - **Reihenfolge-Übung** (`ordering+`): kommt nicht in diesem Release. Bleib beim heutigen `ordering` und deinen
   Markierungen `# ordering+`.
 
+
+**6 · 2026-12-08 · BodyParts3D für 3D-Anatomie (Mensch)**
+- Für 3D-Modelle des menschlichen Körpers ist **BodyParts3D** (DBCLS, CC BY-SA 2.1 JP) die erste Quelle, alternativ
+  **Z-Anatomy** (CC BY-SA 4.0, darauf aufgebaut). Jedes Teil hat einen anatomischen Namen; du nimmst nur die Teile,
+  die du brauchst, vereinfachst sie und gibst jedem Marker einen eindeutigen `node`. Bearbeitung unter CC BY-SA 4.0,
+  Nachweis in `src/models/<name>.yaml` mit Quelle, Urheber, ursprünglicher Lizenz und Bearbeitung.
+- Nur Skelett, Gelenke und einzelne Organe (z. B. Herz und Lunge in #411, Auge in #412). Keine Geschlechtsorgane,
+  kein ganzer Körper mit Weichteilen.
+- Grenzen wie in Nachtrag 5; unter 1,5 MB je Modell anstreben. Prüf jedes Modell in vier Drehungen: Jeder Marker sitzt
+  in mindestens einer Ansicht sichtbar am richtigen Teil, auch nach dem Drehen ist das Innere erkennbar.
+- #410 wird erst mit 3D veröffentlicht (Skelett, Schulter- und Ellbogengelenk).
