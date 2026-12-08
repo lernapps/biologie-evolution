@@ -119,6 +119,7 @@ Recherche mit.
   Genehmigung“, unklare Lizenz, Bilder aus Suchmaschinen ohne Lizenzseite. Prüf die Lizenz auf der Seite der
   einzelnen Datei, nicht auf der Startseite der Sammlung.
 - **Gute Quellen** (Lizenz je Datei prüfen):
+  - Klexikon (https://klexikon.zum.de): Texte CC BY-SA 4.0, Bilder mit Lizenz je Dateiseite (Nachtrag 2);
   - Wikimedia Commons, besonders „Featured“/„Quality images“ und die Kategorien zu Mikroskopie und Arten;
   - Biodiversity Heritage Library und historische Lehrtafeln (meist gemeinfrei);
   - Servier Medical Art (CC BY 4.0, Zellen, Organe, Anatomie als Zeichnung);
@@ -203,4 +204,17 @@ Recherche mit.
 
 ## Nachträge
 
-(noch keine)
+**1 · 2026-12-08 · Neue Bausteine in app-templates (Orchestrator)**
+- Es entstehen der Block `model-3d` (3D-Betrachter für GLB, lädt auf Klick, eigenes Budget) und ein Ausbau von
+  `ordering` (Ziehen und Tastatur, Einträge mit Bild, `layout: list | timeline | cycle`, Gruppen `{ group: [ … ] }`,
+  `mistakes` mit falschen Folgen). Bis zur Veröffentlichung: heutiges `ordering`, im Plan „ordering+“ vermerken;
+  3D wie in Abschnitt 5. Der Orchestrator meldet die Version.
+
+**2 · 2026-12-08 · Klexikon als Quelle (Mensch)**
+- Das **Klexikon** (https://klexikon.zum.de) und das MiniKlexikon sind eine gute Quelle für Kinder von 5 bis 15
+  Jahren: Fakten, Sprachniveau und Bilder.
+- **Texte** stehen unter CC BY-SA 4.0, wie unsere Inhalte. Schreib trotzdem eigene Sätze für deine Seite. Übernimmst
+  oder bearbeitest du einen Satz oder Absatz, nenne Artikel, Link und Lizenz in der Medienübersicht bzw. im Nachweis
+  der Seite.
+- **Bilder** haben jedes eine eigene Lizenz: Öffne die Dateiseite (`/wiki/Datei:…`) und prüf sie dort, wie in
+  Abschnitt 5. Die meisten kommen von Wikimedia Commons; nenne dann die Commons-Seite und den Urheber als Quelle.
