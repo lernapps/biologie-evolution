@@ -32,7 +32,24 @@ und ordnen den Menschen auf seinem Ast ein (Issue lernapps/apps#408, Welle 3, Re
 
 ## Notes
 
-<!-- Strand or subject, competencies by chapter (ids), didactic approach, scope, sources and licences, open questions. -->
+**Fach/Strang:** Biologie, Strang `biologie/vielfalt` (Karte: lernapps.net/apps/map/biologie.json, geöffnet). Stufe 9-10, dazu `artbegriff` (7-8).
+
+**Kompetenzen je Kapitel (Ids aus der Karte):**
+1. Darwins Idee: `evolutionstheorie-darwin` (Schritt 1), `angepasstheit-selektion`, `mutation-und-modifikation`
+2. Spuren der Zeit: `fossilien`, `erdzeitalter`
+3. Stammbäume und der Mensch: `stammbaum`, `natuerliches-system`, `evolution-des-menschen`
+4. Neue Arten: `artbegriff` (7-8, steht am Anfang und Ende), `evolutionsfaktoren`, `artbildung`
+Voraussetzungen von außen (Sammel-Wiederholung am Kapitelanfang): `zuechtung`, `angepasstheit-fortbewegung`, `dna-modell`, `meiose`, `fortpflanzung-wirbeltiere`.
+
+**Wiederkehrende Bilder:** (1) Käfer-Simulation, wächst von Kapitel 1 (Selektion) bis 4 (Isolation, Zufall). (2) Zeitleiste der Erdgeschichte als Uhr mit 24 Stunden (Erde 0:00, heute 24:00), wächst zum Stammbaum. Form, Farben, Maßstab: Vorschlag im Checkpoint.
+
+**Übung je Kompetenz:** Simulation vorhersagen und deuten, Daten deuten (Birkenspanner, Darwinfinken), Fehler in Aussagen finden (Lamarck, Leiter), Zeitleiste ordnen und Uhrzeit rechnen, Stammbaum aus Merkmalsmatrix ableiten, Fälle zum Artbegriff bewerten.
+Fehlvorstellungen: „die Giraffe streckt sich“, „das Tier wollte“, Einzelne passen sich an, Evolution hat ein Ziel, „vom Affen“, Leiter, Gegenwartsarten sind Vorfahren, Mutation ist immer schlecht/gezielt.
+
+**Quellen (geöffnet):** .vibe/research/fakten-1-2.md, fakten-3-4.md (je Aussage zwei Quellen, Lücken am Ende der Dateien), bilderliste.md.
+Wichtige Funde: Birkenspanner nach Stand der Forschung darstellen (Mutation im Gen cortex um 1819, Majerus/Cook 2012); Silbermöwe ist keine Ringspezies (Liebers 2004), Grand-Canyon-Hörnchen-Paar nicht belegt; 98,8 % gilt nur für Einzelbasen (ca. 95 % insgesamt); Neandertaleranteil 1-4 %; Homo sapiens ca. 300 000 Jahre (Jebel Irhoud 315 000 ± 34 000); Klexikon-Zahlen teils veraltet; ICS-Tafel 2024/12 für Grenzen. Ungeprüft: Schnabeltiefe-Mittelwerte Darwinfinken (Quelle 403), Cook 2012 im Original, Weismann-Versuch nur eingeschränkt.
+
+**Scope:** Drin: alle 11 Bausteine, Simulation, Zeitleiste, Stammbaum, Menschwerdung als Busch. Draußen: DNA-Bau, Meiose, Gene und Erbgänge (andere Explainer), Züchtung und Steckbriefe (#406). Nur Deutsch. Keine Bilder, die Evolution als Leiter zeigen; Haeckel-Stammbaum weggelassen.
 
 ## Explore
 
@@ -60,11 +77,11 @@ und ordnen den Menschen auf seinem Ast ein (Issue lernapps/apps#408, Welle 3, Re
 - [x] Interview: ask every other topic of "Answers", in order. Leave out only a topic that an answer of the creator
       already covers, and note which answer. A topic nobody answered is asked once before you write an assumption
       with "(guess)".
-- [ ] Load skill `lernapps-content-research` and research as it says. Write under "Notes": the strand or subject, the
+- [x] Load skill `lernapps-content-research` and research as it says. Write under "Notes": the strand or subject, the
       competencies by chapter with their ids, the sources you opened.
-- [ ] Write under "Notes" which competency goes on which page and which pages form a chapter, as "Map the content" of
+- [x] Write under "Notes" which competency goes on which page and which pages form a chapter, as "Map the content" of
       skill `lernapps-explainer-design` says. Per page, name the prerequisites the app does not practise.
-- [ ] Write under "Notes", one line per competency: how learners get there (they derive it, they do not only read it
+- [x] Write under "Notes", one line per competency: how learners get there (they derive it, they do not only read it
       off), and which misconception the feedback catches.
 - [ ] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
       elements", never a silent "1–20"), the languages.
