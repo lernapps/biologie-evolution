@@ -331,3 +331,10 @@ Recherche mit.
   im Text | Übung dazu. Jede leere Zelle ist ein Fund. Beide Prüfer bekommen diese Frage zusätzlich zu ihrem
   Prüftext: „Ist für jedes Teil erklärt, wie Bau und Aufgabe zusammenhängen, vollständig und vor jeder Frage dazu?“
 
+
+**8 · 2026-12-12 · Bilder, wenn Wikimedia drosselt (Orchestrator)**
+- Commons, die Wikipedia-API und Openverse antworten aus der Umgebung oft mit 429 (gemeinsame Proxy-Adresse). Dann:
+  1. **Fotos von Arten: iNaturalist** (erreichbar): `https://api.inaturalist.org/v1/observations?taxon_name=<Art>&photo_license=cc0,cc-by,cc-by-sa&quality_grade=research&per_page=20`; Datei über `photos[].url` mit `large` (1024 px) oder `original` statt `square` auf `inaturalist-open-data.s3.amazonaws.com`. `license_code` → `licence` (SPDX), `attribution` → `author`, Quelle = Beobachtungs-URL. Jedes Foto selbst ansehen.
+  2. **GBIF** (`api.gbif.org/v1/occurrence/search?mediaType=StillImage&…`) als Ausweichquelle, Lizenz je Bild prüfen.
+  3. **Commons** über den Web-Fetch-Agenten (Agent-Werkzeug, Typ `web-fetch`), eine Datei nach der anderen, mit Pausen.
+  4. Erst dann Fable.
