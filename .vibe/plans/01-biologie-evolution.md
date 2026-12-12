@@ -2,7 +2,7 @@
 # Read by the hooks, the review, the evals. Schema: @lernapps/tooling/guidance/plan-front-matter.v1.schema.json
 # Written by `lernapps plan` and the hooks: never change a key or a value by hand.
 archetype: explainer
-phase: explore
+phase: plan
 prePushFailures: 0
 failedChecks: {}
 ---
@@ -83,11 +83,12 @@ Wichtige Funde: Birkenspanner nach Stand der Forschung darstellen (Mutation im G
       skill `lernapps-explainer-design` says. Per page, name the prerequisites the app does not practise.
 - [x] Write under "Notes", one line per competency: how learners get there (they derive it, they do not only read it
       off), and which misconception the feedback catches.
-- [ ] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
+- [x] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
       elements", never a silent "1–20"), the languages.
-- [ ] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
+- [x] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
       approach, the scope, every "(guess)", the sources and what is unchecked, the archetype and its reason. Stop and
       wait. Changes: change them, then ask again.
+      Creator: Orchestrator: Ja, sehr gründlich. Zeitleiste: waagerechter Streifen mit Lupe auf die letzte Stunde und die letzten Sekunden, 24-h-Uhrzeit als Beschriftung; Erdzeitalter in ICS-Farben, Kontrast prüfen, Zeitalter zusätzlich beschriftet. Am Checkpoint Musterseite Datei, Maße, Farben melden. Funde 1-4 richtig: Birkenspanner nach heutigem Stand, Silbermöwe und Hörnchenpaar weglassen, Zahlen mit Spannen und etwa. Bilder: GBIF (FOSSIL_SPECIMEN), iNaturalist (Birkenspanner hell/dunkel getrennt, dann nebeneinander), NIH/Servier für Schemata; Hominiden-Schädel und Dinosaurier GBIF/Museen CC0/CC BY, sonst Fable als Schema (Schädelumrisse), kein Marsch vom Affen zum Menschen. Darwinfinken-Werte ohne geöffnete Quelle keine Zahlen, als Modell im Text kennzeichnen.
 
 ### Answers
 
@@ -113,22 +114,51 @@ Wichtige Funde: Birkenspanner nach Stand der Forschung darstellen (Mutation im G
 
 ### Tasks
 
-- [ ] Map the content as "Map the content" of skill `lernapps-explainer-design` says, and write the result under
+- [x] Map the content as "Map the content" of skill `lernapps-explainer-design` says, and write the result under
       "Content method".
-- [ ] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
-- [ ] Add to "Content method" one line per page, as "Engagement" of skill `lernapps-explainer-design` says: the
+- [x] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
+- [x] Add to "Content method" one line per page, as "Engagement" of skill `lernapps-explainer-design` says: the
       opening task, the change of activity, the reward, the story.
-- [ ] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
+- [x] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
       screen, `npx --no -- lernapps plan add --at pattern "<task>"`. Then the others, one call each:
       `npx --no -- lernapps plan add --at pages "<task>"`. Each task says what it builds and what it shows.
-- [ ] Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
+- [x] Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
       learners see after each. Keep the files in `.vibe/sketches/`.
-- [ ] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
+- [x] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
       plain words (what learners see and do, what the app cannot do). At most 2 questions.
 - [ ] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
       them, then ask again.
 
 ### Content method
+
+**Kapitel und Seiten** (eine Kompetenz, eine Seite; Sammel-Wiederholung am Kapitelanfang, wo Voraussetzungen von außen kommen):
+1. `darwin-idee` · Darwins Idee: `recap` (zuechtung, angepasstheit-fortbewegung, dna-modell) → `darwin` → `selektion` → `mutation-modifikation`
+2. `spuren-der-zeit` · Fossilien und Erdzeitalter: `fossilien` → `erdzeitalter`
+3. `stammbaum-mensch` · Stammbäume und Mensch: `stammbaum` → `natuerliches-system` → `evolution-des-menschen`
+4. `neue-arten` · Wie neue Arten entstehen: `recap` (meiose, fortpflanzung-wirbeltiere) → `artbegriff` → `evolutionsfaktoren` → `artbildung`
+
+**Wiederkehrende Bilder und Komponenten** (warum Komponente: kein Block kann sie zeigen oder prüfen; jede hat eine statische Form, `describe` und höchstens 20 kB gzip):
+- `KaeferSimulation`: Käfer in zwei Farben auf Boden, Vögel fressen auffällige Käfer, Generation für Generation Balken der Farbanteile. Lernende sagen zuerst voraus (Vermutung), lassen laufen, vergleichen. Wächst per Props: K1 Selektion (darwin, selektion), Mutation tritt auf (mutation-modifikation), K4 Zufall in kleiner Population (evolutionsfaktoren), Fluss/Gebirge trennt zwei Teilpopulationen (artbildung). Zeichnung der Käfer im Code, kein Text im SVG.
+- `ErdZeitleiste`: waagerechter Streifen der Erdgeschichte als 24-h-Tag (Erde 0:00, heute 24:00), ICS-Farben der Zeitalter, Zeitalter zusätzlich beschriftet, Lupe auf die letzte Stunde und die letzten Sekunden, Uhrzeit als Beschriftung, Mio. Jahre darunter. Wächst: K2 Zeitalter und Fossilien, K3 Menschenfunde, K4 Artbildungsfälle. Daten in `src/data/erdzeitalter.yaml`, `ereignisse.yaml`.
+- `StammbaumBauen`: Merkmalsmatrix (Tabelle); Lernende setzen, wo ein Merkmal entstand, der Baum entsteht; Äste ohne „höher/niedriger“. Prüft Gruppierung, nicht Zeichnung.
+
+**Seitenaufbau** wie die Muster: Ziel mit Frage, Einstieg (beobachten/vorhersagen), Erklärung mit Bild/Legende/Definition, Merke, Aufgaben (mindestens Hälfte Anwenden/Deuten; mindestens ein Fall, der nicht auf der Seite steht), Ausblick. **Figuren:** Klasse 9b im Naturkundemuseum (Ida, Karim, Lena, Herr Okafor), Fälle als Nachrichten oder Beobachtungen; Namen und Alter einmal im Content-Guide.
+**Struktur und Funktion (Nachtrag 7):** je Teil Bau → Grund → Aufgabe: Tarnfarbe, Finkenschnäbel (Form passt zur Nahrung, keine Absicht), homologe Gliedmaßen, Schädelmerkmale (Hinterhauptsloch, Becken). Tabelle `.vibe/research/struktur-funktion.md` je Seite.
+**Übungsmuster:** Vorhersage begründen (Simulation), Daten deuten (Tabellen/Balken), Fehler in einer Aussage finden, Zuordnen, Ordnen auf der Zeitleiste, Zahlaufgabe Uhrzeit mit typischen Fehlwerten (`number`), Merkmalsmatrix → Stammbaum, Fälle bewerten (Maultier, Liger, Hunderassen), am Kapitelende ein Fall mit Urteil (Antibiotikaresistenz: Fakt oder Wertung). Daten in `src/data/`.
+**Bilder:** nach `.vibe/research/bilderliste.md` und Antwort des Orchestrators: GBIF FOSSIL_SPECIMEN, iNaturalist, Servier/NIH, Fable nur für Schädelumrisse und Fossilisationsschema. Kein Leiter-Bild, kein Haeckel-Stammbaum. Birkenspanner nach heutigem Stand, Zahlen mit Spannen und „etwa“; Darwinfinken-Werte nur mit geöffneter Quelle, sonst als Modell gekennzeichnet.
+**Engagement je Seite** (Einstieg / Wechsel / Gewinn / Geschichte):
+- darwin: Käfer vorhersagen, dann laufen lassen / Simulation, Text, Aufgaben / „Ich erkläre, warum die Farbe sich verschiebt“ / Klasse 9b am Museumsmodell.
+- selektion: Birkenspanner-Daten deuten / Bild, Text, Datenaufgabe / Angepasstheit ohne Absicht erklären / Ida bekommt ein Foto.
+- mutation-modifikation: zwei Fälle vergleichen (Löwenzahn, Albino) / Tabelle, Fälle / Vererbt oder nicht entscheiden / Karim fragt.
+- fossilien: Fossil in Schicht datieren / Schema, Aufgaben / Entstehung erklären / Museumsfund.
+- erdzeitalter: Uhrzeit des Landgangs schätzen / Zeitleiste mit Lupe / Zeitleiste füllen / Tagesuhr.
+- stammbaum: Matrix → Baum / Bauen, Lesen / Verwandtschaft begründen / Fotovergleich.
+- natuerliches-system: Fuchs, Wolf, Katze einordnen / Hierarchie-Tabelle / Einordnen / Museumsschild.
+- evolution-des-menschen: Schädelmerkmale vergleichen / Zeitleiste Menschenfunde, Daten / Busch statt Leiter erklären / Lena stellt falsche Frage „vom Affen“.
+- artbegriff: Maultier / Fallbeispiele / Fälle entscheiden / Herr Okafor.
+- evolutionsfaktoren: kleine Population laufen lassen / Simulation Zufall / Faktoren zuordnen / Käfer weiter.
+- artbildung: Fluss trennt Käfer / Simulation mit Isolation, Finken / Entstehung erklären, Artbegriff anwenden / Rückblick.
+**Wie ein späterer Agent ein Kapitel ergänzt:** der Content-Guide `.agents/skills/app-content/SKILL.md` nennt Figuren, Komponenten-Props, Datendateien, Übungsmuster.
 
 <!-- One line each: the patterns and where; the figures and how they are made; the data files; each component, what it
 checks and what it cannot; how a later agent adds a chapter. It becomes the content guide in Code. -->
@@ -154,12 +184,19 @@ page, which a link. -->
       skill `lernapps-explainer` names for this app's content.
 - [ ] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-<!-- tasks: pattern: the one page or screen that is the pattern for the others -->
+- [ ] Musterseite darwin-idee/darwin: Seite Darwins Idee mit Komponente KaeferSimulation (Vorhersage, Lauf, Farbanteile), Erklärung Variation/Überproduktion/Selektion/Fortpflanzungserfolg, Fehlvorstellung Lamarck, Aufgaben; Bild von Darwin; Struktur-Funktion-Tabelle
+<!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
 - [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
 - [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
 - [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
-<!-- tasks: pages: the other pages or screens, after the pattern -->
+- [ ] Komponente ErdZeitleiste mit Daten (erdzeitalter.yaml, ereignisse.yaml): Streifen, ICS-Farben, Lupe, Uhrzeit; Test und nojs; Skizze mit Maßen und Farben für den Checkpoint Musterseite
+- [ ] Kapitel 1 Rest: recap-Seite, selektion (Birkenspanner nach heutigem Stand, Datenaufgaben), mutation-modifikation (Fälle vergleichen), chapter.yaml, Übungen mit Fall
+- [ ] Kapitel 2: fossilien (Entstehung, Datierung, Brückentier Archaeopteryx/Tiktaalik) und erdzeitalter (ErdZeitleiste, Uhrzeitrechnung), Bilder aus GBIF/iNaturalist mit Nachweis
+- [ ] Kapitel 3: stammbaum (Komponente StammbaumBauen, Homologie/Analogie), natuerliches-system, evolution-des-menschen (Fossildaten, Stammbusch, Schädelumrisse per Fable-Agent)
+- [ ] Kapitel 4: recap, artbegriff (Fälle), evolutionsfaktoren (Simulation mit Zufall), artbildung (Simulation mit Trennung, Darwinfinken als Fall); Bewerten am Fall
+- [ ] Glossar, Medienübersicht, Lizenzdateien (LICENSE, LICENSE-CONTENT.md, README), Selbsteinschätzung je Kapitel, Quellen in app.yaml; Struktur-Funktion-Tabelle für alle Seiten
+<!-- tasks: pages (6 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [ ] Run `npx --no -- lernapps check` until it passes.
 - [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.

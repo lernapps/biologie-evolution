@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260" role="img" aria-label="Skizze der Käfer-Simulation: Boden mit Käfern, Balken der Farbanteile je Generation, Regler und Knöpfe">
+<rect width="720" height="260" fill="#fff"/>
+<rect x="10" y="10" width="420" height="150" fill="#c9b99a" stroke="#333"/>
+<circle cx="60" cy="60" r="8" fill="#222"/><circle cx="140" cy="90" r="8" fill="#e8d9b0" stroke="#333"/><circle cx="220" cy="50" r="8" fill="#222"/><circle cx="300" cy="120" r="8" fill="#e8d9b0" stroke="#333"/>
+<text x="440" y="30" font-size="13">Anteil je Generation</text>
+<rect x="440" y="40" width="270" height="20" fill="#222"/><rect x="440" y="70" width="270" height="20" fill="#e8d9b0" stroke="#333"/>
+<text x="10" y="190" font-size="13">[Vermutung wählen] [Generation weiter] [Lauf 10 Generationen] [Zurücksetzen]</text>
+<text x="10" y="220" font-size="12">Skizze: Käfer als einfache Formen, Vögel als Pfeil; Zähler Generation; Text-Alternative unter der Zeichnung</text></svg>
