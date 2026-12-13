@@ -1,0 +1,186 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Angepasstheit durch Selektion
+description: "Erklären, wie Angepasstheiten von Lebewesen durch natürliche Selektion entstehen, am Beispiel des Birkenspanners."
+competencies: [angepasstheit-selektion]
+blocks:
+  - type: section
+    id: ziel
+    title: Was du hier lernst
+    blocks:
+      - type: text
+        text: |
+          Im Museum hängt ein Foto von zwei Faltern, einem hellen und einem dunklen. Ida fragt: „Sind die Käfer vom Modell nur
+          ausgedacht, oder passiert das wirklich?“ Nach dieser Seite kannst du erklären, wie eine **Angepasstheit** durch
+          natürliche Selektion entsteht, und du kannst das an Zahlen aus der Natur zeigen. Eine Angepasstheit ist ein Merkmal,
+          das einem Lebewesen in seiner Umwelt hilft, zu überleben und Nachkommen zu haben, zum Beispiel eine Tarnfarbe oder
+          die Stromlinienform eines Fischs, die du von früher kennst.
+  - type: section
+    id: einstieg
+    title: Zwei Falter auf hellem Untergrund
+    blocks:
+      - type: figure
+        image: images/birkenspanner-paar.jpg
+        alt: "Zwei Fotos nebeneinander. Links ein heller, grau gemusterter Falter auf einem hellen Gitter, er hebt sich kaum ab. Rechts ein schwarzer Falter auf hellem Stoff, er fällt stark auf."
+        caption: "Der Birkenspanner kommt in einer hellen und einer dunklen Form vor. Auf hellem Untergrund fällt die dunkle Form auf. Links die helle Form, rechts die dunkle."
+        source: "iNaturalist, Beobachtung 410814272 (links, https://www.inaturalist.org/observations/410814272) und Beobachtung 30277578 (rechts, https://www.inaturalist.org/observations/30277578); zusammengestellt und verkleinert"
+        author: "Enrico Tomschke (links), amzamz (rechts)"
+        licence: CC-BY-4.0
+      - type: text
+        text: |
+          Der Birkenspanner ist ein Nachtfalter. Am Tag sitzt er still an Baumrinde, und Vögel suchen ihn mit den Augen. Schau dir
+          das Foto an: Welcher Falter würde dir auf hellem Untergrund eher auffallen?
+  - type: section
+    id: erklaerung
+    title: Von der Tarnung zur Angepasstheit
+    blocks:
+      - type: section
+        id: beispiel
+        title: Was in England geschah
+        blocks:
+          - type: text
+            text: |
+              In England waren vor etwa 1800 fast alle Birkenspanner hell. Dunkle gab es kaum. Dann wurden Städte und Fabriken
+              größer. Der Ruß schwärzte die Baumrinden und tötete die hellen Flechten darauf. Um 1895 waren in Manchester etwa
+              98 von 100 Faltern dunkel. Seit sauberere Luft Vorschrift wurde, ab etwa 1962, nimmt der Anteil dunkler Falter wieder ab.
+          - type: table
+            caption: Der Birkenspanner in Manchester
+            header: [Zeit, Rinde, Was überwiegt]
+            rowHeaders: true
+            rows:
+              - ["vor 1800", "hell, mit Flechten", "helle Falter"]
+              - ["um 1895", "rußschwarz", "dunkle Falter, etwa 98 %"]
+              - ["ab etwa 1962", "wieder heller", "dunkle Falter werden seltener"]
+      - type: section
+        id: warum
+        title: "Bau, Grund und Aufgabe der Farbe"
+        blocks:
+          - type: text
+            text: |
+              Die Flügelfarbe ist ein Bau, der eine Aufgabe hat: Sie tarnt. Auf heller Rinde sieht ein Vogel einen hellen Falter
+              schlecht, weil Farbe und Rinde sich gleichen. Darum überleben helle Falter dort öfter und haben mehr Nachkommen.
+              Auf schwarzer Rinde ist es umgekehrt. Beide Farben gab es in der Population schon, beide sind erblich. Ob eine Farbe
+              hilft, hängt vom Untergrund ab. Ein Forschungsteam untersuchte das sechs Jahre lang mit 4 864 Faltern und sah die
+              Vögel selbst beim Fressen. Auffällige Falter hatten einen Überlebensnachteil von etwa 10 %.
+          - type: text
+            text: |
+              So entsteht eine **Angepasstheit** durch natürliche Selektion: Weil sich die Falter unterscheiden, wählt die Umwelt
+              aus, und die Merkmale, die zur Umwelt passen, werden in der Population häufiger. Ein Falter wurde dabei nicht dunkel,
+              weil Ruß ihn anschwärzte. Die dunkle Form war durch eine Veränderung im Erbgut entstanden, die man Mutation nennt,
+              und blieb lange selten. Erst auf der Rinde mit Ruß wurde sie nützlich.
+      - type: definition
+        term: Angepasstheit
+        explanation: Eine Angepasstheit ist ein Merkmal, das einem Lebewesen in seiner Umwelt hilft, zu überleben und Nachkommen zu haben.
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: Eine Angepasstheit entsteht nicht, weil ein Lebewesen sie braucht oder will. Sie entsteht, weil die Umwelt unter vorhandenen Merkmalen auswählt. Ob ein Merkmal nützt, hängt von der Umwelt ab.
+  - type: section
+    id: uebung
+    title: Aufgaben
+    blocks:
+      - type: single-choice
+        id: rueckgang
+        text: Nach 1962 sinkt in Manchester der Anteil der dunklen Birkenspanner, obwohl sich kein einziger Falter verändert hat. Was erklärt das am besten?
+        options:
+          - text: Die dunklen Falter wurden schwächer und starben an der sauberen Luft.
+            correct: false
+            info: Saubere Luft schadet den dunklen Faltern nicht. Es hat sich ihre Tarnung verändert.
+          - text: Die Falter haben sich der saubereren Luft angepasst und wurden wieder heller.
+            correct: false
+            info: Ein einzelner Falter ändert seine Farbe nicht. Der Anteil der hellen Form stieg, nicht ihre Farbe.
+          - text: Die Rinden wurden wieder heller, darum fielen dunkle Falter den Vögeln auf und hatten weniger Nachkommen.
+            correct: true
+            info: Richtig. Dieselbe Auswahl durch Vögel wirkt nun in die andere Richtung.
+          - text: Vögel fressen lieber dunkle Falter, weil sie besser schmecken.
+            correct: false
+            info: Dafür gibt es keinen Beleg. Vögel fressen, was sie sehen, und das hängt vom Untergrund ab.
+        explanation: Wenn der Untergrund sich ändert, ändert sich, welche Farbe auffällt. Der Anteil verschiebt sich über Generationen.
+      - type: single-choice
+        id: zahlen-deuten
+        text: Ein Team setzt auf heller und auf dunkler Rinde je 100 helle und 100 dunkle Falter aus und zählt am nächsten Tag, wie viele nicht gefressen wurden. Was folgt aus den Zahlen?
+        material:
+          - type: table
+            caption: Zahlenbeispiel, erfunden nach dem Muster solcher Versuche
+            header: [Rinde, Helle Falter, Dunkle Falter]
+            rowHeaders: true
+            rows:
+              - ["hell", "62 von 100 übrig", "38 von 100 übrig"]
+              - ["dunkel", "31 von 100 übrig", "59 von 100 übrig"]
+        options:
+          - text: Helle Falter sind besser angepasst als dunkle, weil auf beiden Rinden gleich viele überleben.
+            correct: false
+            info: Auf der dunklen Rinde überleben mehr dunkle Falter. Eine Farbe ist nicht überall besser.
+          - text: Auf heller Rinde überleben die hellen öfter, auf dunkler Rinde die dunklen. Der Vorteil hängt vom Untergrund ab.
+            correct: true
+            info: "Richtig. Das passt zur Tarnung: Die Farbe, die zum Untergrund passt, schützt besser."
+          - text: Die Vögel mögen dunkle Falter lieber, deshalb sind auf hellen Rinden weniger übrig.
+            correct: false
+            info: Auf der dunklen Rinde sind es die hellen Falter, die öfter fehlen. Vögel fressen, was sie sehen.
+          - text: Die Falter haben im Versuch ihre Farbe an die Rinde angepasst.
+            correct: false
+            info: Im Versuch ändert kein Falter seine Farbe. Es überleben nur unterschiedlich viele.
+        explanation: Auf jeder Rinde überleben mehr Falter, deren Farbe zum Untergrund passt. Eine Farbe ist nur in einer bestimmten Umwelt ein Vorteil.
+      - type: number
+        id: anteil-dunkel
+        text: Auf heller Rinde wurden je 100 helle und 100 dunkle Falter ausgesetzt. Wie viel Prozent aller übrig gebliebenen Falter sind dunkel? Auf ganze Prozent gerundet.
+        material:
+          - type: table
+            caption: Zahlenbeispiel, erfunden nach dem Muster solcher Versuche
+            header: [Rinde, Helle Falter, Dunkle Falter]
+            rowHeaders: true
+            rows:
+              - ["hell", "62 von 100 übrig", "38 von 100 übrig"]
+        answer: 38
+        tolerance: 1
+        unit: "%"
+        mistakes:
+          - answer: 62
+            message: "62 % ist der Anteil der hellen Falter an den Übriggebliebenen. Gefragt sind die dunklen."
+          - answer: 50
+            message: "50 % war der Anteil zu Beginn. Weil auf heller Rinde mehr dunkle Falter gefressen wurden, hat er sich verschoben."
+          - answer: 76
+            message: "Du hast die Zahlen der beiden Formen mit dem falschen Ganzen verglichen. Das Ganze sind alle übrig gebliebenen Falter, hier 100."
+        explanation: Es bleiben 62 helle und 38 dunkle Falter, zusammen 100. Der Anteil der dunklen ist 38 von 100, also 38 %. Zu Beginn waren es 50 %.
+      - type: single-choice
+        id: heft-fehler
+        text: In Karims Heft steht, die Birkenspanner seien dunkel geworden, weil der Ruß ihre Flügel geschwärzt habe und sie diese Farbe weitergegeben hätten. Was stimmt daran nicht?
+        options:
+          - text: Ruß kann Falter gar nicht schwärzen, weil Falter nur nachts fliegen.
+            correct: false
+            info: Es geht nicht darum, ob Ruß an Flügeln haftet, sondern darum, dass erworbene Veränderungen nicht vererbt werden.
+          - text: Eine Veränderung durch Ruß wird nicht vererbt. Die dunkle Form war in der Population schon da und wurde häufiger, weil sie auf rußiger Rinde besser getarnt war.
+            correct: true
+            info: Richtig. Selektion macht keine neuen Merkmale, sie sortiert vorhandene.
+          - text: Es gab nie dunkle Birkenspanner, bis die Fabriken kamen.
+            correct: false
+            info: Dunkle Falter gab es schon vor der Industrie, aber nur wenige.
+          - text: Die Vögel haben die hellen Falter entfernt, weil sie das so wollten.
+            correct: false
+            info: Vögel haben kein Ziel. Sie fressen, was sie am besten sehen.
+        explanation: Was ein Lebewesen im Leben erwirbt, steht nicht im Erbgut. Der Anteil einer Form, die schon da ist, ändert sich durch Selektion.
+      - type: single-choice
+        id: stabschrecke
+        text: Eine Stabschrecke sieht aus wie ein dünner Zweig und sitzt tagsüber ruhig an Büschen. Wie entstand diese Angepasstheit?
+        options:
+          - text: Die Vorfahren saßen so lange auf Zweigen, bis ihr Körper die Form eines Zweigs annahm.
+            correct: false
+            info: Eine Form, die sich im Leben ändert, wird nicht vererbt. Das ist der Gedanke von Lamarck.
+          - text: Unter den Vorfahren gab es unterschiedlich zweigähnliche Tiere. Wer Zweigen ähnlicher war, wurde seltener gefressen und hatte mehr Nachkommen.
+            correct: true
+            info: Richtig. Variation, Auswahl durch Feinde und Vererbung erklären die Angepasstheit ohne Absicht.
+          - text: Die Stabschrecke wollte nicht gefressen werden und hat sich deshalb zweigähnlich gemacht.
+            correct: false
+            info: Kein Tier verändert seinen Körper, weil es etwas will.
+          - text: Die Natur hat die Stabschrecke für das Leben auf Büschen geplant.
+            correct: false
+            info: Selektion hat kein Ziel und keinen Plan. Sie wirkt auf Unterschiede, die schon da sind.
+        explanation: Angepasstheiten entstehen durch Variation, natürliche Selektion und Vererbung, nicht durch Wollen oder Plan.
+  - type: section
+    id: ausblick
+    title: Wie es weitergeht
+    blocks:
+      - type: text
+        text: |
+          Herr Okafor sagt: „Ihr habt gesehen, dass die Auswahl nur wirkt, wenn es schon Unterschiede gibt. Woher kommen die
+          Unterschiede?“ Auf der nächsten Seite klärst du, wie ein neues Merkmal entsteht und was davon vererbt wird.
