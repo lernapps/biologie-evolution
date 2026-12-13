@@ -53,6 +53,9 @@ Wichtige Funde: Birkenspanner nach Stand der Forschung darstellen (Mutation im G
 
 **Scope:** Drin: alle 11 Bausteine, Simulation, Zeitleiste, Stammbaum, Menschwerdung als Busch. Draußen: DNA-Bau, Meiose, Gene und Erbgänge (andere Explainer), Züchtung und Steckbriefe (#406). Nur Deutsch. Keine Bilder, die Evolution als Leiter zeigen; Haeckel-Stammbaum weggelassen.
 
+**Ganze-App-Check (Lernende und Fachprüfer, 2026-12-13):** Gefunden und behoben: Stammbaum-Stelle 6 fehlte in der Logik (falsche Rückmeldung bei Federn und Haaren), Dinosaurier auf 230 Mio. Jahre (22:47 Uhr) gesetzt, Mutationsrate „60 bis 70“, Apfelfliege (ab 1864 belegt, Weibchen und Männchen), Vereinfachung der Wirbeltiertabelle benannt (Fische, Vögel als Reptilien, Lungenfische), Bau und Aufgabe der Merkmale (Lungen, Fruchtblase, Hornschuppen, Haare, Federn) vor der Aufgabe ergänzt, Zeitleiste mit drei Markerzeilen und größerer Schrift, Ausblicke korrigiert (Stammbaum, Primaten, Vorfahren), Personen beim ersten Auftritt eingeführt, Rekombination und Population definiert, „500 Käfer“ durch 100 ersetzt. Antwortmuster (richtige Option längste und meist Platz 1 oder 2, absurde Ablenker, Lamarck siebenmal) und triviale Übungen: einem Überarbeitungs-Agenten übergeben.
+Ungeprüft: Tiktaalik- und NHM-Seiten (429 und 504, Wikimedia gedrosselt), Fachurteile der Prüfer teilweise aus Fachwissen, Hirnvolumen-Spannen (Quellen widersprechen sich), Schnabeltiefe-Mittelwerte der Darwinfinken (keine Zahlen verwendet), Anatomie der Schädelzeichnung (Fable, nach Augenmaß), Lizenzseiten der Commons-Bilder (nur Darwin-Foto über Metadaten geprüft), echtes Gerät (Schul-Tablet) für die Simulationen.
+
 ## Explore
 
 <!--
