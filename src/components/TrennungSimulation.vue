@@ -167,6 +167,7 @@ const columns = computed(() => Math.min(10, Math.ceil(Math.sqrt(props.groesse * 
     <p v-if="guess === ''" class="trennung-hint">{{ texte.zuerstVermuten }}</p>
     <p v-if="generation >= maxGenerationen" class="trennung-hint">{{ texte.ende }}</p>
     <p class="trennung-hint">{{ texte.legende }}</p>
+    <p class="trennung-hint">{{ texte.anteilDunkel }}</p>
     <ol class="trennung-history" :aria-label="texte.anteilDunkel">
       <li v-for="(h, g) in history" :key="g">
         <span class="trennung-label">{{ fill(texte.generation, { g }) }}</span>

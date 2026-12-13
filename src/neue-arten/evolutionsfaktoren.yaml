@@ -61,11 +61,11 @@ blocks:
         nojs: |
           Ein Modell mit Käfern in zwei Farben ohne Vögel. In jeder Generation haben zufällig ausgewählte Käfer die Nachkommen. In einer Population
           von 10 Käfern verschiebt sich der Anteil der dunklen Käfer im Mittel um etwa 37 Prozentpunkte in 10 Generationen, bei 50 Käfern
-          um etwa 17 und bei 100 um etwa 13 Prozentpunkte (eigene Modellrechnung). Ein Anteil kann auf 0 % oder 100 % fallen und
+          um etwa 17 und bei 100 um etwa 13 Prozent (eigene Modellrechnung). Ein Anteil kann auf 0 % oder 100 % fallen und
           bleibt dort.
   - type: section
     id: erklaerung
-    title: Fünf Kräfte, die Populationen verändern
+    title: Sechs Kräfte, die Populationen verändern
     blocks:
       - type: section
         id: faktoren
@@ -80,6 +80,7 @@ blocks:
               - ["Rekombination", "Erbanlagen werden neu gemischt"]
               - ["Selektion", "Die Umwelt wählt aus"]
               - ["Gendrift", "Zufall verschiebt Anteile"]
+              - ["Genfluss", "Erbanlagen wandern zwischen Populationen"]
               - ["Isolation", "Kein Austausch von Erbanlagen mehr"]
           - type: text
             text: |
@@ -90,6 +91,9 @@ blocks:
               verlieren. Der Nördliche See-Elefant wurde im 19. Jahrhundert fast ausgerottet, nach manchen Quellen blieben nur etwa 20 Tiere, nach anderen einige Hundert. Heute leben wieder
               weit mehr als 30 000, aber mit wenig Variation. **Genfluss** durch Wanderung gleicht Unterschiede zwischen Populationen aus,
               **Isolation** verhindert das.
+      - type: definition
+        term: Rekombination
+        explanation: Rekombination ist die Neukombination vorhandener Erbanlagen bei der geschlechtlichen Fortpflanzung. Darum sind schon Geschwister verschieden.
       - type: definition
         term: Gendrift
         explanation: Gendrift ist die zufällige Verschiebung der Anteile von Erbanlagen in einer Population, weil manche Lebewesen zufällig mehr Nachkommen haben. Sie wirkt in kleinen Populationen stärker.
@@ -125,7 +129,7 @@ blocks:
         explanation: Selektion wählt nach der Umwelt aus. Gendrift ist Zufall. Genfluss bewegt Erbanlagen, Isolation hält sie getrennt, und Mutation schafft Neues.
       - type: single-choice
         id: drift-daten
-        text: In einer eigenen Modellrechnung ohne Auswahl verschob sich der Anteil einer Käferfarbe nach 10 Generationen bei 10 Käfern im Mittel um etwa 37 Prozentpunkte, bei 50 Käfern um etwa 17 und bei 100 Käfern um etwa 13. Was zeigt das?
+        text: In einer eigenen Modellrechnung ohne Auswahl verschob sich der Anteil einer Käferfarbe nach 10 Generationen bei 10 Käfern im Mittel um etwa 37 Prozent, bei 50 Käfern um etwa 17 und bei 100 Käfern um etwa 13. Was zeigt das?
         options:
           - text: Je kleiner die Population, desto stärker wirkt der Zufall auf die Anteile.
             correct: true

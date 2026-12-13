@@ -9,7 +9,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          Im Naturkundemuseum stellt Herr Okafor der Klasse 9b ein Käfermodell hin. Ida fragt: „Wie kann sich eine ganze
+          Im Naturkundemuseum stellt der Lehrer Herr Okafor der Klasse 9b ein Käfermodell hin. Ida, eine Schülerin der Klasse, fragt: „Wie kann sich eine ganze
           Tierart verändern, wenn kein einziger Käfer etwas will?“ Nach dieser Seite kannst du das mit Darwins Grundgedanken
           erklären: Variation, Überproduktion, natürliche Selektion und Fortpflanzungserfolg.
   - type: section
@@ -120,6 +120,9 @@ blocks:
           - type: definition
             term: Fortpflanzungserfolg
             explanation: Der Fortpflanzungserfolg ist die Zahl der Nachkommen, die ein Lebewesen hinterlässt und die selbst wieder überleben.
+          - type: definition
+            term: Population
+            explanation: Eine Population sind alle Lebewesen einer Art, die in einem Gebiet zusammen leben und sich miteinander fortpflanzen.
           - type: note
             title: Merke
             blocks:

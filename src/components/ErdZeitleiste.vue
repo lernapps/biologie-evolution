@@ -85,7 +85,7 @@ function fill(text: string, values: Record<string, string | number>): string {
         {{ name }}
       </button>
     </div>
-    <svg class="zeit-strip" :viewBox="`0 0 ${W} 205`" role="img" :aria-label="alt">
+    <svg class="zeit-strip" :viewBox="`0 0 ${W} 245`" role="img" :aria-label="alt">
       <g v-for="(row, r) in rows" :key="r">
         <g v-for="band in row" :key="band.era.name">
           <rect

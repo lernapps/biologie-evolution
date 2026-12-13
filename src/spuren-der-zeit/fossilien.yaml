@@ -9,7 +9,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          Im Museum liegt hinter Glas eine Steinplatte mit den Umrissen eines Tieres. Tarik fragt: „Wie kommt ein Tier in einen
+          Im Museum liegt hinter Glas eine Steinplatte mit den Umrissen eines Tieres. Tarik aus der 9b fragt: „Wie kommt ein Tier in einen
           Stein? Und woher weiß man, wie alt es ist?“ Nach dieser Seite kannst du erklären, wie ein **Fossil** entsteht und wie man
           sein Alter bestimmt. Du kannst auch zeigen, warum ein Fund wie der Archaeopteryx die Evolution belegt, und was ein
           Brückentier nicht bedeutet.
@@ -75,7 +75,7 @@ blocks:
           - type: text
             text: |
               Der Archaeopteryx lebte im Oberjura, vor etwa 150 Millionen Jahren, und wurde in den Kalksteinen bei Solnhofen in
-              Bayern gefunden. Er hat Merkmale von Vögeln und von Reptilien. Zu jedem Merkmal gehört ein Schluss:
+              Bayern gefunden. Er hat Merkmale von Vögeln und von Reptilien (Kriechtieren). Der Oberjura ist der späte Abschnitt der Jurazeit. Zu jedem Merkmal gehört ein Schluss:
 
               - **Federn und Flügel:** wie bei Vögeln. Federn schützen vor Kälte und tragen beim Fliegen. Wie gut er fliegen konnte, ist unsicher.
               - **Zähne und ein langer Schwanz mit Wirbeln:** wie bei Reptilien. Heutige Vögel haben keine Zähne und nur einen kurzen Schwanz.

@@ -9,7 +9,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          Im Museum hängt ein langer Streifen an der Wand: die Geschichte der Erde. Lena fragt: „Wann kamen eigentlich die
+          Im Museum hängt ein langer Streifen an der Wand: die Geschichte der Erde. Lena aus der Klasse 9b fragt: „Wann kamen eigentlich die
           Dinosaurier, und wann wir?“ Nach dieser Seite kannst du die Geschichte des Lebens auf einer Zeitleiste der
           Erdzeitalter darstellen. Du kannst auch zeigen, wann Wirbeltiere vom Wasser an Land gingen.
   - type: section
@@ -20,7 +20,7 @@ blocks:
         text: |
           4,54 Milliarden Jahre kann sich niemand vorstellen. Darum drücken wir die Erdgeschichte in einen Tag mit 24 Stunden
           zusammen. Die Erde entsteht um 0:00 Uhr, heute ist 24:00 Uhr. Eine Stunde dieser Uhr sind etwa 189 Millionen
-          Jahre, eine Minute etwa 3,2 Millionen Jahre und eine Sekunde etwa 52 000 Jahre. Der Streifen hat zwei Reihen:
+          Jahre, eine Minute etwa 3,2 Millionen Jahre und eine Sekunde etwa 52 500 Jahre. Der Streifen hat zwei Reihen:
           oben die Ären, die großen Zeitalter, darunter die Perioden, die kleineren Abschnitte. Im Präkambrium heißen die
           Abschnitte Hadaikum, Archaikum und Proterozoikum. Jede Zahl im Kreis steht für ein Ereignis aus der Liste darunter.
           Mit den vier Knöpfen zoomst du näher an Mitternacht heran: Das Ende bleibt immer 24:00 Uhr, nur der Anfang des
@@ -202,4 +202,4 @@ blocks:
       - type: text
         text: |
           Auf der Zeitleiste fehlen noch die Verwandtschaften: Wer ist mit wem näher verwandt? Das zeigt im nächsten Kapitel ein
-          Stammbaum, der aus der Zeitleiste wächst.
+          Stammbaum.

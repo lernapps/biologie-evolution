@@ -16,7 +16,7 @@ blocks:
           die Stromlinienform eines Fischs, die du von früher kennst.
   - type: section
     id: einstieg
-    title: Zwei Falter auf hellem Untergrund
+    title: Zwei Falter, zwei Farben
     blocks:
       - type: figure
         image: images/birkenspanner-paar.jpg

@@ -44,7 +44,7 @@ blocks:
             zuerstVermuten: Wähle zuerst deine Vermutung, dann kannst du das Modell starten.
             ergebnis: "Nach den Generationen sind {west} % der Käfer am Westufer und {ost} % am Ostufer dunkel."
             vermutungRichtig: Deine Vermutung stimmt.
-            vermutungFalsch: Deine Vermutung stimmt nicht ganz. Vergleiche die Ufer und probiere es auch mit der Brücke.
+            vermutungFalsch: Deine Vermutung stimmt nicht. Vergleiche die beiden Ufer genau.
             zaehler: "Generation {generation}: dunkel am Westufer {west} %, am Ostufer {ost} %."
             legende: "Schwarz ist ein dunkler Käfer, beige mit Punkt ein heller. Jedes Ufer hat 50 Käfer. Die Vögel fressen auf jedem Ufer 30 % der auffälligen und 10 % der getarnten Käfer. Mit der Brücke wechseln pro Generation 20 % der Käfer."
             ende: "Nach 15 Generationen endet das Modell. Mit „Neu starten“ beginnt ein neuer Lauf."
@@ -88,7 +88,7 @@ blocks:
 
               Dass Selektion messbar ist, zeigten Forschende auf der Insel Daphne Major. In einer Dürre 1977 starben von etwa 1 200 Mittleren
               Grundfinken über 1 000. Es überlebten vor allem Vögel mit großen Schnäbeln, die auch harte Samen knacken konnten. Die Nachkommen
-              hatten im Mittel einen etwa 3 bis 4 % tieferen Schnabel als die Vögel vor der Dürre. Kein einzelner Vogel hatte seinen Schnabel verändert.
+              hatten im Mittel einen etwa 3 bis 4 % tieferen Schnabel als die Vögel vor der Dürre (die Schnabeltiefe ist die Höhe des Schnabels am Ansatz). Kein einzelner Vogel hatte seinen Schnabel verändert.
       - type: definition
         term: Geografische Isolation
         explanation: Geografische Isolation heißt, dass eine Barriere wie ein Fluss, ein Gebirge oder Meer eine Population in Teile trennt, die keine Erbanlagen mehr austauschen.

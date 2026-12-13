@@ -9,7 +9,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          Im Museum sieht Tarik zwei Tiere im Saal der Pferde: ein Pferd und ein Maultier. „Ist das ein Pferd?“, fragt er. Nach dieser Seite
+          Im Museum sieht Tarik aus der 9b zwei Tiere im Saal der Pferde: ein Pferd und ein Maultier. „Ist das ein Pferd?“, fragt er. Nach dieser Seite
           kannst du mit dem **biologischen Artbegriff** entscheiden, ob zwei Lebewesen zur selben Art gehören. Du kennst die
           Meiose, in der sich die Chromosomen paaren und auf die Keimzellen verteilen, und die Fortpflanzung der Wirbeltiere aus der
           Wiederholung.
@@ -63,7 +63,7 @@ blocks:
             text: |
               Der Begriff passt nur dort, wo sich Lebewesen geschlechtlich fortpflanzen. Bakterien teilen sich einfach, da gibt es keine
               Paarung, die man prüfen könnte. Bei Fossilien lässt sich nicht testen, ob sich zwei Tiere gekreuzt hätten. Dort
-              vergleicht man den Körperbau. Auch in der Natur kreuzen sich manche Arten gelegentlich, zum Beispiel Raben- und Nebelkrähe. Der
+              vergleicht man den Körperbau. Auch in der Natur kreuzen sich manche Arten gelegentlich, zum Beispiel Raben- und Nebelkrähe. Auch Mensch und Neandertaler vermischten sich gelegentlich, darum tragen Menschen außerhalb Afrikas noch etwas Neandertaler-Erbgut. Solche Mischungen zeigen, dass Artgrenzen fließend sein können. Der
               Artbegriff ist darum ein Werkzeug mit Grenzen, kein Naturgesetz.
       - type: definition
         term: Art
@@ -144,7 +144,7 @@ blocks:
         explanation: Der biologische Artbegriff braucht Beobachtungen zur Fortpflanzung. Bei Fossilien sind sie nicht möglich.
   - type: section
     id: ausblick
-    title: Wie es weitergehen soll
+    title: Wie es weitergeht
     blocks:
       - type: text
         text: |

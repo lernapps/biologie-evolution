@@ -82,12 +82,13 @@ export function visibleEvents(events: Event[], level: number): Event[] {
   return events.filter((e) => e.ab <= level && seconds(e.vorMio) >= start).sort((a, b) => b.vorMio - a.vorMio);
 }
 
-/** Which of two rows a marker sits in, so that markers close together do not cover one another. */
+/** Which of three rows a marker sits in, so that markers close together do not cover one another. */
 export function markerRows(xs: number[], gap: number): number[] {
   const rows: number[] = [];
-  const last = [-Infinity, -Infinity];
+  const last = [-Infinity, -Infinity, -Infinity];
   for (const x of xs) {
-    const row = x - (last[0] ?? -Infinity) >= gap ? 0 : x - (last[1] ?? -Infinity) >= gap ? 1 : 0;
+    const free = last.findIndex((l) => x - l >= gap);
+    const row = free >= 0 ? free : last.indexOf(Math.min(...last));
     last[row] = x;
     rows.push(row);
   }

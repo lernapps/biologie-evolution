@@ -76,7 +76,7 @@ test("each zoom level shows its events, the human at the end of every level", ()
 });
 
 test("markers close together go to the second row", () => {
-  expect(markerRows([10, 200, 210, 215], 28)).toEqual([0, 0, 1, 0]);
+  expect(markerRows([10, 200, 210, 215], 28)).toEqual([0, 0, 1, 2]);
 });
 
 test("the text on every colour has a contrast of at least 4,5 to 1", () => {
