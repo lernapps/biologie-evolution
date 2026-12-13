@@ -14,7 +14,7 @@ blocks:
           erklären: Variation, Überproduktion, natürliche Selektion und Fortpflanzungserfolg.
   - type: section
     id: einstieg
-    title: Erst vermuten, dann laufen lassen
+    title: "Das Käfermodell: erst vermuten, dann laufen lassen"
     blocks:
       - type: text
         text: |
@@ -66,53 +66,65 @@ blocks:
     id: erklaerung
     title: Wie die Umwelt auswählt
     blocks:
-      - type: text
-        text: |
-          Charles Darwin beschrieb 1859 in seinem Buch „Über die Entstehung der Arten“, wie das geschieht. Seine Grundgedanken, jeweils mit dem Grund:
-
-          - **Variation:** Die Käfer einer Population sind nicht gleich: Manche sind dunkel, manche hell. Darum hat die
-            Umwelt überhaupt etwas zum Auswählen.
-          - **Überproduktion:** Käfer bekommen viel mehr Nachkommen, als später als erwachsene Käfer leben können.
-            Weil Futter und Platz knapp sind und Feinde fressen, überleben nur manche.
-          - **Natürliche Selektion:** Wer überlebt, ist nicht reiner Zufall. Auf hellem Boden sieht ein Vogel einen
-            dunklen Käfer besser, darum wird er öfter gefressen. Ein heller Käfer ist besser getarnt, weil seine Farbe zum
-            Boden passt.
-          - **Fortpflanzungserfolg:** Wer überlebt und sich fortpflanzt, hat mehr Nachkommen. Die Farbe ist erblich, darum
-            haben die Nachkommen oft die Farbe ihrer Eltern. So wird der Anteil heller Käfer von Generation zu Generation größer.
-      - type: text
-        text: |
-          Dahinter steckt eine Verbindung von Bau und Aufgabe: Die Farbe von Panzer, Fell oder Gefieder ist ein Bau, der eine
-          Aufgabe hat. Passt die Farbe zum Hintergrund, erkennt ein Feind die Umrisse schlecht. Der Käfer ist getarnt, weil
-          Farbe und Boden sich gleichen, darum wird er seltener gefressen. Hebt sich die Farbe ab, ist es umgekehrt.
-      - type: figure
-        image: images/darwin.jpg
-        alt: Schwarz-weiß-Foto von Charles Darwin als älterem Mann mit langem Bart. Er sitzt und schaut zur Seite.
-        caption: Charles Darwin (1809 bis 1882), Foto aus der Zeit um 1855.
-        source: "Wikimedia Commons, Charles Darwin seated crop (Ausschnitt verkleinert), https://commons.wikimedia.org/wiki/File:Charles_Darwin_seated_crop.jpg"
-        author: Maull & Polyblank
-        licence: LicenseRef-PD
-      - type: text
-        text: |
-          Wie bei der Züchtung bekommen nur manche Tiere Nachwuchs. Bei der Selektion wählt aber die Umwelt aus, hier die Vögel.
-          Der Vergleich passt nur zum Teil: Die Umwelt hat kein Ziel und plant nichts. Ein einzelner Käfer wird auch nicht
-          heller, weil er auf hellem Boden lebt. Verändert hat sich nur der Anteil in der Population.
-      - type: definition
-        term: Variation
-        explanation: Variation heißt, dass sich die Lebewesen einer Population in ihren Merkmalen unterscheiden, zum Beispiel in der Farbe.
-      - type: definition
-        term: Überproduktion
-        explanation: Überproduktion heißt, dass mehr Nachkommen entstehen, als in der Umwelt überleben können.
-      - type: definition
-        term: Natürliche Selektion
-        explanation: Natürliche Selektion heißt, dass die Umwelt auswählt. Lebewesen mit passenden Merkmalen überleben öfter und haben mehr Nachkommen.
-      - type: definition
-        term: Fortpflanzungserfolg
-        explanation: Der Fortpflanzungserfolg ist die Zahl der Nachkommen, die ein Lebewesen hinterlässt und die selbst wieder überleben.
-      - type: note
-        title: Merke
+      - type: section
+        id: grundgedanken
+        title: Darwins vier Grundgedanken
         blocks:
           - type: text
-            text: Nicht der einzelne Käfer ändert sich. Weil sich die Käfer unterscheiden und mehr Käfer geboren werden, als überleben, bekommen die besser getarnten mehr Nachkommen. So verschiebt sich der Anteil in der Population.
+            text: |
+              Charles Darwin beschrieb 1859 in seinem Buch „Die Entstehung der Arten“, wie das geschieht. Seine vier Grundgedanken, jeweils mit dem Grund:
+
+              - **Variation:** Die Käfer einer Population sind nicht gleich: Manche sind dunkel, manche hell. Darum hat die
+                Umwelt überhaupt etwas zum Auswählen.
+              - **Überproduktion:** Käfer bekommen viel mehr Nachkommen, als später als erwachsene Käfer leben können.
+                Weil Futter und Platz knapp sind und Feinde fressen, überleben nur manche.
+              - **Natürliche Selektion:** Wer überlebt, ist nicht reiner Zufall. Auf hellem Boden sieht ein Vogel einen
+                dunklen Käfer besser, darum wird er öfter gefressen. Ein heller Käfer ist besser getarnt, weil seine Farbe zum
+                Boden passt.
+              - **Fortpflanzungserfolg:** Wer überlebt und sich fortpflanzt, hat mehr Nachkommen. Die Farbe ist erblich, darum
+                haben die Nachkommen oft die Farbe ihrer Eltern. So wird der Anteil heller Käfer von Generation zu Generation größer.
+          - type: figure
+            image: images/darwin.jpg
+            alt: Schwarz-weiß-Foto von Charles Darwin als älterem Mann mit langem Bart. Er sitzt und schaut zur Seite.
+            caption: Charles Darwin (1809 bis 1882), Foto, vermutlich von 1854.
+            source: "Wikimedia Commons, Charles Darwin seated crop (Ausschnitt verkleinert), https://commons.wikimedia.org/wiki/File:Charles_Darwin_seated_crop.jpg"
+            author: Henry Maull (Maull & Polyblank)
+            licence: LicenseRef-PD
+      - type: section
+        id: tarnung
+        title: "Bau und Aufgabe: warum Tarnung hilft"
+        blocks:
+          - type: text
+            text: |
+              Dahinter steckt eine Verbindung von Bau und Aufgabe: Die Farbe von Panzer, Fell oder Gefieder ist ein Bau, der eine
+              Aufgabe hat. Passt die Farbe zum Hintergrund, erkennt ein Feind die Umrisse schlecht. Der Käfer ist getarnt, weil
+              Farbe und Boden sich gleichen, darum wird er seltener gefressen. Hebt sich die Farbe ab, ist es umgekehrt.
+          - type: text
+            text: |
+              Wie bei der Züchtung bekommen nur manche Tiere Nachwuchs. Bei der Selektion wählt aber die Umwelt aus, hier die Vögel.
+              Der Vergleich passt nur zum Teil: Die Umwelt hat kein Ziel und plant nichts. Ein einzelner Käfer wird auch nicht
+              heller, weil er auf hellem Boden lebt. Verändert hat sich nur der Anteil in der Population.
+      - type: section
+        id: begriffe
+        title: Begriffe und Merksatz
+        blocks:
+          - type: definition
+            term: Variation
+            explanation: Variation heißt, dass sich die Lebewesen einer Population in ihren Merkmalen unterscheiden, zum Beispiel in der Farbe.
+          - type: definition
+            term: Überproduktion
+            explanation: Überproduktion heißt, dass mehr Nachkommen entstehen, als in der Umwelt überleben können.
+          - type: definition
+            term: Natürliche Selektion
+            explanation: Natürliche Selektion heißt, dass die Umwelt auswählt. Lebewesen mit passenden Merkmalen überleben öfter und haben mehr Nachkommen.
+          - type: definition
+            term: Fortpflanzungserfolg
+            explanation: Der Fortpflanzungserfolg ist die Zahl der Nachkommen, die ein Lebewesen hinterlässt und die selbst wieder überleben.
+          - type: note
+            title: Merke
+            blocks:
+              - type: text
+                text: Nicht der einzelne Käfer ändert sich. Weil sich die Käfer unterscheiden und mehr Käfer geboren werden, als überleben, bekommen die besser getarnten mehr Nachkommen. So verschiebt sich der Anteil in der Population.
   - type: section
     id: uebung
     title: Aufgaben
