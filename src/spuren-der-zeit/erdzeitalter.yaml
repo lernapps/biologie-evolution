@@ -43,7 +43,7 @@ blocks:
         nojs: |
           Die Erdgeschichte als ein Tag: Die Erde entsteht um 0:00 Uhr, heute ist 24:00 Uhr. Ereignisse: älteste Lebensspuren
           um 3:55 Uhr, Sauerstoff in der Luft um 11:19 Uhr, Tiktaalik um 22:01 Uhr, Massenaussterben Perm/Trias um 22:40 Uhr,
-          erste Dinosaurier um 22:49 Uhr, Archaeopteryx um 23:12 Uhr, Aussterben der Dinosaurier um 23:39 Uhr und Homo sapiens
+          erste Dinosaurier um 22:47 Uhr, Archaeopteryx um 23:12 Uhr, Aussterben der Dinosaurier um 23:39 Uhr und Homo sapiens
           um 23:59:54 Uhr.
   - type: section
     id: erklaerung
@@ -84,7 +84,9 @@ blocks:
 
               - **Kiemen und Schuppen:** Bau wie bei Fischen, darum konnte er im Wasser atmen und schwimmen.
               - **Hals und flacher Kopf:** Er konnte den Kopf unabhängig vom Körper drehen und im flachen Wasser an der Oberfläche schnappen.
-              - **Rippen und Knochen in den Flossen mit einem Gelenk wie ein Handgelenk:** Er konnte sich auf dem Grund abstützen, weil die Flosse
+              - **Rippen und Lungen:** Die Rippen stützten den Körper, wenn er auf dem Grund lag. Wohl hatte er auch Lungen, darum konnte er Luft an der
+                Oberfläche atmen, wenn das Wasser sauerstoffarm war.
+              - **Knochen in den Flossen mit einem Gelenk wie ein Handgelenk:** Er konnte sich auf dem Grund abstützen, weil die Flosse
                 Knochen hatte, die tragen.
 
               Das heißt nicht, dass Tiktaalik an Land gehen wollte. Tiere mit solchen Merkmalen überlebten im flachen Wasser besser
@@ -100,68 +102,73 @@ blocks:
         title: Merke
         blocks:
           - type: text
-            text: Das Präkambrium ist fast der ganze Tag. Dinosaurier gibt es nur etwa 50 Minuten, und der Mensch kommt in den letzten Sekunden.
+            text: Das Präkambrium ist fast der ganze Tag. Dinosaurier (ohne die Vögel) gibt es gut 50 Minuten, und der Mensch kommt in den letzten Sekunden.
   - type: section
     id: uebung
     title: Aufgaben
     blocks:
       - type: number
         id: dinosaurier-minuten
-        text: "Dinosaurier gibt es seit etwa 225 Millionen Jahren und sie sterben vor 66 Millionen Jahren aus. Eine Minute der Uhr sind etwa 3,2 Millionen Jahre. Wie viele Minuten der Uhr gab es Dinosaurier? Auf ganze Minuten gerundet."
-        answer: 50
+        text: "Die ersten Dinosaurier gibt es vor etwa 235 Millionen Jahren. Vor 66 Millionen Jahren sterben sie bis auf die Vögel aus. Eine Minute der Uhr sind etwa 3,2 Millionen Jahre. Wie viele Minuten der Uhr gab es Dinosaurier? Auf ganze Minuten gerundet."
+        answer: 53
         tolerance: 2
         unit: Minuten
         mistakes:
-          - answer: 159
-            message: "159 sind die Millionen Jahre. Teile sie durch 3,2, um Minuten zu bekommen."
-          - answer: 59
-            message: "59 Minuten ist das ganze Mesozoikum (252 bis 66 Millionen Jahre). Die Dinosaurier entstanden erst etwa 225 Millionen Jahre vor heute."
+          - answer: 169
+            message: "169 sind die Millionen Jahre. Teile sie durch 3,2, um Minuten zu bekommen."
+          - answer: 58
+            message: "58 Minuten ist das ganze Mesozoikum (252 bis 66 Millionen Jahre). Die Dinosaurier entstanden erst später."
           - answer: 21
             message: "21 Minuten ist die Zeit seit dem Aussterben der Dinosaurier bis Mitternacht, nicht ihre Dauer."
-        explanation: Von 225 bis 66 Millionen Jahren vor heute sind es 159 Millionen Jahre. 159 geteilt durch 3,2 ergibt etwa 50 Minuten.
+        explanation: Von 235 bis 66 Millionen Jahren vor heute sind es 169 Millionen Jahre. 169 geteilt durch 3,2 ergibt etwa 53 Minuten.
       - type: single-choice
         id: dinos-mensch
-        text: Karim sagt, die Dinosaurier seien erst kurz vor dem Menschen ausgestorben, etwa eine Stunde vorher. Was zeigt die Zeitleiste?
+        text: Lena sagt, auf der Uhr liegen nur gut 20 Minuten zwischen dem Ende der Dinosaurier und dem Menschen. Also sei das noch gar nicht lange her. Was übersieht sie?
         options:
-          - text: Ja, die Dinosaurier starben gegen 23:00 Uhr aus, und kurz danach kam der Mensch.
+          - text: Dass sich die Dinosaurier länger gehalten haben, als die Uhr zeigt.
             correct: false
-            info: Um 23:00 Uhr starben die Dinosaurier noch nicht aus. Das war erst gegen 23:39 Uhr.
-          - text: Nein, sie starben gegen 23:39 Uhr aus, der Mensch kam um 23:59:54 Uhr. Dazwischen liegen etwa 66 Millionen Jahre.
+            info: Die Uhr zeigt die Zeit maßstabsgetreu. Dinosaurier ohne Vögel sind vor etwa 66 Millionen Jahren ausgestorben.
+          - text: Dass eine Minute auf der Uhr etwa 3,2 Millionen Jahre sind, 20 Minuten also etwa 66 Millionen Jahre.
             correct: true
-            info: Richtig. Auf der Uhr sind das gut 20 Minuten, in Wirklichkeit etwa 66 Millionen Jahre.
-          - text: Nein, die Dinosaurier gab es noch, als der Mensch auftrat. Sie starben erst später aus.
+            info: Richtig. Die Uhr verkürzt stark. Gut 20 Minuten auf der Uhr sind mehr als 60 Millionen Jahre.
+          - text: Dass der Mensch schon vor den Dinosauriern gelebt hat.
             correct: false
-            info: Die Dinosaurier starben vor etwa 66 Millionen Jahren aus. Den Homo sapiens gibt es erst seit etwa 300 000 Jahren.
-          - text: Ja, beide gehören zum Känozoikum, also liegen sie nah beieinander.
+            info: Den Homo sapiens gibt es erst seit etwa 300 000 Jahren, also lange nach den Dinosauriern.
+          - text: Dass die Uhr nur die Zeit der Dinosaurier zeigt und nicht die des Menschen.
             correct: false
-            info: Das Känozoikum dauert seit 66 Millionen Jahren. Es ist viel länger als die Menschheit.
-        explanation: Zwischen dem Ende der Dinosaurier und dem Menschen liegt fast das ganze Känozoikum, auf der Uhr gut 20 Minuten.
-      - type: ordering
-        id: ereignisse-ordnen
-        text: Bringe diese Ereignisse in die Reihenfolge der Uhr, vom frühesten bis zum spätesten.
-        items:
-          - Tiktaalik zwischen Fisch und Landwirbeltier
-          - Massenaussterben an der Grenze Perm/Trias
-          - Archaeopteryx
-          - Aussterben der Dinosaurier
-        explanation: Tiktaalik gegen 22:01 Uhr, das Massenaussterben gegen 22:40 Uhr, Archaeopteryx gegen 23:12 Uhr und das Ende der Dinosaurier gegen 23:39 Uhr.
+            info: Die Uhr zeigt die ganze Erdgeschichte. Der Homo sapiens erscheint um 23:59:54 Uhr.
+        explanation: Zeit auf der Uhr ist stark gestaucht. Eine Minute der Uhr steht für etwa 3,2 Millionen Jahre, 20 Minuten also für etwa 66 Millionen Jahre.
+      - type: number
+        id: kreide-sekunden
+        text: "Die internationale Tafel von 2024 setzt den Beginn der Kreide bei 143 Millionen Jahren vor heute, ältere Schulbücher bei 145. Wie viele Sekunden der Uhr entsprechen diesen 2 Millionen Jahren? Eine Minute der Uhr sind etwa 3,2 Millionen Jahre. Auf ganze Sekunden gerundet."
+        answer: 38
+        tolerance: 2
+        unit: Sekunden
+        mistakes:
+          - answer: 0.6
+            message: "0,6 sind Minuten. Gefragt sind Sekunden: Multipliziere mit 60."
+          - answer: 120
+            message: "120 hast du erhalten, wenn du 2 mit 60 multiplizierst, ohne durch 3,2 zu teilen."
+          - answer: 2
+            message: "2 sind die Millionen Jahre. Auf der Uhr ist das viel weniger, weil eine ganze Minute für 3,2 Millionen Jahre steht."
+        explanation: 2 geteilt durch 3,2 sind etwa 0,63 Minuten, das sind etwa 38 Sekunden. So wenig Unterschied in der Uhr ist der Unterschied der Messwerte.
       - type: single-choice
         id: fossil-devon
-        text: Ein Fossil aus dem Devon hat Schuppen und Kiemen, dazu vier kräftige Gliedmaßen mit Knochen und Zehen. Was kann man daraus schließen?
+        text: Ein Fossil aus dem Devon hat Schuppen, Kiemen und Flossen mit kräftigen Knochen. Es wurde in Schichten eines flachen Gewässers gefunden. Was schließt du daraus?
         options:
-          - text: Es lebte im Wasser oder am Ufer und konnte sich an Land mühsam fortbewegen. Es zeigt Merkmale von Fischen und Landwirbeltieren.
-            correct: true
-            info: Richtig. Gliedmaßen mit Knochen tragen das Körpergewicht, Kiemen und Schuppen gehören zum Wasser.
-          - text: Es lebte nur an Land, weil Beine nur an Land gebraucht werden.
+          - text: Es lebte als reines Landtier, weil Knochen in den Flossen nur zum Laufen dienen.
             correct: false
-            info: Kiemen brauchen Wasser. Kräftige Gliedmaßen können auch im flachen Wasser zum Abstützen dienen.
-          - text: Es ist der direkte Vorfahr aller heutigen Landwirbeltiere.
+            info: Kiemen brauchen Wasser. Knochen in den Flossen können auch zum Abstützen im flachen Wasser dienen.
+          - text: Es ist der direkte Vorfahr aller heutigen Landwirbeltiere und lief schon an Land.
             correct: false
             info: Ein Fund mit Merkmalen zweier Gruppen zeigt, wie ein Übergang aussehen konnte. Ob er der direkte Vorfahr ist, lässt sich so nicht sagen.
-          - text: Es hat sich diese Beine wachsen lassen, um an Land zu gehen.
+          - text: Es lebte im flachen Wasser und konnte sich mit den Flossen auf dem Grund abstützen.
+            correct: true
+            info: Richtig. Kiemen und Schuppen gehören zum Wasser, Knochen in den Flossen tragen Gewicht.
+          - text: Es bekam diese Flossen, weil es an Land gehen wollte.
             correct: false
-            info: Kein Tier lässt sich Beine wachsen, weil es das will. Tiere mit solchen Merkmalen überlebten und hatten mehr Nachkommen.
-        explanation: Bau und Umwelt hängen zusammen. Kiemen verlangen Wasser, tragende Knochen in den Gliedmaßen erlauben das Abstützen.
+            info: Kein Tier bekommt ein Merkmal, weil es etwas will. Tiere mit solchen Merkmalen überlebten und hatten mehr Nachkommen.
+        explanation: Bau und Umwelt hängen zusammen. Kiemen verlangen Wasser, tragende Knochen in den Flossen erlauben das Abstützen.
   - type: section
     id: ausblick
     title: Wie es weitergeht
