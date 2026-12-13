@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+recap: [biologie/zuechtung, biologie/angepasstheit-fortbewegung, biologie/dna-modell]
+blocks:
+  - type: text
+    text: |
+      Kannst du das schon? Dieses Kapitel baut auf drei Dingen auf, die du aus früheren Klassen und aus anderen Apps kennst.
+
+      - **Züchtung.** Ich kann erklären, wie der Mensch aus Wildtieren durch Züchtung Haus- und Nutztiere mit gewünschten Merkmalen gemacht hat. Kurz: Der Mensch lässt nur die Tiere Nachwuchs haben, die ein gewünschtes Merkmal tragen, Generation für Generation.
+      - **Angepasstheit an die Fortbewegung.** Ich kann an Beispielen erklären, wie der Körperbau von Fischen, Vögeln und Säugetieren an die Fortbewegung im Wasser, in der Luft oder an Land angepasst ist. Kurz: Die Stromlinienform eines Fischs senkt den Widerstand im Wasser.
+      - **DNA-Modell.** Ich kann mit einem einfachen DNA-Modell erklären, wie die Erbinformation in der DNA gespeichert ist. Kurz: Die Reihenfolge der Bausteine in der DNA ist die Information, die Eltern an ihre Nachkommen weitergeben.

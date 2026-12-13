@@ -30,6 +30,8 @@ und ordnen den Menschen auf seinem Ast ein (Issue lernapps/apps#408, Welle 3, Re
   Erklärungen und Abbildungen, dazwischen Übungen; die Simulation ist eine Komponente innerhalb einer Seite, kein
   eigenes Spiel (`interactive` passt nicht: 11 Bausteine auf Seiten mit Text).
 
+- `scope` in app.yaml: nein. Grund: keine `open-task`, kein Material des Menschen, dem der Tutor folgen müsste.
+
 ## Notes
 
 **Fach/Strang:** Biologie, Strang `biologie/vielfalt` (Karte: lernapps.net/apps/map/biologie.json, geöffnet). Stufe 9-10, dazu `artbegriff` (7-8).
@@ -180,10 +182,10 @@ page, which a link. -->
       `npx --no -- lernapps create --archetype explainer`.
 - [x] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
       no "FILL IN" left. Commit it before any content.
-- [ ] Load skill `lernapps-explainer`.
-- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
+- [x] Load skill `lernapps-explainer`.
+- [x] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
       skill `lernapps-explainer` names for this app's content.
-- [ ] Decide whether the app needs `scope`, as "`scope`" in
+- [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
 - [ ] Musterseite darwin-idee/darwin: Seite Darwins Idee mit Komponente KaeferSimulation (Vorhersage, Lauf, Farbanteile), Erklärung Variation/Überproduktion/Selektion/Fortpflanzungserfolg, Fehlvorstellung Lamarck, Aufgaben; Bild von Darwin; Struktur-Funktion-Tabelle
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->

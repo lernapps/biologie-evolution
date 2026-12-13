@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Darwins Idee
+summary: |
+  Käfer in zwei Farben, hungrige Vögel und viele Generationen: Daran siehst du, wie Variation und Selektion die
+  Vielfalt verschieben.
+pages: [recap, darwin]

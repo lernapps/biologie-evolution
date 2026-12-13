@@ -1,10 +1,18 @@
 # yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 format: 2
-# The strand of the learning map the app stays in, <subject>/<strand> (e.g. mathematik/stochastik); then each page
-# names its competencies. none: the app is on no strand, and no page names competencies. A unit app across the strands
-# of a subject whose map allows it names subject: <subject> (e.g. franzoesisch) instead of strand.
-strand: none
-title: Platzhalter
-intro: Dieses Kapitel hält den Platz frei, bis der geplante Inhalt da ist.
+strand: biologie/vielfalt
+title: "Evolution: Wie Vielfalt entsteht"
+intro: |
+  Wie ist die Vielfalt der Lebewesen entstanden? Und warum passen Käfer, Finken und Fische so gut zu ihrer Umwelt, ohne
+  dass jemand sie so geplant hat? Die Klasse 9b besucht mit Herrn Okafor das Naturkundemuseum. Du schaust einer Käferpopulation
+  über viele Generationen zu, liest Fossilien und eine Zeitleiste der Erdgeschichte, deutest Stammbäume und fragst,
+  wie aus einer Art zwei werden. Für die Klassen 9 und 10.
 languages: [de]
-chapters: [thema]
+tasks:
+  start: first
+chapters: [darwin-idee]
+sources:
+  - title: "Klexikon, Evolution"
+    url: https://klexikon.zum.de/wiki/Evolution
+  - title: "Klexikon, Charles Darwin"
+    url: https://klexikon.zum.de/wiki/Charles_Darwin

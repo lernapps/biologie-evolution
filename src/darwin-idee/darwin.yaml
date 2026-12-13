@@ -1,0 +1,175 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Variation und Selektion
+description: "Erklären, warum sich die Farben einer Käferpopulation über viele Generationen verschieben."
+competencies: [evolutionstheorie-darwin]
+blocks:
+  - type: section
+    id: ziel
+    title: Was du hier lernst
+    blocks:
+      - type: text
+        text: |
+          Im Naturkundemuseum stellt Herr Okafor der Klasse 9b ein Käfermodell hin. Ida fragt: „Wie kann sich eine ganze
+          Tierart verändern, wenn kein einziger Käfer etwas will?“ Nach dieser Seite kannst du das mit Darwins Grundgedanken
+          erklären: Variation, Überproduktion, natürliche Selektion und Fortpflanzungserfolg.
+  - type: section
+    id: einstieg
+    title: Erst vermuten, dann laufen lassen
+    blocks:
+      - type: text
+        text: |
+          Im Modell leben 100 Käfer auf hellem Sandboden, halb dunkel, halb hell. Die Farbe ist erblich. Vögel fressen Käfer,
+          die sie gut sehen. Was glaubst du: Was geschieht mit dem Anteil der dunklen Käfer über viele Generationen? Wähle
+          eine Vermutung und starte das Modell. „Neu starten“ gibt einen neuen Lauf.
+      - type: vue-component
+        component: KaeferSimulation
+        props:
+          boden: hell
+          voegel: true
+          anteilDunkel: 50
+          groesse: 100
+          maxGenerationen: 15
+          alt: "Ein quadratischer Sandboden. Darauf sitzen 100 Käfer in zehn Reihen, dunkle und helle. Die dunklen sind schwarz, die hellen sind beige mit einem Punkt."
+          texte:
+            frage: "Was geschieht mit dem Anteil der dunklen Käfer?"
+            sinkt: Er sinkt.
+            bleibt: Er bleibt etwa gleich.
+            steigt: Er steigt.
+            weiter: Eine Generation weiter
+            zehn: Zehn Generationen
+            neu: Neu starten
+            generation: "Generation {g}"
+            anteil: Anteil dunkler Käfer je Generation
+            zuerstVermuten: Wähle zuerst deine Vermutung, dann kannst du das Modell starten.
+            ergebnis: "Der Anteil der dunklen Käfer ging von {von} % auf {bis} %."
+            vermutungRichtig: Deine Vermutung stimmt. Warum, erklärt der nächste Abschnitt.
+            vermutungFalsch: Deine Vermutung stimmt nicht. Der nächste Abschnitt erklärt, was im Modell geschieht.
+            dunkel: dunkel
+            hell: hell
+            zaehler: "Generation {generation}: {dunkel} dunkle und {hell} helle Käfer."
+        nojs: |
+          Ein Modell mit 100 Käfern auf hellem Sandboden, halb dunkel, halb hell. Vögel fressen dunkle Käfer öfter als helle,
+          weil sie dunkle auf dem hellen Boden besser sehen. Das Modell rechnet Generation für Generation. In einem Beispiellauf
+          sinkt der Anteil der dunklen Käfer von 50 % in Generation 0 auf etwa 39 % in Generation 5, 18 % in Generation 10
+          und 4 % in Generation 15. Jeder Lauf verläuft ein wenig anders, die Richtung bleibt gleich.
+  - type: section
+    id: erklaerung
+    title: Wie die Umwelt auswählt
+    blocks:
+      - type: text
+        text: |
+          Charles Darwin beschrieb 1859 in einem Buch, wie das geschieht. Seine Grundgedanken, jeweils mit dem Grund:
+
+          - **Variation:** Die Käfer einer Population sind nicht gleich: Manche sind dunkel, manche hell. Darum hat die
+            Umwelt überhaupt etwas zum Auswählen.
+          - **Überproduktion:** Käfer bekommen viel mehr Nachkommen, als später als erwachsene Käfer leben können.
+            Weil Futter und Platz knapp sind und Feinde fressen, überleben nur manche.
+          - **Natürliche Selektion:** Wer überlebt, ist nicht reiner Zufall. Auf hellem Boden sieht ein Vogel einen
+            dunklen Käfer besser, darum wird er öfter gefressen. Ein heller Käfer ist besser getarnt, weil seine Farbe zum
+            Boden passt.
+          - **Fortpflanzungserfolg:** Wer länger lebt, hat im Schnitt mehr Nachkommen. Die Farbe ist erblich, darum
+            haben die Nachkommen oft die Farbe ihrer Eltern. So wird der Anteil heller Käfer von Generation zu Generation größer.
+      - type: figure
+        image: images/darwin.jpg
+        alt: Schwarz-weiß-Foto von Charles Darwin als älterem Mann mit langem Bart. Er sitzt und schaut zur Seite.
+        caption: Charles Darwin (1809 bis 1882), Foto aus der Zeit um 1855 bis 1859. Er veröffentlichte seinen Grundgedanken 1859.
+        source: "Wikimedia Commons, Charles Darwin seated crop (Ausschnitt verkleinert), https://commons.wikimedia.org/wiki/File:Charles_Darwin_seated_crop.jpg"
+        author: Maull & Polyblank
+        licence: LicenseRef-PD
+      - type: text
+        text: |
+          Wie bei der Züchtung bekommen nur manche Tiere Nachwuchs. Bei der Selektion wählt aber die Umwelt aus, hier die Vögel.
+          Der Vergleich passt nur zum Teil: Die Umwelt hat kein Ziel und plant nichts. Ein einzelner Käfer wird auch nicht
+          heller, weil er auf hellem Boden lebt. Verändert hat sich nur der Anteil in der Population.
+      - type: definition
+        term: Variation
+        explanation: Variation heißt, dass sich die Lebewesen einer Population in ihren Merkmalen unterscheiden, zum Beispiel in der Farbe.
+      - type: definition
+        term: Überproduktion
+        explanation: Überproduktion heißt, dass mehr Nachkommen entstehen, als in der Umwelt überleben können.
+      - type: definition
+        term: Natürliche Selektion
+        explanation: Natürliche Selektion heißt, dass die Umwelt auswählt. Lebewesen mit passenden Merkmalen überleben öfter und haben mehr Nachkommen.
+      - type: definition
+        term: Fortpflanzungserfolg
+        explanation: Der Fortpflanzungserfolg ist die Zahl der Nachkommen, die ein Lebewesen hinterlässt und die selbst wieder überleben.
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: Nicht der einzelne Käfer ändert sich. Weil sich die Käfer unterscheiden und mehr Käfer geboren werden, als überleben, bekommen die besser getarnten mehr Nachkommen. So verschiebt sich der Anteil in der Population.
+  - type: section
+    id: uebung
+    title: Aufgaben
+    blocks:
+      - type: single-choice
+        id: lava-maeuse
+        text: Auf einer Insel mit schwarzem Lavagestein leben Mäuse mit hellem und dunklem Fell. Zu Beginn sind 10 % der Mäuse dunkel. Nach vielen Generationen sind es 80 %. Greifvögel jagen die Mäuse. Welche Erklärung passt zu den Daten?
+        options:
+          - text: Jede Maus hat ihr Fell dunkler gemacht, weil sie auf dem Lavagestein unsichtbar sein wollte.
+            correct: false
+            info: Ein einzelnes Tier verändert sein Fell nicht, weil es etwas will. Verändert hat sich der Anteil in der Population.
+          - text: Dunkle Mäuse sind stärker als helle und haben die hellen verdrängt.
+            correct: false
+            info: Stärke spielt hier keine Rolle. Entscheidend ist, wie gut die Greifvögel die Mäuse auf dem Gestein sehen.
+          - text: Die helleren Mäuse fielen den Greifvögeln auf dem dunklen Gestein öfter auf, die dunklen hatten im Schnitt mehr überlebende Junge.
+            correct: true
+            info: Richtig. Das Fell ist erblich, die Jungen sind darum oft so dunkel wie die Eltern, und der Anteil dunkler Mäuse steigt.
+          - text: Auf dem dunklen Gestein wurden alle Mäuse mit der Zeit dunkler, und diese Veränderung wurde vererbt.
+            correct: false
+            info: Eine Veränderung, die ein Tier während seines Lebens erwirbt, wird nicht vererbt. Sonst wären die Eltern der Mäuse schon dunkel gewesen.
+        explanation: Greifvögel wählen auf dem Lavagestein die hellen Mäuse öfter aus, darum haben die dunklen mehr Nachkommen.
+      - type: single-choice
+        id: fehler-finden
+        text: Karim fasst Darwins Gedanken zusammen. Eine seiner vier Aussagen ist falsch. Welche?
+        options:
+          - text: Käfer einer Population sind nicht alle gleich.
+            correct: false
+            info: Das stimmt. Die Unterschiede, die Variation, sind die Grundlage für die Auswahl.
+          - text: Die meisten Nachkommen der Käfer werden nie erwachsen.
+            correct: false
+            info: Das stimmt. Viele fallen Feinden zum Opfer oder finden nicht genug Futter.
+          - text: Ein Käfer wird heller, wenn er lange auf hellem Boden lebt, und gibt das an seine Kinder weiter.
+            correct: true
+            info: Das ist falsch. Was ein Lebewesen im Leben an sich verändert, wird nicht vererbt. Der Anteil heller Käfer steigt, weil helle Käfer öfter überleben.
+          - text: Käfer, die länger leben, haben meist mehr Nachkommen.
+            correct: false
+            info: Das stimmt. Wer länger lebt, hat mehr Gelegenheit, sich fortzupflanzen.
+        explanation: Die Population verändert sich, weil die besser Getarnten mehr Nachkommen haben, nicht weil sich einzelne Käfer verändern.
+      - type: number
+        id: ueberlebende
+        text: "Im Modell sind 50 Käfer dunkel und 50 hell. Auf hellem Boden fressen die Vögel 25 der dunklen und 5 der hellen Käfer. Wie viel Prozent der Überlebenden sind dunkel? Auf ganze Prozent gerundet."
+        answer: 36
+        tolerance: 1
+        unit: "%"
+        mistakes:
+          - answer: 64
+            message: "64 % ist der Anteil der hellen Überlebenden. Gefragt ist der Anteil der dunklen."
+          - answer: 25
+            message: "25 ist die Zahl der überlebenden dunklen Käfer, nicht der Anteil an allen Überlebenden. Teile durch alle Überlebenden, 70."
+          - answer: 50
+            message: "50 % war der Anteil zu Beginn. Die Vögel haben mehr dunkle als helle Käfer gefressen, darum hat er sich verschoben."
+        explanation: Es überleben 25 dunkle und 45 helle Käfer, zusammen 70. Der Anteil der dunklen ist 25 geteilt durch 70, also etwa 36 %.
+      - type: single-choice
+        id: zuechtung-selektion
+        text: Eine Züchterin lässt nur Tauben mit besonders langen Schwanzfedern Nachwuchs haben. In der Natur fressen Greifvögel bevorzugt Tauben mit auffälligen Federn. Was ist bei beiden gleich, was ist verschieden?
+        options:
+          - text: Gleich ist, dass in beiden Fällen nur ein Teil der Tiere Nachkommen hat. Verschieden ist, dass bei der Selektion die Umwelt auswählt und kein Ziel hat.
+            correct: true
+            info: Richtig. Beide Male haben nur manche Tiere Nachwuchs. Ob ein Ziel dahintersteht, unterscheidet sie.
+          - text: Gleich ist, dass sich jedes Tier an die Auswahl anpasst. Verschieden ist, dass die Züchterin das schneller erreicht.
+            correct: false
+            info: Kein einzelnes Tier passt sich an. Es verschiebt sich der Anteil der Merkmale in der Population, bei der Züchtung wie bei der Selektion.
+          - text: Gleich ist, dass die Tauben das Merkmal erst durch die Auswahl bekommen. Verschieden ist die Zahl der Nachkommen.
+            correct: false
+            info: Das Merkmal ist schon vor der Auswahl in der Population da. Die Auswahl macht es nur häufiger oder seltener.
+        explanation: Bei der Züchtung wählt der Mensch mit einem Ziel, bei der Selektion die Umwelt ohne Ziel.
+  - type: section
+    id: ausblick
+    title: Wie es weitergeht
+    blocks:
+      - type: text
+        text: |
+          Im Museum hängt ein Foto von Faltern auf Baumrinde, einmal hell, einmal dunkel. Ida fragt: „Das ist doch dasselbe wie
+          bei den Käfern?“ Auf der nächsten Seite schaust du dir ein echtes Beispiel an und prüfst Zahlen: Was heißt „angepasst“,
+          wenn niemand etwas plant?
