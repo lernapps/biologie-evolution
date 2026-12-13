@@ -194,7 +194,7 @@ page, which a link. -->
 - [x] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
       Creator: Orchestrator: Ja, die anderen Seiten folgen dem Muster. Textmenge nicht kürzen, sondern gliedern (Modell mit eigener Überschrift, Darwins vier Grundgedanken als Liste unter Zwischenüberschrift; über 600 Wörter: Seite teilen). Reiher-Fall als erfundenes Modell ok. Zeitleiste bestätigt (720x150, vier Zoomstufen, zwei Zeilen, ICS-Farben, Beschriftung, Kontrast, Kreide-Satz); letzte Minute bei 360 px lesbar (nummerierte Marker, Liste). Klexikon und UC Berkeley einmal öffnen und gegen die Seite prüfen; Darwin-Foto Lizenz auf der Dateiseite prüfen. Nach der Zeitleiste misst der Fachprüfer die Übungen der ersten zwei Seiten.
-- [ ] Komponente ErdZeitleiste mit Daten (erdzeitalter.yaml, ereignisse.yaml): Streifen, ICS-Farben, Lupe, Uhrzeit; Test und nojs; Skizze mit Maßen und Farben für den Checkpoint Musterseite
+- [x] Komponente ErdZeitleiste mit Daten (erdzeitalter.yaml, ereignisse.yaml): Streifen, ICS-Farben, Lupe, Uhrzeit; Test und nojs; Skizze mit Maßen und Farben für den Checkpoint Musterseite
 - [ ] Kapitel 1 Rest: recap-Seite, selektion (Birkenspanner nach heutigem Stand, Datenaufgaben), mutation-modifikation (Fälle vergleichen), chapter.yaml, Übungen mit Fall
 - [ ] Kapitel 2: fossilien (Entstehung, Datierung, Brückentier Archaeopteryx/Tiktaalik) und erdzeitalter (ErdZeitleiste, Uhrzeitrechnung), Bilder aus GBIF/iNaturalist mit Nachweis
 - [ ] Kapitel 3: stammbaum (Komponente StammbaumBauen, Homologie/Analogie), natuerliches-system, evolution-des-menschen (Fossildaten, Stammbusch, Schädelumrisse per Fable-Agent)
