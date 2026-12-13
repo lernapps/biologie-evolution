@@ -26,9 +26,9 @@ blocks:
         header: [Kreuzung, Nachkommen, Fruchtbar?]
         rowHeaders: true
         rows:
-          - ["Pferdestute × Eselhengst", "Maultier", "Hengste nie, Stuten selten"]
-          - ["Löwenmännchen × Tigerweibchen", "Liger (nur in Menschenhand)", "Männchen nein, Weibchen oft"]
-          - ["Dackel × Schäferhund", "Mischlingshund", "ja"]
+          - ["Pferd × Esel", "Maultier", "meist nein"]
+          - ["Löwe × Tigerin", "Liger", "Männchen nein"]
+          - ["Dackel × Schäferhund", "Mischling", "ja"]
           - ["Wolf × Haushund", "Wolfshund", "ja"]
   - type: section
     id: erklaerung

@@ -73,22 +73,14 @@ blocks:
         blocks:
           - type: table
             caption: Die Evolutionsfaktoren
-            header: [Faktor, Was geschieht, Beispiel]
+            header: [Faktor, Was geschieht]
             rowHeaders: true
             rows:
-              - ["Mutation", "Neue erbliche Variante entsteht, zufällig", "dunkle Form des Birkenspanners"]
-              - [
-                  "Rekombination",
-                  "Vorhandene Erbanlagen werden bei der Fortpflanzung neu gemischt",
-                  "Geschwister sind verschieden",
-                ]
-              - ["Selektion", "Die Umwelt wählt aus, wer mehr Nachkommen hat", "Vögel und Käferfarbe"]
-              - [
-                  "Gendrift",
-                  "Zufall verschiebt die Anteile, besonders in kleinen Populationen",
-                  "dein Modell ohne Vögel",
-                ]
-              - ["Isolation", "Teilpopulationen tauschen keine Erbanlagen mehr aus", "Fluss trennt Käfer"]
+              - ["Mutation", "Neue erbliche Variante, zufällig"]
+              - ["Rekombination", "Erbanlagen werden neu gemischt"]
+              - ["Selektion", "Die Umwelt wählt aus"]
+              - ["Gendrift", "Zufall verschiebt Anteile"]
+              - ["Isolation", "Kein Austausch von Erbanlagen mehr"]
           - type: text
             text: |
               Mutation und Rekombination liefern die **Variation**, an der die anderen Faktoren ansetzen. Die Selektion sortiert sie nach der

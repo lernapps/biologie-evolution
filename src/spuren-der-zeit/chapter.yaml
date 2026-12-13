@@ -3,3 +3,13 @@ title: Spuren der Zeit
 summary: |
   Die Erdgeschichte als ein Tag mit 24 Stunden: Wann erscheinen Fossilien, Erdzeitalter und der Mensch?
 pages: [fossilien, erdzeitalter]
+selfAssessment:
+  pages:
+    - exercises:
+        - /spuren-der-zeit/fossilien/#muschel-qualle
+        - /spuren-der-zeit/fossilien/#kohlenstoff
+        - /spuren-der-zeit/fossilien/#leitfossil
+    - exercises:
+        - /spuren-der-zeit/erdzeitalter/#dinosaurier-minuten
+        - /spuren-der-zeit/erdzeitalter/#dinos-mensch
+        - /spuren-der-zeit/erdzeitalter/#zeitalter-zuordnen

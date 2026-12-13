@@ -4,3 +4,17 @@ summary: |
   Aus Ähnlichkeiten wird Verwandtschaft: Du liest Stammbäume, ordnest Lebewesen im natürlichen System ein und stellst den
   Menschen auf seinen Ast.
 pages: [stammbaum, natuerliches-system, evolution-des-menschen]
+selfAssessment:
+  pages:
+    - exercises:
+        - /stammbaum-mensch/stammbaum/#stammbaum-bauen
+        - /stammbaum-mensch/stammbaum/#stammbaum-bauen
+        - /stammbaum-mensch/stammbaum/#homolog-analog
+    - exercises:
+        - /stammbaum-mensch/natuerliches-system/#fuchs-katze
+        - /stammbaum-mensch/natuerliches-system/#gattung
+        - /stammbaum-mensch/natuerliches-system/#wal-system
+    - exercises:
+        - /stammbaum-mensch/evolution-des-menschen/#vom-affen
+        - /stammbaum-mensch/evolution-des-menschen/#schaedel-neu
+        - /stammbaum-mensch/evolution-des-menschen/#gehirn-zuwachs
