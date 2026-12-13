@@ -82,6 +82,13 @@ blocks:
         id: landgang
         title: "Vom Wasser an Land: Bau, Grund und Aufgabe"
         blocks:
+          - type: figure
+            image: images/tiktaalik-fossil.jpg
+            alt: "Ein dunkelbrauner versteinerter Fisch auf schwarzem Tuch. Links der Rumpf mit Schuppenmustern, rechts ein flacher, breiter Kopf mit zwei Augenhöhlen. Daneben liegt ein Maßstab."
+            caption: "Fossil von Tiktaalik roseae aus dem Spätdevon, mit Maßstab. Der flache Kopf und die Schuppen sind gut zu erkennen."
+            source: "GBIF, Beleg YPM VP 058578, Yale Peabody Museum (Foto verkleinert), https://www.gbif.org/occurrence/2846272301"
+            author: "YPM Vertebrate Paleontology Staff, Yale Peabody Museum"
+            licence: CC0-1.0
           - type: text
             text: |
               Der Übergang vom Wasser an Land dauerte viele Millionen Jahre. Ein Fossil zeigt ihn: Tiktaalik, etwa 375 Millionen
