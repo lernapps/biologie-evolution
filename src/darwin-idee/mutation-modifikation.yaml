@@ -1,0 +1,152 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Mutation und Modifikation
+description: "Unterscheiden, ob ein Merkmal durch eine Mutation (erblich) oder durch die Umwelt (Modifikation, nicht erblich) verändert ist."
+competencies: [mutation-und-modifikation]
+blocks:
+  - type: section
+    id: ziel
+    title: Was du hier lernst
+    blocks:
+      - type: text
+        text: |
+          Herr Okafor fragt die Klasse 9b: „Die Auswahl durch die Umwelt wirkt nur, wenn es Unterschiede gibt. Woher kommen
+          sie?“ Karim meint: „Ein Käfer, der lange in der Sonne liegt, wird eben dunkler.“ Nach dieser Seite kannst du an
+          Beispielen unterscheiden, ob ein Merkmal durch eine **Mutation** (erblich) oder durch die Umwelt, eine
+          **Modifikation** (nicht erblich), verändert ist. Du brauchst dafür das DNA-Modell aus der Wiederholung: Die
+          Erbinformation steckt in der Reihenfolge der Bausteine der DNA.
+  - type: section
+    id: einstieg
+    title: Gleiches Erbgut, verschiedene Pflanzen
+    blocks:
+      - type: text
+        text: |
+          Der Forscher Gaston Bonnier teilte Löwenzahnpflanzen mit demselben Erbgut in zwei Hälften. Eine Hälfte kam ins Tal,
+          die andere ins Gebirge. Nach einiger Zeit sahen die Hälften verschieden aus: Die Talpflanze hatte lange Stängel und
+          große Blätter, die Bergpflanze kurze Stängel, kleine Blätter und eine tief reichende Wurzel. Obwohl das Erbgut gleich
+          war, unterschieden sich die Pflanzen. Was glaubst du: Würden die Samen der Bergpflanze, ins Tal gebracht, kleine oder
+          große Pflanzen ergeben? Merke dir deine Vermutung und lies weiter.
+  - type: section
+    id: erklaerung
+    title: Zwei Wege zu einem neuen Merkmal
+    blocks:
+      - type: section
+        id: modifikation
+        title: Modifikation, die Umwelt formt
+        blocks:
+          - type: text
+            text: |
+              Eine **Modifikation** ist eine Veränderung eines Merkmals durch die Umwelt, bei der das Erbgut gleich bleibt.
+              Die Bergpflanze ist kurz, weil sie im Gebirge wächst, nicht weil ihr Erbgut anders ist. Die Samen der Bergpflanze
+              tragen dasselbe Erbgut und ergeben im Tal wieder größere Pflanzen. Das Erbgut legt nur den Spielraum fest, in dem
+              ein Merkmal sich verändern kann, die **Reaktionsnorm**. Ein Löwenzahn kann kleiner oder größer werden, aber keine Rose.
+              Auch bei dir: Bräune durch Sonne oder Muskeln durch Training sind Modifikationen. Deine Kinder erben sie nicht.
+      - type: section
+        id: mutation
+        title: Mutation, die das Erbgut verändert
+        blocks:
+          - type: text
+            text: |
+              Eine **Mutation** ist eine dauerhafte Veränderung im Erbgut, also in der Reihenfolge der Bausteine der DNA. Sie
+              entsteht zufällig oder durch Strahlung oder bestimmte Chemikalien. Sie ist nicht gezielt: Kein Lebewesen bekommt eine
+              Mutation, weil es sie braucht. Beim Menschen kommen je Kind etwa 64 neue Mutationen dazu, die meisten ohne Folgen.
+              Vererbt wird eine Mutation nur, wenn sie in einer Keimzelle (Eizelle oder Spermium) liegt, weil nur sie zum Kind
+              werden. Eine Mutation in einer Körperzelle, etwa der Haut, bleibt beim Menschen, bei dem sie entstand.
+          - type: text
+            text: |
+              Ob eine Mutation nützt, schadet oder gleichgültig ist, hängt von der Umwelt ab. Die dunkle Form des Birkenspanners
+              entstand durch eine Mutation und war auf rußiger Rinde ein Vorteil, auf heller Rinde ein Nachteil. Mutationen liefern also
+              neue Unterschiede, die natürliche Selektion sortiert sie danach.
+      - type: table
+        caption: Modifikation und Mutation im Vergleich
+        header: [Frage, Modifikation, Mutation]
+        rowHeaders: true
+        rows:
+          - ["Ursache", "die Umwelt", "eine Veränderung im Erbgut"]
+          - ["Erbgut", "bleibt gleich", "ist verändert"]
+          - ["Vererbt", "nein", "ja, wenn sie in einer Keimzelle liegt"]
+      - type: definition
+        term: Modifikation
+        explanation: Eine Modifikation ist eine Veränderung eines Merkmals durch die Umwelt. Das Erbgut bleibt gleich, darum wird sie nicht vererbt.
+      - type: definition
+        term: Mutation
+        explanation: Eine Mutation ist eine dauerhafte Veränderung im Erbgut. Sie ist zufällig und wird vererbt, wenn sie in einer Keimzelle liegt.
+      - type: definition
+        term: Reaktionsnorm
+        explanation: Die Reaktionsnorm ist der Spielraum, den das Erbgut einem Merkmal lässt, wenn die Umwelt es verändert.
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: Die Umwelt verändert Merkmale, aber nicht das Erbgut. Vererbt wird nur, was sich im Erbgut einer Keimzelle ändert.
+  - type: section
+    id: uebung
+    title: Aufgaben
+    blocks:
+      - type: multiple-choice
+        id: mutationen-finden
+        text: Welche Fälle sind Mutationen? Du erkennst sie daran, dass sich das Erbgut verändert und die Veränderung weitergegeben wird.
+        options:
+          - text: Unter dunklen Mäusen wird ein weißes Junges geboren, und auch seine Jungen sind weiß.
+            correct: true
+            info: Richtig. Eine Veränderung im Erbgut, die an die nächste Generation weitergegeben wird, ist eine Mutation.
+          - text: Eine Bergpflanze bleibt klein, ihre Samen wachsen im Tal zu großen Pflanzen.
+            correct: false
+            info: Hier bleibt das Erbgut gleich. Das ist eine Modifikation durch die Umwelt.
+          - text: Eine Läuferin trainiert und bekommt kräftige Beinmuskeln. Ihre Tochter hat normale Muskeln.
+            correct: false
+            info: Training verändert den Körper, nicht das Erbgut. Das Kind erbt die Muskeln nicht.
+          - text: In einer Käferpopulation erscheint plötzlich ein grüner Käfer, und seine Nachkommen sind auch grün.
+            correct: true
+            info: Richtig. Eine neue Farbe, die auch die Nachkommen haben, entstand durch eine Veränderung im Erbgut.
+        explanation: Eine Mutation verändert das Erbgut und kann weitergegeben werden. Was die Umwelt ändert, wird nicht vererbt.
+      - type: single-choice
+        id: ableger
+        text: Von einer Erdbeerpflanze werden zwei Ableger mit demselben Erbgut abgetrennt, einer im Schatten, einer in der Sonne. Der Schattenableger hat große, dünne Blätter, der Sonnenableger kleinere, dickere. Dann wird der Schattenableger in die Sonne gesetzt. Was erwartest du?
+        options:
+          - text: Seine neuen Blätter bleiben groß und dünn, weil die Pflanze das von ihren Eltern geerbt hat.
+            correct: false
+            info: Die Blätter wurden durch den Schatten geformt, nicht durch das Erbgut. Das Erbgut ist ja dasselbe.
+          - text: Seine neuen Blätter werden kleiner und dicker wie beim Sonnenableger, weil das Erbgut gleich ist und die Umwelt das Merkmal prägt.
+            correct: true
+            info: Richtig. Beide Pflanzen haben dasselbe Erbgut. Der Unterschied ist eine Modifikation.
+          - text: Die Pflanze stirbt, weil sich ihr Erbgut an die Sonne anpassen muss.
+            correct: false
+            info: Das Erbgut passt sich nicht an. Die Reaktionsnorm der Pflanze erlaubt beide Blattformen.
+          - text: Die Pflanze bekommt eine Mutation, weil sich ihre Umwelt geändert hat.
+            correct: false
+            info: Mutationen entstehen nicht, weil das Lebewesen sie braucht. Eine neue Umwelt löst keine passende Mutation aus.
+        explanation: Das Erbgut legt fest, wie weit ein Merkmal sich ändern kann. In der Sonne bildet die Pflanze andere Blätter als im Schatten.
+      - type: single-choice
+        id: mutation-urteil
+        text: Ida behauptet, Mutationen seien immer schädlich. Karim sagt, sie träten auf, wenn ein Tier etwas Neues braucht. Welche Aussage über Mutationen stimmt?
+        options:
+          - text: Sie sind zufällig. Ob sie nützen, schaden oder nichts ausmachen, hängt von der Umwelt ab.
+            correct: true
+            info: Richtig. Die dunkle Form des Birkenspanners nützte auf rußiger Rinde und schadete auf heller Rinde.
+          - text: Sie entstehen, damit sich das Lebewesen besser an die Umwelt anpassen kann.
+            correct: false
+            info: Mutationen haben kein Ziel. Sie entstehen zufällig, auch wenn das Lebewesen sie nicht braucht.
+          - text: Sie sind immer schädlich, weil sie die geordnete DNA durcheinanderbringen.
+            correct: false
+            info: Viele Mutationen bleiben ohne Folgen, manche schaden, manche nützen je nach Umwelt.
+          - text: Sie treten nur auf, wenn Strahlung oder Gift auf das Lebewesen wirkt.
+            correct: false
+            info: Mutationen können auch spontan entstehen, wenn beim Kopieren der DNA ein Fehler passiert.
+        explanation: Mutationen sind zufällig und ungerichtet. Die Umwelt entscheidet über ihren Nutzen.
+      - type: ordering
+        id: neue-farbe
+        text: Eine neue Farbe kann sich in einer Population ausbreiten. Bringe die Schritte in die richtige Reihenfolge.
+        items:
+          - Eine Mutation verändert das Erbgut einer Keimzelle.
+          - Ein Nachkomme trägt die neue Eigenschaft.
+          - Die Umwelt entscheidet, ob die Träger öfter überleben.
+          - Über viele Generationen wird die Eigenschaft häufiger oder seltener.
+        explanation: Ohne Mutation in einer Keimzelle erbt niemand das neue Merkmal. Erst dann kann die Umwelt auswählen, und der Anteil verschiebt sich über Generationen.
+  - type: section
+    id: ausblick
+    title: Wie es weitergeht
+    blocks:
+      - type: text
+        text: |
+          Damit kennst du Darwins Gedanken und woher die Unterschiede kommen, auf die die Auswahl wirkt. Im nächsten Kapitel
+          siehst du die Spuren dieser Geschichte im Gestein: Fossilien und die Zeitleiste der Erdgeschichte.
