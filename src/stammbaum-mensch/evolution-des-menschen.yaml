@@ -72,11 +72,11 @@ blocks:
             caption: "Fünf Schädel im Vergleich, in gleichem Maßstab. Die Reihenfolge im Bild ist kein Stammbaum und keine Entwicklungsreihe."
             legend: true
             labels:
-              - { marker: "1", x: 18.2, y: 17.3, text: Homo erectus }
-              - { marker: "2", x: 54.8, y: 17.8, text: Schimpanse }
-              - { marker: "3", x: 83.8, y: 18.2, text: Homo sapiens }
-              - { marker: "4", x: 20.8, y: 67.7, text: Australopithecus afarensis }
-              - { marker: "5", x: 51.2, y: 67.1, text: Neandertaler }
+              - { marker: "1", x: 18.2, y: 15.8, text: Homo erectus }
+              - { marker: "2", x: 54.8, y: 16.2, text: Schimpanse }
+              - { marker: "3", x: 83.8, y: 16.6, text: Homo sapiens }
+              - { marker: "4", x: 20.8, y: 61.8, text: Australopithecus afarensis }
+              - { marker: "5", x: 51.2, y: 61.2, text: Neandertaler }
             source: eigene Zeichnung
             author: Oliver Jägle
             licence: CC-BY-SA-4.0
@@ -158,11 +158,11 @@ blocks:
             caption: Fünf Schädel im Vergleich, in gleichem Maßstab.
             legend: true
             labels:
-              - { marker: "1", x: 18.2, y: 17.3, text: Homo erectus }
-              - { marker: "2", x: 54.8, y: 17.8, text: Schimpanse }
-              - { marker: "3", x: 83.8, y: 18.2, text: Homo sapiens }
-              - { marker: "4", x: 20.8, y: 67.7, text: Australopithecus afarensis }
-              - { marker: "5", x: 51.2, y: 67.1, text: Neandertaler }
+              - { marker: "1", x: 18.2, y: 15.8, text: Homo erectus }
+              - { marker: "2", x: 54.8, y: 16.2, text: Schimpanse }
+              - { marker: "3", x: 83.8, y: 16.6, text: Homo sapiens }
+              - { marker: "4", x: 20.8, y: 61.8, text: Australopithecus afarensis }
+              - { marker: "5", x: 51.2, y: 61.2, text: Neandertaler }
             source: eigene Zeichnung
             author: Oliver Jägle
             licence: CC-BY-SA-4.0

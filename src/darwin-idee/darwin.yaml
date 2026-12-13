@@ -89,7 +89,7 @@ blocks:
             caption: Charles Darwin (1809 bis 1882), Foto, vermutlich von 1854.
             source: "Wikimedia Commons, Charles Darwin seated crop (Ausschnitt verkleinert), https://commons.wikimedia.org/wiki/File:Charles_Darwin_seated_crop.jpg"
             author: Henry Maull (Maull & Polyblank)
-            licence: LicenseRef-PD
+            licence: gemeinfrei
       - type: section
         id: tarnung
         title: "Bau und Aufgabe: warum Tarnung hilft"
