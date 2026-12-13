@@ -46,3 +46,8 @@ Komponenten in `src/components/`: `KaeferSimulation` (Käfer, Vögel, Farbanteil
 2. Fakten in `.vibe/research/` mit zwei Quellen; Zeile in `struktur-funktion.md`.
 3. Erklärung vor Übungen; Übungen nach den Mustern oben, Nachweise für Bilder.
 4. `npx vp check --fix`, `npx --no -- lernapps check`, Lernenden- und Fachprüfer (`lernapps-learner-check`), Commit.
+
+## Rules learned from mistakes
+
+- Prüfer fanden bei allen Explainern des Epics immer wieder dasselbe: richtige Option am längsten oder freundlichsten, Figur behauptet offensichtlich Falsches, Wörter der Frage in der richtigen Option, Regel im Aufgabentext. Siehe „Exercise patterns“.
+- Erklärung vor Übung: Keine Übung fragt einen Zusammenhang, den die Seite vorher nicht ganz erklärt hat (Nachtrag 7).
