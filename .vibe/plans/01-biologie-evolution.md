@@ -187,7 +187,7 @@ page, which a link. -->
       skill `lernapps-explainer` names for this app's content.
 - [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-- [ ] Musterseite darwin-idee/darwin: Seite Darwins Idee mit Komponente KaeferSimulation (Vorhersage, Lauf, Farbanteile), Erklärung Variation/Überproduktion/Selektion/Fortpflanzungserfolg, Fehlvorstellung Lamarck, Aufgaben; Bild von Darwin; Struktur-Funktion-Tabelle
+- [x] Musterseite darwin-idee/darwin: Seite Darwins Idee mit Komponente KaeferSimulation (Vorhersage, Lauf, Farbanteile), Erklärung Variation/Überproduktion/Selektion/Fortpflanzungserfolg, Fehlvorstellung Lamarck, Aufgaben; Bild von Darwin; Struktur-Funktion-Tabelle
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
 - [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
 - [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
