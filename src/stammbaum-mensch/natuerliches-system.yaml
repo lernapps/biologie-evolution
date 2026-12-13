@@ -1,0 +1,149 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das natürliche System
+description: "Lebewesen in die Gruppen des natürlichen Systems einordnen und erklären, dass das System Verwandtschaft abbildet."
+competencies: [natuerliches-system]
+blocks:
+  - type: section
+    id: ziel
+    title: Was du hier lernst
+    blocks:
+      - type: text
+        text: |
+          Im Museum stehen ausgestopfte Tiere hinter Glas, und jedes Schild nennt zwei lateinische Namen. Lena fragt: „Warum
+          steht ein Fuchs im Saal der Hunde, wo er doch aussieht wie eine kleine Katze?“ Nach dieser Seite kannst du Lebewesen in
+          die Gruppen des **natürlichen Systems** einordnen, zum Beispiel Reich, Stamm und Klasse. Du kannst auch erklären, warum das
+          System Verwandtschaft abbildet.
+  - type: section
+    id: einstieg
+    title: Vier Tiere, vier Schilder
+    blocks:
+      - type: text
+        text: |
+          Die Schilder im Museum nennen für vier Tiere die Familie und die Gattung. Alle vier gehören zum Reich der Tiere. Mensch,
+          Wolf, Fuchs und Katze sind Säugetiere, Wolf, Fuchs und Katze außerdem Raubtiere.
+      - type: table
+        caption: Vier Tiere im natürlichen System
+        header: [Tier, Familie, Gattung]
+        rowHeaders: true
+        rows:
+          - ["Wolf (Canis lupus)", "Hunde (Canidae)", "Canis"]
+          - ["Rotfuchs (Vulpes vulpes)", "Hunde (Canidae)", "Vulpes"]
+          - ["Hauskatze (Felis catus)", "Katzen (Felidae)", "Felis"]
+          - ["Mensch (Homo sapiens)", "Menschenaffen (Hominidae)", "Homo"]
+  - type: section
+    id: erklaerung
+    title: Gruppen in Gruppen
+    blocks:
+      - type: section
+        id: stufen
+        title: Wie das System gebaut ist
+        blocks:
+          - type: text
+            text: |
+              Das natürliche System ordnet Lebewesen in Gruppen, die ineinander stecken wie Schachteln. Von groß nach klein heißen die
+              Stufen: **Reich**, **Stamm**, **Klasse**, **Ordnung**, **Familie**, **Gattung** und **Art**. Eine Art ist zum Beispiel der
+              Wolf. Mehrere Arten bilden eine Gattung, mehrere Gattungen eine Familie, und so weiter bis zum Reich. Jedes Lebewesen
+              hat einen wissenschaftlichen Namen aus zwei Wörtern, den Gattungs- und den Artnamen, zum Beispiel *Canis lupus*. Der Gattungsname
+              beginnt mit einem großen, der Artname mit einem kleinen Buchstaben. Diese Zweinamigkeit geht auf Carl von Linné zurück.
+      - type: section
+        id: warum
+        title: Warum das System Verwandtschaft zeigt
+        blocks:
+          - type: text
+            text: |
+              Jede Gruppe im System entspricht einem Ast im Stammbaum: Sie umfasst einen Vorfahren und alle seine Nachkommen. Darum
+              steckt eine Gruppe ganz in einer größeren, so wie ein Ast an einem dickeren Ast hängt. Je mehr Stufen zwei Lebewesen
+              teilen, desto näher sind sie verwandt, weil ihr gemeinsamer Vorfahr näher an der Gegenwart liegt. Wolf und Fuchs teilen
+              Reich, Stamm, Klasse, Ordnung und Familie. Die Katze teilt mit ihnen nur bis zur Ordnung. Darum ist der Fuchs dem Wolf
+              näher verwandt als der Katze, auch wenn er einer Katze im Alltag ähnlicher scheint.
+          - type: text
+            text: |
+              Eingeordnet wird nach homologen Merkmalen, nicht nach der Lebensweise. Wale und Delfine leben im Wasser und haben eine
+              Stromlinienform wie Fische. Diese Form ist eine Analogie. Sie atmen mit Lungen, haben Milchdrüsen und die Knochen
+              einer Säugetier-Vordergliedmaße. Darum stehen sie bei den Säugetieren.
+      - type: definition
+        term: Natürliches System
+        explanation: Das natürliche System ordnet Lebewesen nach ihrer Verwandtschaft in Gruppen, die ineinander stecken, von der Art bis zum Reich.
+      - type: definition
+        term: Art
+        explanation: Eine Art ist die kleinste Gruppe im System, zum Beispiel der Wolf. Was genau eine Art ausmacht, klärst du im letzten Kapitel.
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: Je mehr Stufen des Systems zwei Lebewesen teilen, desto näher sind sie verwandt. Das System ordnet nach Verwandtschaft, nicht nach dem Aussehen.
+  - type: section
+    id: uebung
+    title: Aufgaben
+    blocks:
+      - type: ordering
+        id: stufen-ordnen
+        text: Bringe die Stufen des natürlichen Systems in die Reihenfolge, von der größten Gruppe zur kleinsten.
+        items:
+          - Reich
+          - Stamm
+          - Klasse
+          - Ordnung
+          - Familie
+          - Gattung
+          - Art
+        explanation: Jede Stufe steckt in der größeren. Eine Art gehört zu einer Gattung, diese zu einer Familie, und so weiter bis zum Reich.
+      - type: single-choice
+        id: fuchs-katze
+        text: Tarik sagt, der Rotfuchs sei mit der Hauskatze enger verwandt als mit dem Wolf, weil beide klein und leise sind. Was sagt das System?
+        options:
+          - text: Tarik hat recht, denn Aussehen und Lebensweise zeigen die Verwandtschaft am besten.
+            correct: false
+            info: Aussehen und Lebensweise können täuschen. Das System ordnet nach gemeinsamen Vorfahren.
+          - text: Der Fuchs steht mit dem Wolf in einer Familie und ist ihm näher verwandt. Die Katze teilt mit ihnen nur die Ordnung.
+            correct: true
+            info: Richtig. Wolf und Fuchs teilen mehr Stufen, ihr gemeinsamer Vorfahr liegt näher an der Gegenwart.
+          - text: Alle drei sind gleich eng verwandt, weil sie Raubtiere sind.
+            correct: false
+            info: Raubtiere ist die Ordnung, die alle drei teilen. Wolf und Fuchs teilen darüber hinaus die Familie.
+          - text: Verwandtschaft lässt sich mit dem System nicht ablesen, es dient nur dem Benennen.
+            correct: false
+            info: Das natürliche System bildet Verwandtschaft ab. Jede Gruppe entspricht einem Ast im Stammbaum.
+        explanation: Wer mehr Stufen teilt, ist näher verwandt. Wolf und Fuchs teilen eine Familie, die Katze nur die Ordnung.
+      - type: single-choice
+        id: gattung
+        text: Welche zwei Tiere gehören sicher in dieselbe Gattung?
+        options:
+          - text: Löwe (Panthera leo) und Tiger (Panthera tigris)
+            correct: true
+            info: Richtig. Der erste Name, der Gattungsname, ist gleich. Er bedeutet dieselbe Gattung, auch wenn die Arten verschieden sind.
+          - text: Wolf (Canis lupus) und Rotfuchs (Vulpes vulpes)
+            correct: false
+            info: Die Gattungsnamen Canis und Vulpes sind verschieden. Sie teilen die Familie, nicht die Gattung.
+          - text: Rotfuchs (Vulpes vulpes) und Hauskatze (Felis catus)
+            correct: false
+            info: Beide haben verschiedene Gattungsnamen und gehören nicht einmal zur selben Familie.
+          - text: Hauskatze (Felis catus) und Wolf (Canis lupus)
+            correct: false
+            info: Verschiedene Gattungsnamen, und auch verschiedene Familien.
+        explanation: Der erste Teil des wissenschaftlichen Namens ist die Gattung. Gleicher Gattungsname heißt gleiche Gattung.
+      - type: single-choice
+        id: wal-system
+        text: Ein Wal lebt im Wasser, hat eine Flosse und eine stromlinienförmige Gestalt wie ein Hai. Trotzdem steht er im System bei den Säugetieren. Warum?
+        options:
+          - text: Weil Wale an Land geboren werden und später ins Wasser wechseln.
+            correct: false
+            info: Wale leben ihr ganzes Leben im Wasser, auch bei der Geburt.
+          - text: Weil das System nach der Lebensweise ordnet und Säugetiere im Wasser vorkommen.
+            correct: false
+            info: Das System ordnet nicht nach der Lebensweise, sondern nach Verwandtschaft.
+          - text: Die Stromlinienform ist eine Analogie. Lungen, Milchdrüsen und der Knochenbau der Flosse sind homolog zu denen anderer Säugetiere.
+            correct: true
+            info: Richtig. Homologe Merkmale zeigen den gemeinsamen Vorfahren, ähnliche Formen durch gleiche Umwelt täuschen.
+          - text: Weil die Wissenschaft Wale aus Gewohnheit so einordnet, obwohl sie Fischen ähneln.
+            correct: false
+            info: Die Einordnung beruht auf Merkmalen, die gemeinsamen Ursprung zeigen.
+        explanation: Das System ordnet nach homologen Merkmalen. Äußere Ähnlichkeit durch gleiche Umwelt zählt nicht.
+  - type: section
+    id: ausblick
+    title: Wie es weitergeht
+    blocks:
+      - type: text
+        text: |
+          Zu den Primaten, einer Ordnung der Säugetiere, gehören auch wir. Auf der nächsten Seite ordnest du den Menschen auf seinem
+          Ast ein und siehst, was Fossilfunde über seine Geschichte erzählen.

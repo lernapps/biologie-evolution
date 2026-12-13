@@ -4,7 +4,7 @@
 archetype: explainer
 phase: code
 prePushFailures: 2
-failedChecks: { app-content-guide: 2, checks-pass: 4 }
+failedChecks: { app-content-guide: 2, checks-pass: 5 }
 ---
 
 # Plan: biologie-evolution, first version
