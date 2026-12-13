@@ -2,7 +2,7 @@
 # Read by the hooks, the review, the evals. Schema: @lernapps/tooling/guidance/plan-front-matter.v1.schema.json
 # Written by `lernapps plan` and the hooks: never change a key or a value by hand.
 archetype: explainer
-phase: plan
+phase: code
 prePushFailures: 0
 failedChecks: {}
 ---
@@ -126,8 +126,9 @@ Wichtige Funde: Birkenspanner nach Stand der Forschung darstellen (Mutation im G
       learners see after each. Keep the files in `.vibe/sketches/`.
 - [x] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
       plain words (what learners see and do, what the app cannot do). At most 2 questions.
-- [ ] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
+- [x] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
       them, then ask again.
+      Creator: Orchestrator: Ja. Gemeinsame Gruppe Klasse 9b, Herr Okafor, Lernende aus Pool Lena, Tarik, Mia, Ida, Karim; Figuren beim ersten Auftritt kurz einführen. Schädelumrisse und Fossilisationsschema von Fable, wenn GBIF nichts Brauchbares liefert; geprüfte Vorlagen im Plan nennen. Musterseite darwin mit KaeferSimulation, davor ErdZeitleiste. Beim Bauen prüfen, ob zwei kurze Seiten zusammengehören.
 
 ### Content method
 
