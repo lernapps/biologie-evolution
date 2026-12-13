@@ -1,0 +1,172 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Die Erdgeschichte als ein Tag
+description: "Die Geschichte des Lebens auf einer Zeitleiste der Erdzeitalter darstellen, auch den Übergang vom Wasser an Land."
+competencies: [erdzeitalter]
+blocks:
+  - type: section
+    id: ziel
+    title: Was du hier lernst
+    blocks:
+      - type: text
+        text: |
+          Im Museum hängt ein langer Streifen an der Wand: die Geschichte der Erde. Lena fragt: „Wann kamen eigentlich die
+          Dinosaurier, und wann wir?“ Nach dieser Seite kannst du die Geschichte des Lebens auf einer Zeitleiste der
+          Erdzeitalter darstellen. Du kannst auch zeigen, wann Wirbeltiere vom Wasser an Land gingen.
+  - type: section
+    id: einstieg
+    title: "Die Zeitleiste: erst anschauen, dann einordnen"
+    blocks:
+      - type: text
+        text: |
+          4,54 Milliarden Jahre kann sich niemand vorstellen. Darum drücken wir die Erdgeschichte in einen Tag mit 24 Stunden
+          zusammen. Die Erde entsteht um 0:00 Uhr, heute ist 24:00 Uhr. Eine Stunde dieser Uhr sind etwa 189 Millionen
+          Jahre, eine Minute etwa 3,2 Millionen Jahre und eine Sekunde etwa 52 000 Jahre. Die beiden oberen Streifen zeigen
+          die Zeitalter (oben die großen, darunter die kleineren). Jede Zahl im Kreis steht für ein Ereignis aus der Liste
+          darunter. Mit den vier Knöpfen zoomst du näher an Mitternacht heran. Suche zuerst, wann die Dinosaurier und wann
+          der Mensch erscheinen.
+      - type: vue-component
+        component: ErdZeitleiste
+        props:
+          zeitalter: { data: erdzeitalter }
+          ereignisse: { data: ereignisse }
+          alt: "Ein waagerechter Streifen für die Erdgeschichte als ein Tag. Zwei Reihen farbiger Abschnitte, darunter eine Uhrzeitskala und nummerierte Marker für Ereignisse. Fast der ganze Streifen gehört zum Präkambrium, Dinosaurier und Mensch liegen ganz rechts."
+          texte:
+            zoom: Zoomstufe der Zeitleiste
+            stufen: ["Ganzer Tag", "Letzte 2 Stunden", "Letzte 10 Minuten", "Letzte Minute"]
+            zeile1: Zeitalter
+            zeile2: Perioden
+            ereignisse: Ereignisse
+            zeitabschnitte: Abschnitte im Streifen
+            uhr: "Uhrzeit {uhr}"
+            vor: "vor {zeit}"
+            waehlen: Tippe ein Ereignis an, dann erscheint eine kurze Erklärung.
+        nojs: |
+          Die Erdgeschichte als ein Tag: Die Erde entsteht um 0:00 Uhr, heute ist 24:00 Uhr. Ereignisse: älteste Lebensspuren
+          um 3:55 Uhr, Sauerstoff in der Luft um 11:19 Uhr, Tiktaalik um 22:01 Uhr, Massenaussterben Perm/Trias um 22:40 Uhr,
+          erste Dinosaurier um 22:49 Uhr, Archaeopteryx um 23:12 Uhr, Aussterben der Dinosaurier um 23:39 Uhr und Homo sapiens
+          um 23:59:54 Uhr.
+  - type: section
+    id: erklaerung
+    title: Wie die Zeitalter eingeteilt sind
+    blocks:
+      - type: section
+        id: zeitalter
+        title: Vier große Zeitalter
+        blocks:
+          - type: text
+            text: |
+              Forschende teilen die Erdgeschichte dort, wo sich die Fossilien in den Gesteinsschichten stark ändern: Viele Arten
+              verschwinden, neue tauchen auf. Darum beginnen die großen Zeitalter oft nach einem Massenaussterben. Das
+              Präkambrium dauert bis etwa 21:09 Uhr, fast 88 % des Tages. Erst dann beginnt das Paläozoikum (Erdaltertum) mit
+              dem Kambrium, in dem viele Tiergruppen mit Hartteilen auftreten.
+          - type: table
+            caption: Die vier großen Zeitalter
+            header: [Zeitalter, Vor Mio. Jahren, Uhrzeit]
+            rowHeaders: true
+            rows:
+              - ["Präkambrium", "4540 bis 539", "0:00 bis 21:09"]
+              - ["Paläozoikum (Erdaltertum)", "539 bis 252", "21:09 bis 22:40"]
+              - ["Mesozoikum (Erdmittelalter)", "252 bis 66", "22:40 bis 23:39"]
+              - ["Känozoikum (Erdneuzeit)", "66 bis heute", "23:39 bis 24:00"]
+          - type: text
+            text: |
+              Die Grenzen sind Messwerte mit einer Unsicherheit. Die internationale Tafel von 2024 setzt das Ende der Kreide bei
+              66 und ihren Beginn bei 143 Millionen Jahren. Ältere Schulbücher nennen 145. Darum steht in Büchern manchmal ein
+              anderer Wert.
+      - type: section
+        id: landgang
+        title: "Vom Wasser an Land: Bau, Grund und Aufgabe"
+        blocks:
+          - type: text
+            text: |
+              Der Übergang vom Wasser an Land dauerte viele Millionen Jahre. Ein Fossil zeigt ihn: Tiktaalik, etwa 375 Millionen
+              Jahre alt, auf der Uhr gegen 22:01 Uhr. Zu jedem Teil seines Körpers gehört eine Aufgabe, weil seine Umwelt flaches Wasser war:
+
+              - **Kiemen und Schuppen:** Bau wie bei Fischen, darum konnte er im Wasser atmen und schwimmen.
+              - **Hals und flacher Kopf:** Er konnte den Kopf unabhängig vom Körper drehen und im flachen Wasser an der Oberfläche schnappen.
+              - **Rippen und Knochen in den Flossen mit einem Gelenk wie ein Handgelenk:** Er konnte sich auf dem Grund abstützen, weil die Flosse
+                Knochen hatte, die tragen.
+
+              Das heißt nicht, dass Tiktaalik an Land gehen wollte. Tiere mit solchen Merkmalen überlebten im flachen Wasser besser
+              und hatten mehr Nachkommen, wie bei den Käfern. Ein Fund wie Tiktaalik zeigt Merkmale aus zwei Gruppen. Er muss
+              aber nicht der direkte Vorfahr der Landwirbeltiere sein.
+      - type: definition
+        term: Erdzeitalter
+        explanation: Ein Erdzeitalter ist ein Abschnitt der Erdgeschichte, an dessen Grenzen sich die Fossilien in den Gesteinsschichten stark ändern.
+      - type: definition
+        term: Massenaussterben
+        explanation: Ein Massenaussterben ist ein Zeitraum, in dem in kurzer Zeit sehr viele Arten verschwinden.
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: Das Präkambrium ist fast der ganze Tag. Dinosaurier gibt es nur etwa 50 Minuten, und der Mensch kommt in den letzten Sekunden.
+  - type: section
+    id: uebung
+    title: Aufgaben
+    blocks:
+      - type: number
+        id: dinosaurier-minuten
+        text: "Dinosaurier gibt es seit etwa 225 Millionen Jahren und sie sterben vor 66 Millionen Jahren aus. Eine Minute der Uhr sind etwa 3,2 Millionen Jahre. Wie viele Minuten der Uhr gab es Dinosaurier? Auf ganze Minuten gerundet."
+        answer: 50
+        tolerance: 2
+        unit: Minuten
+        mistakes:
+          - answer: 159
+            message: "159 sind die Millionen Jahre. Teile sie durch 3,2, um Minuten zu bekommen."
+          - answer: 59
+            message: "59 Minuten ist das ganze Mesozoikum (252 bis 66 Millionen Jahre). Die Dinosaurier entstanden erst etwa 225 Millionen Jahre vor heute."
+          - answer: 21
+            message: "21 Minuten ist die Zeit seit dem Aussterben der Dinosaurier bis Mitternacht, nicht ihre Dauer."
+        explanation: Von 225 bis 66 Millionen Jahren vor heute sind es 159 Millionen Jahre. 159 geteilt durch 3,2 ergibt etwa 50 Minuten.
+      - type: single-choice
+        id: dinos-mensch
+        text: Karim sagt, die Dinosaurier seien erst kurz vor dem Menschen ausgestorben, etwa eine Stunde vorher. Was zeigt die Zeitleiste?
+        options:
+          - text: Ja, die Dinosaurier starben gegen 23:00 Uhr aus, und kurz danach kam der Mensch.
+            correct: false
+            info: Um 23:00 Uhr starben die Dinosaurier noch nicht aus. Das war erst gegen 23:39 Uhr.
+          - text: Nein, sie starben gegen 23:39 Uhr aus, der Mensch kam um 23:59:54 Uhr. Dazwischen liegen etwa 66 Millionen Jahre.
+            correct: true
+            info: Richtig. Auf der Uhr sind das gut 20 Minuten, in Wirklichkeit etwa 66 Millionen Jahre.
+          - text: Nein, die Dinosaurier gab es noch, als der Mensch auftrat. Sie starben erst später aus.
+            correct: false
+            info: Die Dinosaurier starben vor etwa 66 Millionen Jahren aus. Den Homo sapiens gibt es erst seit etwa 300 000 Jahren.
+          - text: Ja, beide gehören zum Känozoikum, also liegen sie nah beieinander.
+            correct: false
+            info: Das Känozoikum dauert seit 66 Millionen Jahren. Es ist viel länger als die Menschheit.
+        explanation: Zwischen dem Ende der Dinosaurier und dem Menschen liegt fast das ganze Känozoikum, auf der Uhr gut 20 Minuten.
+      - type: ordering
+        id: ereignisse-ordnen
+        text: Bringe diese Ereignisse in die Reihenfolge der Uhr, vom frühesten bis zum spätesten.
+        items:
+          - Tiktaalik zwischen Fisch und Landwirbeltier
+          - Massenaussterben an der Grenze Perm/Trias
+          - Archaeopteryx
+          - Aussterben der Dinosaurier
+        explanation: Tiktaalik gegen 22:01 Uhr, das Massenaussterben gegen 22:40 Uhr, Archaeopteryx gegen 23:12 Uhr und das Ende der Dinosaurier gegen 23:39 Uhr.
+      - type: single-choice
+        id: fossil-devon
+        text: Ein Fossil aus dem Devon hat Schuppen und Kiemen, dazu vier kräftige Gliedmaßen mit Knochen und Zehen. Was kann man daraus schließen?
+        options:
+          - text: Es lebte im Wasser oder am Ufer und konnte sich an Land mühsam fortbewegen. Es zeigt Merkmale von Fischen und Landwirbeltieren.
+            correct: true
+            info: Richtig. Gliedmaßen mit Knochen tragen das Körpergewicht, Kiemen und Schuppen gehören zum Wasser.
+          - text: Es lebte nur an Land, weil Beine nur an Land gebraucht werden.
+            correct: false
+            info: Kiemen brauchen Wasser. Kräftige Gliedmaßen können auch im flachen Wasser zum Abstützen dienen.
+          - text: Es ist der direkte Vorfahr aller heutigen Landwirbeltiere.
+            correct: false
+            info: Ein Fund mit Merkmalen zweier Gruppen zeigt, wie ein Übergang aussehen konnte. Ob er der direkte Vorfahr ist, lässt sich so nicht sagen.
+          - text: Es hat sich diese Beine wachsen lassen, um an Land zu gehen.
+            correct: false
+            info: Kein Tier lässt sich Beine wachsen, weil es das will. Tiere mit solchen Merkmalen überlebten und hatten mehr Nachkommen.
+        explanation: Bau und Umwelt hängen zusammen. Kiemen verlangen Wasser, tragende Knochen in den Gliedmaßen erlauben das Abstützen.
+  - type: section
+    id: ausblick
+    title: Wie es weitergeht
+    blocks:
+      - type: text
+        text: |
+          Auf der Zeitleiste fehlen noch die Verwandtschaften: Wer ist mit wem näher verwandt? Das zeigt im nächsten Kapitel ein
+          Stammbaum, der aus der Zeitleiste wächst.

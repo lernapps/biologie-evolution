@@ -1,0 +1,21 @@
+# Zeitabschnitte der Erdgeschichte nach der Internationalen Stratigraphischen Tafel (ICS, Stand 2024/12).
+# vonMio und bisMio: Millionen Jahre vor heute. Farben: Kartenfarben der ICS. Ebene 1: Ären, Ebene 2: Perioden.
+- { name: Präkambrium, ebene: 1, vonMio: 4540, bisMio: 538.8, farbe: "#F74370" }
+- { name: Paläozoikum, ebene: 1, vonMio: 538.8, bisMio: 251.9, farbe: "#99C08D" }
+- { name: Mesozoikum, ebene: 1, vonMio: 251.9, bisMio: 66, farbe: "#67C5CA" }
+- { name: Känozoikum, ebene: 1, vonMio: 66, bisMio: 0, farbe: "#F2F91D" }
+- { name: Hadaikum, ebene: 2, vonMio: 4540, bisMio: 4000, farbe: "#AE027E" }
+- { name: Archaikum, ebene: 2, vonMio: 4000, bisMio: 2500, farbe: "#F0047F" }
+- { name: Proterozoikum, ebene: 2, vonMio: 2500, bisMio: 538.8, farbe: "#F73563" }
+- { name: Kambrium, ebene: 2, vonMio: 538.8, bisMio: 486.85, farbe: "#7FA056" }
+- { name: Ordovizium, ebene: 2, vonMio: 486.85, bisMio: 443.1, farbe: "#009270" }
+- { name: Silur, ebene: 2, vonMio: 443.1, bisMio: 419.62, farbe: "#B3E1B6" }
+- { name: Devon, ebene: 2, vonMio: 419.62, bisMio: 358.86, farbe: "#CB8C37" }
+- { name: Karbon, ebene: 2, vonMio: 358.86, bisMio: 298.9, farbe: "#67A599" }
+- { name: Perm, ebene: 2, vonMio: 298.9, bisMio: 251.9, farbe: "#F04028" }
+- { name: Trias, ebene: 2, vonMio: 251.9, bisMio: 201.4, farbe: "#812B92" }
+- { name: Jura, ebene: 2, vonMio: 201.4, bisMio: 143.1, farbe: "#34B2C9" }
+- { name: Kreide, ebene: 2, vonMio: 143.1, bisMio: 66, farbe: "#7FC64E" }
+- { name: Paläogen, ebene: 2, vonMio: 66, bisMio: 23.03, farbe: "#FD9A52" }
+- { name: Neogen, ebene: 2, vonMio: 23.03, bisMio: 2.58, farbe: "#FFE619" }
+- { name: Quartär, ebene: 2, vonMio: 2.58, bisMio: 0, farbe: "#F9F97F" }

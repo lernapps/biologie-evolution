@@ -1,0 +1,5 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Spuren der Zeit
+summary: |
+  Die Erdgeschichte als ein Tag mit 24 Stunden: Wann erscheinen Fossilien, Erdzeitalter und der Mensch?
+pages: [erdzeitalter]
