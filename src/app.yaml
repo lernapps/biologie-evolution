@@ -10,7 +10,7 @@ intro: |
 languages: [de]
 tasks:
   start: first
-chapters: [darwin-idee, spuren-der-zeit]
+chapters: [darwin-idee, spuren-der-zeit, stammbaum-mensch]
 sources:
   - title: "Klexikon, Evolution"
     url: https://klexikon.zum.de/wiki/Evolution

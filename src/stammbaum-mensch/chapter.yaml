@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Stammbäume und der Mensch
+summary: |
+  Aus Ähnlichkeiten wird Verwandtschaft: Du liest Stammbäume, ordnest Lebewesen im natürlichen System ein und stellst den
+  Menschen auf seinen Ast.
+pages: [stammbaum]

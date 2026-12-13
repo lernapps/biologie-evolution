@@ -1,0 +1,179 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Stammbäume lesen und bauen
+description: "Aus abgestuften Ähnlichkeiten im Körperbau auf Verwandtschaft schließen und sie in einem Stammbaum darstellen."
+competencies: [stammbaum]
+blocks:
+  - type: section
+    id: ziel
+    title: Was du hier lernst
+    blocks:
+      - type: text
+        text: |
+          Im Museum hängt ein großer Stammbaum der Wirbeltiere. Karim fragt: „Wer ist mit wem näher verwandt, und woher weiß man
+          das?“ Nach dieser Seite kannst du aus Ähnlichkeiten im Körperbau auf Verwandtschaft schließen und sie in einem
+          **Stammbaum** darstellen. Du weißt dann auch, was ein Stammbaum nicht aussagt, zum Beispiel keine Rangfolge von „niedrig“
+          bis „hoch“.
+  - type: section
+    id: einstieg
+    title: Fünf Gruppen, sechs Merkmale
+    blocks:
+      - type: text
+        text: |
+          Fische, Lurche, Säugetiere, Kriechtiere und Vögel sind fünf Gruppen der Wirbeltiere. Die Tabelle zeigt, welche Gruppen
+          welches Merkmal haben, vereinfacht für diese Seite. Schau, welche Merkmale viele Gruppen gemeinsam haben und welche nur
+          wenige.
+      - type: table
+        caption: Welche Gruppen haben welches Merkmal?
+        header: [Merkmal, Gruppen mit diesem Merkmal]
+        rowHeaders: true
+        rows:
+          - ["Wirbelsäule", "alle fünf Gruppen"]
+          - ["Lungen zum Luftatmen", "Lurche, Säugetiere, Kriechtiere, Vögel"]
+          - ["Fruchtblase um den Embryo (Amnion)", "Säugetiere, Kriechtiere, Vögel"]
+          - ["Hornschuppen", "Kriechtiere, Vögel"]
+          - ["Haare und Milchdrüsen", "nur Säugetiere"]
+          - ["Federn", "nur Vögel"]
+  - type: section
+    id: erklaerung
+    title: Von Ähnlichkeit zu Verwandtschaft
+    blocks:
+      - type: section
+        id: lesen
+        title: Wie man einen Stammbaum liest
+        blocks:
+          - type: text
+            text: |
+              Ein Stammbaum zeigt, wie sich Gruppen von Lebewesen in der Zeit verzweigt haben. Die Zeit läuft von der Wurzel zu den
+              Spitzen. Jede Spitze ist eine Gruppe, die heute lebt oder gelebt hat. Jede Verzweigung, ein **Knoten**, ist ein
+              **gemeinsamer Vorfahr** der Gruppen darüber und darunter. Wer sich am selben Knoten abspaltet, ist eng verwandt.
+              Je weiter zurück der gemeinsame Knoten liegt, desto entfernter die Verwandtschaft.
+
+              Drei Regeln helfen, Fehler zu vermeiden:
+
+              - **Verwandtschaft liest du an den Knoten ab.** Ob eine Gruppe oben oder unten steht, spielt keine Rolle. Äste dürfen
+                vertauscht werden.
+              - **Ein Stammbaum ist keine Leiter.** Keine Gruppe ist „höher“ oder „weiter entwickelt“. Alle heutigen Gruppen hatten
+                seit der Verzweigung gleich viel Zeit.
+              - **Heutige Gruppen sind keine Vorfahren.** Sie sind die Spitzen, die Vorfahren sind die Knoten.
+      - type: section
+        id: ableiten
+        title: Wie aus Merkmalen ein Baum entsteht
+        blocks:
+          - type: text
+            text: |
+              Ein Merkmal, das mehrere Gruppen haben, haben sie meist geerbt, weil sie einen Vorfahren teilen, der es zuerst hatte.
+              Das Merkmal ist an einem Ast entstanden, und alle Gruppen darunter haben es mitbekommen. Darum setzt du ein Merkmal an
+              die Stelle, unter der genau die Gruppen mit dem Merkmal liegen: Die Wirbelsäule sitzt am Stamm, die Lungen an einem
+              Ast, den nur Landwirbeltiere teilen, die Federn am Ast der Vögel. So wachsen die Gruppen verschachtelt, und die
+              Ähnlichkeiten stufen sich ab.
+          - type: text
+            text: |
+              Aber Vorsicht: Nur Ähnlichkeit durch gemeinsamen Ursprung zeigt Verwandtschaft. Der Knochenbau der Vordergliedmaße ist
+              bei Mensch, Fledermaus und Wal gleich: ein Oberarmknochen, zwei Unterarmknochen, Handwurzel, fünf Mittelhandknochen
+              und Finger. Das ist **Homologie**. Der Bau ist derselbe, die Aufgabe verschieden, weil die Auswahl in verschiedenen
+              Umwelten die Knochen unterschiedlich formte: zum Greifen, Fliegen oder Schwimmen. Ähnlichkeit durch gleiche
+              Umwelt bei verschiedenem Ursprung heißt **Analogie**. Die Flügel eines Vogels und eines Insekts haben eine ähnliche
+              Aufgabe, aber einen ganz anderen Bau. Analogien täuschen Verwandtschaft vor und zählen nicht.
+      - type: definition
+        term: Stammbaum
+        explanation: Ein Stammbaum zeigt, wie sich Gruppen von Lebewesen im Lauf der Zeit verzweigt haben. Jede Verzweigung ist ein gemeinsamer Vorfahr.
+      - type: definition
+        term: Homologie
+        explanation: Homologe Organe haben denselben Grundbauplan und Ursprung, können aber verschiedene Aufgaben haben, zum Beispiel die Vordergliedmaße von Mensch und Fledermaus.
+      - type: definition
+        term: Analogie
+        explanation: Analoge Organe haben eine ähnliche Aufgabe, aber verschiedenen Ursprung und Bau, zum Beispiel der Flügel von Vogel und Insekt.
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: Die Verwandtschaft steht an den Knoten, nicht in der Reihenfolge der Spitzen. Nur Ähnlichkeiten durch gemeinsamen Ursprung, also Homologien, zeigen sie.
+  - type: section
+    id: uebung
+    title: Aufgaben
+    blocks:
+      - type: vue-component
+        id: stammbaum-bauen
+        component: StammbaumBauen
+        props:
+          gruppen: [Fische, Lurche, Säugetiere, Kriechtiere, Vögel]
+          merkmale:
+            - { name: Wirbelsäule, stelle: 0, traeger: [0, 1, 2, 3, 4] }
+            - { name: Lungen zum Luftatmen, stelle: 1, traeger: [1, 2, 3, 4] }
+            - { name: Fruchtblase um den Embryo, stelle: 2, traeger: [2, 3, 4] }
+            - { name: Haare und Milchdrüsen, stelle: 3, traeger: [2] }
+            - { name: Federn, stelle: 4, traeger: [4] }
+            - { name: Hornschuppen, stelle: 5, traeger: [3, 4] }
+          frage: "Der Stammbaum zeigt fünf Wirbeltiergruppen. Die Zahlen im Kreis sind Stellen an den Ästen. An welcher Stelle ist das Merkmal „{merkmal}“ entstanden? Wähle den Ast, unter dem genau die Gruppen mit dem Merkmal liegen."
+          zuFrueh: "Unter dieser Stelle liegen auch Gruppen, die „{merkmal}“ nicht haben. Das Merkmal muss weiter unten am Baum entstanden sein."
+          zuSpaet: "Unter dieser Stelle fehlen Gruppen, die „{merkmal}“ haben. Das Merkmal muss weiter vorn am Baum entstanden sein."
+          falscherAst: "Diese Stelle führt zu anderen Gruppen als denen, die „{merkmal}“ haben. Suche den Ast, der genau zu diesen Gruppen führt."
+          alt: "Ein Stammbaum von links nach rechts. Aus einem Stamm zweigen nacheinander die Fische, die Lurche, die Säugetiere ab, dann trennen sich Kriechtiere und Vögel. Sechs nummerierte Kreise liegen an den Ästen: 1 am Stamm, 2 am Ast der Landwirbeltiere, 3 am Ast der Tiere mit Fruchtblase, 4 am Ast der Säugetiere, 5 am Ast der Vögel, 6 am Ast von Kriechtieren und Vögeln."
+          stelle: "Stelle {n}"
+        examples:
+          accepted:
+            - { answer: 0, seed: 1 }
+            - { answer: 2, seed: 3 }
+          rejected:
+            - { answer: 1, seed: 1 }
+            - { answer: 5, seed: 3 }
+            - { answer: 3, seed: 5 }
+      - type: single-choice
+        id: lesen-baum
+        text: Im Stammbaum der Wirbeltiere von oben stehen die Gruppen Fische, Lurche, Säugetiere, Kriechtiere und Vögel. Tarik sagt, die Vögel seien am weitesten entwickelt, weil sie ganz unten stehen. Was stimmt?
+        options:
+          - text: Die Reihenfolge der Spitzen sagt nichts über Rang, weil Äste vertauscht werden dürfen. Verwandtschaft liest man an den Knoten ab.
+            correct: true
+            info: Richtig. Alle heutigen Gruppen hatten seit ihrer Verzweigung gleich viel Zeit. Ein Stammbaum ist keine Leiter.
+          - text: Tarik hat recht, denn die Vögel sind zuletzt entstanden und deshalb höher entwickelt.
+            correct: false
+            info: Später abgespalten heißt nicht höher entwickelt. Auch die Fische haben sich seitdem weiterentwickelt.
+          - text: Die Fische sind die Vorfahren aller anderen Gruppen im Baum.
+            correct: false
+            info: Heutige Fische sind eine Spitze des Baums, kein Vorfahr. Die gemeinsamen Vorfahren sind die Knoten.
+          - text: Ein Stammbaum zeigt die Größe der Tiere von klein nach groß.
+            correct: false
+            info: Die Größe wird nicht dargestellt. Der Baum zeigt Verzweigungen in der Zeit.
+        explanation: Verwandtschaft steht an den Knoten. Die Reihenfolge der Spitzen spielt keine Rolle.
+      - type: multiple-choice
+        id: homolog-analog
+        text: Welche Paare sind homolog? Du erkennst sie daran, dass der Bau denselben Ursprung hat, auch wenn die Aufgabe verschieden ist.
+        options:
+          - text: der Arm eines Menschen und der Flügel einer Fledermaus
+            correct: true
+            info: Richtig. Beide haben Oberarmknochen, Unterarmknochen und Fingerknochen.
+          - text: der Flügel eines Vogels und der Flügel eines Schmetterlings
+            correct: false
+            info: Beide dienen dem Fliegen, haben aber einen ganz anderen Bau und Ursprung. Das ist eine Analogie.
+          - text: die Brustflosse eines Delfins und das Vorderbein eines Hundes
+            correct: true
+            info: Richtig. Beide Säugetiere haben dieselben Knochen. Der Delfin nutzt sie zum Schwimmen, der Hund zum Laufen.
+          - text: die Flosse eines Hais und die Flosse eines Delfins
+            correct: false
+            info: Beide dienen dem Schwimmen, aber ihr Ursprung ist verschieden. Das ist eine Analogie.
+        explanation: Homolog sind Organe mit gleichem Ursprung. Ähnliche Aufgabe bei verschiedenem Ursprung ist Analogie.
+      - type: single-choice
+        id: gegenwart-vorfahr
+        text: In einem Stammbaum der Landpflanzen sitzen die Moose am Rand und die Blütenpflanzen auf der anderen Seite. Eine Zeitung schreibt, heutige Moose seien die Vorfahren der Blütenpflanzen. Wie bewertest du das?
+        options:
+          - text: Das stimmt, weil Moose einfacher gebaut sind und deshalb früher auftraten.
+            correct: false
+            info: Einfacher gebaut heißt nicht früher. Beide Linien hatten seit ihrer Verzweigung gleich viel Zeit zur Entwicklung.
+          - text: Das stimmt nicht. Heutige Moose sind eine Spitze, der gemeinsame Vorfahr liegt am Knoten, an dem sich beide Linien trennten.
+            correct: true
+            info: Richtig. Moose und Blütenpflanzen sind Verwandte mit einem gemeinsamen Vorfahren, keine Vorfahren voneinander.
+          - text: Das stimmt nicht, weil Moose und Blütenpflanzen gar nicht verwandt sind.
+            correct: false
+            info: Alle Landpflanzen gehen auf einen gemeinsamen Vorfahren zurück. Sie sind also verwandt.
+          - text: Das lässt sich nicht beurteilen, weil man die Größe der Pflanzen nicht kennt.
+            correct: false
+            info: Die Größe spielt für die Verwandtschaft keine Rolle. Wichtig ist, wo der gemeinsame Knoten liegt.
+        explanation: Heutige Gruppen sind Spitzen des Baums. Gemeinsame Vorfahren sind die Knoten, an denen sich die Linien trennten.
+  - type: section
+    id: ausblick
+    title: Wie es weitergeht
+    blocks:
+      - type: text
+        text: |
+          Ein Stammbaum zeigt Verwandtschaft, aber wie ordnet man alle Lebewesen ein, damit man sie benennen kann? Auf der nächsten
+          Seite siehst du, dass das System der Biologie selbst ein Stammbaum ist.
