@@ -13,12 +13,12 @@ Biologie, Klassen 9-10 (14 bis 16 Jahre). Grundlage ist die Lernlandkarte (lerna
 
 ## Competencies
 
-Aus der Karte, nicht umformuliert:
-1. `darwin-idee`: `evolutionstheorie-darwin` (Seite `darwin`), `angepasstheit-selektion` (`selektion`), `mutation-und-modifikation` (`mutation-modifikation`).
-2. `spuren-der-zeit`: `fossilien`, `erdzeitalter`.
-3. `stammbaum-mensch`: `stammbaum`, `natuerliches-system`, `evolution-des-menschen`.
-4. `neue-arten`: `artbegriff`, `evolutionsfaktoren`, `artbildung`.
-Übungs-Ids stehen je Seite in `chapter.yaml` unter `selfAssessment`.
+Aus der Karte, nicht umformuliert. Kapitel, Seite (Datei), Übungs-Ids:
+1. `src/darwin-idee/`: Wiederholung `recap`; `darwin` (`evolutionstheorie-darwin`: lava-maeuse, fehler-finden, naechste-generation, reiher), `selektion` (`angepasstheit-selektion`: rueckgang, zahlen-deuten, anteil-dunkel, heft-fehler, stabschrecke), `mutation-modifikation` (`mutation-und-modifikation`: mutationen-finden, ableger, mutation-urteil, neue-farbe).
+2. `src/spuren-der-zeit/`: `fossilien` (`fossilien`: muschel-qualle, kohlenstoff, leitfossil, fossilarten, brueckentier-fehler), `erdzeitalter` (`erdzeitalter`: dinosaurier-minuten, dinos-mensch, kreide-sekunden, zeitalter-zuordnen, fossil-devon).
+3. `src/stammbaum-mensch/`: `stammbaum` (`stammbaum`: stammbaum-bauen, lesen-baum, homolog-analog, gegenwart-vorfahr), `natuerliches-system` (`natuerliches-system`: stufen-ordnen, fuchs-katze, gattung, wal-system), `evolution-des-menschen` (`evolution-des-menschen`: vom-affen, busch-tabelle, schaedel-neu, schaedel-lesen, gehirn-zuwachs).
+4. `src/neue-arten/`: Wiederholung `recap`; `artbegriff` (`artbegriff`, Stufe 7-8: maultier-chromosomen, liger, rassen-arten, fossil-art), `evolutionsfaktoren` (`evolutionsfaktoren`: faktor-zuordnen, drift-daten, seeelefant, drift-fehler), `artbildung` (`artbildung`: bruecke, finken-deuten, neue-art-pruefen, apfelfliege).
+Die Selbsteinschätzung steht je Kapitel in `chapter.yaml` unter `selfAssessment`.
 
 ## Content structure
 
@@ -34,7 +34,12 @@ Vorhersage begründen (Simulation), Daten deuten (Tabelle, Balken), Fehler in ei
 
 ## Figures
 
-Komponenten in `src/components/`: `KaeferSimulation` (Käfer, Vögel, Farbanteile je Generation; Props schalten Mutation, Zufall, Trennung zu), `ErdZeitleiste` (waagerechter Streifen, Erde 0:00, heute 24:00, ICS-Farben der Zeitalter, beschriftet, Lupe auf die letzte Stunde und die letzten Sekunden), `StammbaumBauen`. Daten in `src/data/`. Bilder in `src/images/` mit `source`, `author`, `licence` (SPDX), Alternativtext. Erlaubt: gemeinfrei, CC0, CC BY, CC BY-SA. Keine Abbildungen, die Evolution als Leiter oder „vom Affen zum Menschen“ zeigen. Zeichnungen (Schädelumrisse, Fossilisation) nur, wenn keine freie Vorlage passt; dann Fable-Agent und Vorlagen im Plan nennen.
+Komponenten in `src/components/` (je `.vue`, `.ts`, `.test.ts`):
+- `KaeferSimulation`: 100 Käfer (oder wählbar 10, 50, 100) in zwei Farben, Vögel fressen 30 % der auffälligen und 10 % der getarnten, Überlebende füllen die Population auf. Props: `boden`, `voegel`, `anteilDunkel`, `groesse`, `groessen`, `maxGenerationen`, `alt`, `texte`. Lernende vermuten zuerst; jeder Wechsel von Boden, Vögeln oder Größe startet neu. Seiten: `darwin`, `evolutionsfaktoren`.
+- `TrennungSimulation`: zwei Ufer mit hellem und dunklem Boden, optional Brücke (20 % wechseln). Logik in `KaeferSimulation.ts` (`stepTwo`, `migrate`). Seite: `artbildung`.
+- `ErdZeitleiste`: waagerechter Streifen der Erdgeschichte als 24-Stunden-Tag (Erde 0:00, heute 24:00), vier Zoomstufen, Ären und Perioden in ICS-Farben, nummerierte Marker und Liste. Daten `src/data/erdzeitalter.yaml`, `ereignisse.yaml` (ICS 2024/12). Seite: `erdzeitalter`.
+- `StammbaumBauen` (Übungskomponente): fester Baum aus fünf Wirbeltiergruppen, sechs Stellen; Lernende setzen ein Merkmal. Seite: `stammbaum`.
+Bilder in `src/images/` mit `source`, `author`, `licence` (SPDX), Alternativtext: `darwin.jpg` (gemeinfrei), `birkenspanner-paar.jpg` (iNaturalist, CC BY und CC0), `archaeopteryx-abguss.jpg`, `tiktaalik-fossil.jpg` (GBIF, Yale, CC0), `schaedel-vergleich.svg` (eigene Zeichnung, Fable-Agent, CC BY-SA 4.0). Erlaubt: gemeinfrei, CC0, CC BY, CC BY-SA. Keine Abbildungen, die Evolution als Leiter oder „vom Affen zum Menschen“ zeigen (der Schädelvergleich steht in einem Raster mit dem Hinweis, dass die Reihenfolge nichts über Abstammung sagt).
 
 ## Sources
 
@@ -45,7 +50,8 @@ Komponenten in `src/components/`: `KaeferSimulation` (Käfer, Vögel, Farbanteil
 1. Kompetenz mit Id aus der Karte wählen, Seite in `src/<kapitel>/<seite>.yaml` anlegen, in `pages` der `chapter.yaml` eintragen, Kapitel in `chapters` der `src/app.yaml`.
 2. Fakten in `.vibe/research/` mit zwei Quellen; Zeile in `struktur-funktion.md`.
 3. Erklärung vor Übungen; Übungen nach den Mustern oben, Nachweise für Bilder.
-4. `npx vp check --fix`, `npx --no -- lernapps check`, Lernenden- und Fachprüfer (`lernapps-learner-check`), Commit.
+4. 1 bis 3 ihrer Übungen in `selfAssessment` des Kapitels aufnehmen, wie Skill `lernapps-explainer-self-assessment` sagt.
+5. `npx vp check --fix`, `npx --no -- lernapps check`, Lernenden- und Fachprüfer (`lernapps-learner-check`), Commit.
 
 ## Rules learned from mistakes
 
