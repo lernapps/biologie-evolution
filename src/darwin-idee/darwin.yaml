@@ -179,7 +179,7 @@ blocks:
         explanation: Es überleben 35 dunkle und 45 helle Käfer, zusammen 80. Der Anteil der dunklen ist 35 geteilt durch 80, etwa 44 %. Bei 100 Käfern sind das im Mittel 44 dunkle.
       - type: single-choice
         id: reiher
-        text: Stell dir einen Teich vor, in dem ein Raubfisch nur die größten Fische jagt. Nach 20 Jahren sind die Fische im Durchschnitt kleiner. Wer hat recht?
+        text: Stell dir einen Teich vor, in dem ein Raubfisch nur die größten Fische jagt. Die Körpergröße der Fische ist erblich. Nach 20 Jahren sind die Fische im Durchschnitt kleiner. Wer hat recht?
         options:
           - text: Ida sagt, es sei Züchtung, weil der Raubfisch die Fische auswählt.
             correct: false

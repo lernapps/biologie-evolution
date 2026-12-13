@@ -20,7 +20,7 @@ blocks:
       - type: text
         text: |
           Fische, Lurche, Säugetiere, Kriechtiere und Vögel sind fünf Gruppen der Wirbeltiere. Die Tabelle zeigt, welche Gruppen
-          welches Merkmal haben, vereinfacht für diese Seite. Schau, welche Merkmale viele Gruppen gemeinsam haben und welche nur
+          welches Merkmal haben. Die Tabelle ist stark vereinfacht: Die Fische sind hier als eine Gruppe gezeigt, obwohl sie keine einheitliche Verwandtschaftsgruppe sind, und die Vögel gehören in Wirklichkeit zu den Reptilien. Schau, welche Merkmale viele Gruppen gemeinsam haben und welche nur
           wenige.
       - type: table
         caption: Welche Gruppen haben welches Merkmal?
@@ -28,7 +28,7 @@ blocks:
         rowHeaders: true
         rows:
           - ["Wirbelsäule", "alle fünf Gruppen"]
-          - ["Lungen zum Luftatmen", "Lurche, Säugetiere, Kriechtiere, Vögel"]
+          - ["Lungen zum Luftatmen", "Lurche, Säugetiere, Kriechtiere, Vögel (bei Fischen nur Lungenfische)"]
           - ["Fruchtblase um den Embryo (Amnion)", "Säugetiere, Kriechtiere, Vögel"]
           - ["Hornschuppen", "Kriechtiere, Vögel"]
           - ["Haare und Milchdrüsen", "nur Säugetiere"]
@@ -65,13 +65,13 @@ blocks:
               Das Merkmal ist an einem Ast entstanden, und alle Gruppen darunter haben es mitbekommen. Darum setzt du ein Merkmal an
               die Stelle, unter der genau die Gruppen mit dem Merkmal liegen: Die Wirbelsäule sitzt am Stamm, die Lungen an einem
               Ast, den nur Landwirbeltiere teilen, die Federn am Ast der Vögel. So wachsen die Gruppen verschachtelt, und die
-              Ähnlichkeiten stufen sich ab.
+              Ähnlichkeiten stufen sich ab. Zu jedem Merkmal gehört eine Aufgabe, die erklärt, warum es sich hielt: **Lungen** nehmen Sauerstoff aus der Luft auf, darum können Tiere an Land atmen. Die **Fruchtblase** hält den Embryo feucht, darum können Eier und Embryonen an Land überleben. **Hornschuppen** schützen die Haut vor dem Austrocknen. **Haare** halten Wärme, **Federn** auch, und sie tragen beim Fliegen.
           - type: text
             text: |
               Aber Vorsicht: Nur Ähnlichkeit durch gemeinsamen Ursprung zeigt Verwandtschaft. Der Knochenbau der Vordergliedmaße ist
               bei Mensch, Fledermaus und Wal gleich: ein Oberarmknochen, zwei Unterarmknochen, Handwurzel, fünf Mittelhandknochen
               und Finger. Das ist **Homologie**. Der Bau ist derselbe, die Aufgabe verschieden, weil die Auswahl in verschiedenen
-              Umwelten die Knochen unterschiedlich formte: zum Greifen, Fliegen oder Schwimmen. Ähnlichkeit durch gleiche
+              Umwelten die Knochen unterschiedlich formte: lange, dünne Fingerknochen tragen beim Fledermausflügel die Flughaut, kurze, breite Knochen bilden die Ruderfläche der Walflosse, kräftige Hand- und Fingerknochen greifen beim Menschen. Ähnlichkeit durch gleiche
               Umwelt bei verschiedenem Ursprung heißt **Analogie**. Die Flügel eines Vogels und eines Insekts haben eine ähnliche
               Aufgabe, aber einen ganz anderen Bau. Analogien täuschen Verwandtschaft vor und zählen nicht.
       - type: definition
@@ -148,9 +148,9 @@ blocks:
           - text: die Brustflosse eines Delfins und das Vorderbein eines Hundes
             correct: true
             info: Richtig. Beide Säugetiere haben dieselben Knochen. Der Delfin nutzt sie zum Schwimmen, der Hund zum Laufen.
-          - text: die Flosse eines Hais und die Flosse eines Delfins
+          - text: die Rückenflosse eines Hais und die Rückenflosse eines Delfins
             correct: false
-            info: Beide dienen dem Schwimmen, aber ihr Ursprung ist verschieden. Das ist eine Analogie.
+            info: Beide dienen der Stabilität im Wasser, aber die Delfinflosse hat keine Knochen, die Haiflosse Knorpelstrahlen. Der Ursprung ist verschieden, das ist eine Analogie.
         explanation: Homolog sind Organe mit gleichem Ursprung. Ähnliche Aufgabe bei verschiedenem Ursprung ist Analogie.
       - type: single-choice
         id: gegenwart-vorfahr

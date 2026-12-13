@@ -88,7 +88,7 @@ blocks:
 
               Dass Selektion messbar ist, zeigten Forschende auf der Insel Daphne Major. In einer Dürre 1977 starben von etwa 1 200 Mittleren
               Grundfinken über 1 000. Es überlebten vor allem Vögel mit großen Schnäbeln, die auch harte Samen knacken konnten. Die Nachkommen
-              hatten im Mittel einen etwa 3 bis 4 % tieferen Schnabel als die der Elterngeneration. Kein einzelner Vogel hatte seinen Schnabel verändert.
+              hatten im Mittel einen etwa 3 bis 4 % tieferen Schnabel als die Vögel vor der Dürre. Kein einzelner Vogel hatte seinen Schnabel verändert.
       - type: definition
         term: Geografische Isolation
         explanation: Geografische Isolation heißt, dass eine Barriere wie ein Fluss, ein Gebirge oder Meer eine Population in Teile trennt, die keine Erbanlagen mehr austauschen.
@@ -157,9 +157,9 @@ blocks:
         explanation: Zwei Arten sind getrennte Fortpflanzungsgemeinschaften. Das prüft man an der Fortpflanzung, nicht am Aussehen.
       - type: multiple-choice
         id: apfelfliege
-        text: Die Apfelfliege legte früher Eier nur an Weißdorn. Seit etwa 200 Jahren gibt es Äpfel, und manche Fliegen legen Eier an Äpfeln. Die Weibchen suchen die Frucht, an der sie selbst geschlüpft sind, und die Männchen warten dort auf Partner. Welche Aussagen sind richtig?
+        text: Die Apfelfliege legte früher Eier nur an Weißdorn. Seit etwa 160 Jahren, belegt ab 1864, legen in Nordamerika manche Fliegen ihre Eier auch an Äpfeln, die Einwanderer mitbrachten. Die Weibchen suchen die Frucht, an der sie selbst geschlüpft sind, und die Männchen warten dort auf Partner. Welche Aussagen sind richtig?
         options:
-          - text: Weil Fliegen und Männchen verschiedene Früchte aufsuchen, tauschen beide Gruppen weniger Erbanlagen aus.
+          - text: Weil Weibchen und Männchen verschiedener Früchte jeweils bei ihrer Frucht bleiben, tauschen beide Gruppen weniger Erbanlagen aus.
             correct: true
             info: Richtig. Das ist ein Anfang von Isolation, auch ohne Fluss oder Gebirge.
           - text: Es gibt schon eine vollständig neue Art, weil Fliegen verschiedene Früchte bevorzugen.

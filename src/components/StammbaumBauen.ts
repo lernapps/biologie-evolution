@@ -2,8 +2,8 @@
 // learner says at which place a feature arose; a feature belongs on the branch that leads to exactly the groups that have
 // it. Pure functions for the exercise contract. Own work, CC BY-SA 4.0, Oliver Jägle.
 
-/** The groups below each of the five places of the tree, by index of the group (leaves from top to bottom). */
-export const BELOW: readonly (readonly number[])[] = [[0, 1, 2, 3, 4], [1, 2, 3, 4], [2, 3, 4], [2], [4]];
+/** The groups below each of the six places of the tree, by index of the group (leaves from top to bottom). */
+export const BELOW: readonly (readonly number[])[] = [[0, 1, 2, 3, 4], [1, 2, 3, 4], [2, 3, 4], [2], [4], [3, 4]];
 
 export interface Feature {
   /** The name of the feature. */

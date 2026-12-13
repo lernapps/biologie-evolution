@@ -45,6 +45,12 @@ test("each feature is placed where exactly the groups that have it lie below", (
   expect(classify(4, [2])).toBe("falscherAst");
 });
 
+test("the sixth place leads to the reptiles and birds only", () => {
+  expect(classify(5, [3, 4])).toBeUndefined();
+  expect(classify(5, [4])).toBe("zuFrueh");
+  expect(classify(5, [2])).toBe("falscherAst");
+});
+
 test("typical mistakes fail with their own message and are told apart", () => {
   const task = generate(3, props);
   const answers = mistakes(task, props);

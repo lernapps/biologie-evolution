@@ -122,18 +122,18 @@ blocks:
     blocks:
       - type: number
         id: dinosaurier-minuten
-        text: "Die ersten Dinosaurier gibt es vor etwa 235 Millionen Jahren. Vor 66 Millionen Jahren sterben sie bis auf die Vögel aus. Eine Minute der Uhr sind etwa 3,2 Millionen Jahre. Wie viele Minuten der Uhr gab es Dinosaurier? Auf ganze Minuten gerundet."
-        answer: 53
+        text: "Die ersten Dinosaurier gibt es vor etwa 230 Millionen Jahren. Vor 66 Millionen Jahren sterben sie bis auf die Vögel aus. Eine Minute der Uhr sind etwa 3,2 Millionen Jahre. Wie viele Minuten der Uhr gab es Dinosaurier? Auf ganze Minuten gerundet."
+        answer: 51
         tolerance: 2
         unit: Minuten
         mistakes:
-          - answer: 169
-            message: "169 sind die Millionen Jahre. Teile sie durch 3,2, um Minuten zu bekommen."
+          - answer: 164
+            message: "164 sind die Millionen Jahre. Teile sie durch 3,2, um Minuten zu bekommen."
           - answer: 58
             message: "58 Minuten ist das ganze Mesozoikum (252 bis 66 Millionen Jahre). Die Dinosaurier entstanden erst später."
           - answer: 21
             message: "21 Minuten ist die Zeit seit dem Aussterben der Dinosaurier bis Mitternacht, nicht ihre Dauer."
-        explanation: Von 235 bis 66 Millionen Jahren vor heute sind es 169 Millionen Jahre. 169 geteilt durch 3,2 ergibt etwa 53 Minuten.
+        explanation: Von 230 bis 66 Millionen Jahren vor heute sind es 164 Millionen Jahre. 164 geteilt durch 3,2 ergibt etwa 51 Minuten.
       - type: single-choice
         id: dinos-mensch
         text: Lena sagt, auf der Uhr liegen nur gut 20 Minuten zwischen dem Ende der Dinosaurier und dem Menschen. Also sei das noch gar nicht lange her. Was übersieht sie?

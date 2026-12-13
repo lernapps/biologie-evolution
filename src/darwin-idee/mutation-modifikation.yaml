@@ -48,7 +48,7 @@ blocks:
             text: |
               Eine **Mutation** ist eine dauerhafte Veränderung im Erbgut, also in der Reihenfolge der Bausteine der DNA. Sie
               entsteht zufällig oder durch Strahlung oder bestimmte Chemikalien. Sie ist nicht gezielt: Kein Lebewesen bekommt eine
-              Mutation, weil es sie braucht. Beim Menschen kommen je Kind etwa 64 neue Mutationen dazu, die meisten ohne Folgen.
+              Mutation, weil es sie braucht. Beim Menschen kommen je Kind etwa 60 bis 70 neue Mutationen dazu (bei älteren Vätern mehr), die meisten ohne Folgen.
               Vererbt wird eine Mutation nur, wenn sie in einer Keimzelle (Eizelle oder Spermium) liegt, weil nur sie zum Kind
               werden. Eine Mutation in einer Körperzelle, etwa der Haut, bleibt beim Menschen, bei dem sie entstand.
           - type: text
@@ -86,7 +86,7 @@ blocks:
         id: mutationen-finden
         text: Welche Fälle sind Mutationen? Du erkennst sie daran, dass sich das Erbgut verändert und die Veränderung weitergegeben wird.
         options:
-          - text: Unter dunklen Mäusen wird ein weißes Junges geboren, und auch seine Jungen sind weiß.
+          - text: In einer Familie dunkler Mäuse, in der es nie weiße gab, wird ein weißes Junges geboren, und auch seine Jungen sind weiß.
             correct: true
             info: Richtig. Eine Veränderung im Erbgut, die an die nächste Generation weitergegeben wird, ist eine Mutation.
           - text: Eine Bergpflanze bleibt klein, ihre Samen wachsen im Tal zu großen Pflanzen.
