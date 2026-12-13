@@ -36,6 +36,13 @@ const props = defineProps<{
     dunkel: string;
     hell: string;
     zaehler: string;
+    bedingungen: string;
+    bodenHell: string;
+    bodenDunkel: string;
+    voegel: string;
+    legende: string;
+    regel: string;
+    ende: string;
   };
 }>();
 
@@ -45,7 +52,14 @@ const random = ref(rng(seed.value));
 const pop = ref<Population>(start(props.groesse, props.anteilDunkel));
 const history = ref<number[]>([share(pop.value)]);
 const generation = computed(() => history.value.length - 1);
-const settings = computed(() => ({ boden: props.boden, voegel: props.voegel, auffaellig: 30, getarnt: 10 }));
+const bodenWahl = ref<"hell" | "dunkel">(props.boden);
+const voegelWahl = ref(props.voegel);
+const settings = computed(() => ({
+  boden: bodenWahl.value,
+  voegel: voegelWahl.value,
+  auffaellig: 30,
+  getarnt: 10,
+}));
 const canRun = computed(() => guess.value !== "" && generation.value < props.maxGenerationen);
 
 function advance(n: number): void {
@@ -56,10 +70,16 @@ function advance(n: number): void {
 }
 
 function again(): void {
+  guess.value = "";
   seed.value += 1;
   random.value = rng(seed.value);
   pop.value = start(props.groesse, props.anteilDunkel);
   history.value = [share(pop.value)];
+}
+
+// a changed condition starts a new run, and the learner guesses again
+function changed(): void {
+  again();
 }
 
 function fill(text: string, values: Record<string, string | number>): string {
@@ -92,6 +112,21 @@ const result = computed(() => {
 <template>
   <div class="kaefer-sim">
     <fieldset class="kaefer-guess">
+      <legend>{{ texte.bedingungen }}</legend>
+      <label>
+        <input v-model="bodenWahl" type="radio" name="kaefer-boden" value="hell" @change="changed" />
+        {{ texte.bodenHell }}
+      </label>
+      <label>
+        <input v-model="bodenWahl" type="radio" name="kaefer-boden" value="dunkel" @change="changed" />
+        {{ texte.bodenDunkel }}
+      </label>
+      <label>
+        <input v-model="voegelWahl" type="checkbox" @change="changed" />
+        {{ texte.voegel }}
+      </label>
+    </fieldset>
+    <fieldset class="kaefer-guess">
       <legend>{{ texte.frage }}</legend>
       <label v-for="option in ['sinkt', 'bleibt', 'steigt'] as const" :key="option">
         <input v-model="guess" type="radio" name="kaefer-guess" :value="option" :disabled="generation > 0" />
@@ -99,7 +134,7 @@ const result = computed(() => {
       </label>
     </fieldset>
     <svg class="kaefer-ground" viewBox="0 0 300 300" role="img" :aria-label="alt">
-      <rect width="300" height="300" :class="boden === 'hell' ? 'ground-light' : 'ground-dark'" />
+      <rect width="300" height="300" :class="bodenWahl === 'hell' ? 'ground-light' : 'ground-dark'" />
       <g v-for="(beetle, i) in beetles" :key="i">
         <ellipse
           :cx="15 + (i % 10) * 30"
@@ -126,6 +161,9 @@ const result = computed(() => {
       <button type="button" @click="again">{{ texte.neu }}</button>
     </div>
     <p v-if="guess === ''" class="kaefer-hint">{{ texte.zuerstVermuten }}</p>
+    <p v-if="generation >= maxGenerationen" class="kaefer-hint">{{ texte.ende }}</p>
+    <p class="kaefer-hint">{{ texte.legende }}</p>
+    <p class="kaefer-hint">{{ texte.regel }}</p>
     <ol class="kaefer-history" :aria-label="texte.anteil">
       <li v-for="(percent, g) in history" :key="g">
         <span class="kaefer-label">{{ fill(texte.generation, { g }) }}</span>
