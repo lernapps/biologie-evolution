@@ -338,3 +338,8 @@ Recherche mit.
   2. **GBIF** (`api.gbif.org/v1/occurrence/search?mediaType=StillImage&…`) als Ausweichquelle, Lizenz je Bild prüfen.
   3. **Commons** über den Web-Fetch-Agenten (Agent-Werkzeug, Typ `web-fetch`), eine Datei nach der anderen, mit Pausen.
   4. Erst dann Fable.
+
+**9 · 2026-12-13 · Z-Anatomy erlaubt (Mensch)**
+- Z-Anatomy darf neben BodyParts3D als Quelle für 3D-Anatomie dienen, wo es mehr zeigt (z. B. Lungenlappen, Ohr). Nimm
+  die Fassung, die heute unter CC BY-SA 4.0 steht, und schreib Version bzw. Abrufdatum und Lizenz in den Nachweis
+  (`src/models/<name>.yaml`). Bearbeitung unter CC BY-SA 4.0. Grenzen und Prüfung wie Nachtrag 5 und 6.
