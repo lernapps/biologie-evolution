@@ -14,6 +14,8 @@ const props = defineProps<{
   anteilDunkel: number;
   /** The number of beetles. */
   groesse: number;
+  /** The sizes of the population a learner can choose, or none. */
+  groessen?: number[];
   /** How many generations at most the learner can run. */
   maxGenerationen: number;
   /** What the drawing shows, for screen readers. */
@@ -37,6 +39,8 @@ const props = defineProps<{
     hell: string;
     zaehler: string;
     bedingungen: string;
+    groesseFrage?: string;
+    groesseOption?: string;
     bodenHell: string;
     bodenDunkel: string;
     voegel: string;
@@ -47,9 +51,10 @@ const props = defineProps<{
 }>();
 
 const seed = ref(1);
+const groesseWahl = ref(props.groesse);
 const guess = ref<Guess | "">("");
 const random = ref(rng(seed.value));
-const pop = ref<Population>(start(props.groesse, props.anteilDunkel));
+const pop = ref<Population>(start(groesseWahl.value, props.anteilDunkel));
 const history = ref<number[]>([share(pop.value)]);
 const generation = computed(() => history.value.length - 1);
 const bodenWahl = ref<"hell" | "dunkel">(props.boden);
@@ -73,7 +78,7 @@ function again(): void {
   guess.value = "";
   seed.value += 1;
   random.value = rng(seed.value);
-  pop.value = start(props.groesse, props.anteilDunkel);
+  pop.value = start(groesseWahl.value, props.anteilDunkel);
   history.value = [share(pop.value)];
 }
 
@@ -125,6 +130,13 @@ const result = computed(() => {
         <input v-model="voegelWahl" type="checkbox" @change="changed" />
         {{ texte.voegel }}
       </label>
+      <template v-if="groessen && groessen.length > 1">
+        <p class="kaefer-rowname">{{ texte.groesseFrage }}</p>
+        <label v-for="n in groessen" :key="n">
+          <input v-model="groesseWahl" type="radio" name="kaefer-groesse" :value="n" @change="changed" />
+          {{ fill(texte.groesseOption ?? "{n}", { n }) }}
+        </label>
+      </template>
     </fieldset>
     <fieldset class="kaefer-guess">
       <legend>{{ texte.frage }}</legend>
@@ -250,6 +262,10 @@ const result = computed(() => {
 }
 .kaefer-percent {
   text-align: right;
+}
+.kaefer-rowname {
+  margin: 0.5rem 0 0;
+  color: var(--page-muted);
 }
 .kaefer-hint {
   color: var(--page-muted);

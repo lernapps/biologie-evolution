@@ -4,7 +4,7 @@
 archetype: explainer
 phase: code
 prePushFailures: 2
-failedChecks: { app-content-guide: 2, checks-pass: 6 }
+failedChecks: { app-content-guide: 2, checks-pass: 9, explainer-readable-without-js: 1 }
 ---
 
 # Plan: biologie-evolution, first version
@@ -197,7 +197,7 @@ page, which a link. -->
 - [x] Komponente ErdZeitleiste mit Daten (erdzeitalter.yaml, ereignisse.yaml): Streifen, ICS-Farben, Lupe, Uhrzeit; Test und nojs; Skizze mit Maßen und Farben für den Checkpoint Musterseite
 - [x] Kapitel 1 Rest: recap-Seite, selektion (Birkenspanner nach heutigem Stand, Datenaufgaben), mutation-modifikation (Fälle vergleichen), chapter.yaml, Übungen mit Fall
 - [x] Kapitel 2: fossilien (Entstehung, Datierung, Brückentier Archaeopteryx/Tiktaalik) und erdzeitalter (ErdZeitleiste, Uhrzeitrechnung), Bilder aus GBIF/iNaturalist mit Nachweis
-- [ ] Kapitel 3: stammbaum (Komponente StammbaumBauen, Homologie/Analogie), natuerliches-system, evolution-des-menschen (Fossildaten, Stammbusch, Schädelumrisse per Fable-Agent)
+- [x] Kapitel 3: stammbaum (Komponente StammbaumBauen, Homologie/Analogie), natuerliches-system, evolution-des-menschen (Fossildaten, Stammbusch, Schädelumrisse per Fable-Agent)
 - [ ] Kapitel 4: recap, artbegriff (Fälle), evolutionsfaktoren (Simulation mit Zufall), artbildung (Simulation mit Trennung, Darwinfinken als Fall); Bewerten am Fall
 - [ ] Glossar, Medienübersicht, Lizenzdateien (LICENSE, LICENSE-CONTENT.md, README), Selbsteinschätzung je Kapitel, Quellen in app.yaml; Struktur-Funktion-Tabelle für alle Seiten
 <!-- tasks: pages (6 added): the other pages or screens, after the pattern -->

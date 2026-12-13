@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+recap: [biologie/meiose, biologie/fortpflanzung-wirbeltiere]
+blocks:
+  - type: text
+    text: |
+      Kannst du das schon? Dieses Kapitel baut auf zwei Dingen auf, die du aus anderen Apps kennst.
+
+      - **Meiose.** Ich kann das Prinzip der Meiose beschreiben und erklären, warum Keimzellen einen einfachen Chromosomensatz haben und Geschwister verschieden sind. Kurz: Bei der Bildung von Eizellen und Spermien paaren sich die Chromosomen und werden getrennt. Jede Keimzelle bekommt von jedem Paar eines.
+      - **Fortpflanzung der Wirbeltiere.** Ich kann Fortpflanzung und Entwicklung von Wirbeltieren vergleichen, zum Beispiel äußere und innere Befruchtung, Metamorphose, Nesthocker und Nestflüchter. Kurz: Eizelle und Spermium verschmelzen zur befruchteten Eizelle, aus der ein neues Lebewesen wächst.

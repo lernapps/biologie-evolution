@@ -64,9 +64,6 @@ blocks:
       - type: definition
         term: Natürliches System
         explanation: Das natürliche System ordnet Lebewesen nach ihrer Verwandtschaft in Gruppen, die ineinander stecken, von der Art bis zum Reich.
-      - type: definition
-        term: Art
-        explanation: Eine Art ist die kleinste Gruppe im System, zum Beispiel der Wolf. Was genau eine Art ausmacht, klärst du im letzten Kapitel.
       - type: note
         title: Merke
         blocks:

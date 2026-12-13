@@ -1,5 +1,16 @@
 import { expect, test } from "vite-plus/test";
-import { chanceEaten, outcome, rng, run, share, start, step, type Settings } from "./KaeferSimulation.ts";
+import {
+  chanceEaten,
+  migrate,
+  outcome,
+  rng,
+  run,
+  share,
+  start,
+  step,
+  stepTwo,
+  type Settings,
+} from "./KaeferSimulation.ts";
 
 const heller: Settings = { boden: "hell", voegel: true, auffaellig: 30, getarnt: 10 };
 
@@ -42,4 +53,33 @@ test("without birds the share only wanders by chance, and an empty population st
   const free = run(100, 50, { ...heller, voegel: false }, 10, 5);
   expect(free).toHaveLength(11);
   expect(step({ dunkel: 0, hell: 0 }, heller, rng(1))).toEqual({ dunkel: 0, hell: 0 });
+});
+
+test("a river with different ground on each side pulls the shares apart, a crossing of beetles holds them together", () => {
+  const west: Settings = { boden: "hell", voegel: true, auffaellig: 30, getarnt: 10 };
+  const east: Settings = { ...west, boden: "dunkel" };
+  let apart = 0;
+  let together = 0;
+  for (let seed = 1; seed <= 40; seed++) {
+    for (const [rate, count] of [
+      [0, "apart"],
+      [30, "together"],
+    ] as const) {
+      const random = rng(seed);
+      let w = start(50, 50);
+      let e = start(50, 50);
+      for (let g = 0; g < 15; g++) [w, e] = stepTwo(w, e, west, east, rate, random);
+      const gap = share(e) - share(w);
+      if (count === "apart") apart += gap;
+      else together += gap;
+    }
+  }
+  expect(apart / 40).toBeGreaterThan(together / 40 + 15);
+});
+
+test("beetles that cross the river keep the sizes of both sides", () => {
+  const [a, b] = migrate({ dunkel: 30, hell: 20 }, { dunkel: 5, hell: 45 }, 20, rng(4));
+  expect(a.dunkel + a.hell).toBe(50);
+  expect(b.dunkel + b.hell).toBe(50);
+  expect(a.dunkel + b.dunkel).toBe(35);
 });

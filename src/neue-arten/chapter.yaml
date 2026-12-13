@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Wie neue Arten entstehen
+summary: |
+  Was ist eine Art? Und wie wird aus einer Art zwei, wenn ein Fluss die Käfer trennt und Mutation, Selektion und Zufall
+  auf beiden Seiten verschieden wirken?
+pages: [recap, artbegriff, evolutionsfaktoren, artbildung]

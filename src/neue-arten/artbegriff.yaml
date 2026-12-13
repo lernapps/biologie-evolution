@@ -1,0 +1,152 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Was ist eine Art?
+description: "Mit dem biologischen Artbegriff entscheiden, ob zwei Lebewesen zur selben Art gehören."
+competencies: [artbegriff]
+blocks:
+  - type: section
+    id: ziel
+    title: Was du hier lernst
+    blocks:
+      - type: text
+        text: |
+          Im Museum sieht Tarik zwei Tiere im Saal der Pferde: ein Pferd und ein Maultier. „Ist das ein Pferd?“, fragt er. Nach dieser Seite
+          kannst du mit dem **biologischen Artbegriff** entscheiden, ob zwei Lebewesen zur selben Art gehören. Du kennst die
+          Meiose, in der sich die Chromosomen paaren und auf die Keimzellen verteilen, und die Fortpflanzung der Wirbeltiere aus der
+          Wiederholung.
+  - type: section
+    id: einstieg
+    title: Vier Kreuzungen im Vergleich
+    blocks:
+      - type: text
+        text: |
+          Manche Tiere können sich paaren und haben Nachkommen, und trotzdem nennen wir sie verschiedene Arten. Die Tabelle zeigt vier
+          Fälle. Achte auf die Spalte mit den Nachkommen.
+      - type: table
+        caption: Was bei Kreuzungen herauskommt
+        header: [Kreuzung, Nachkommen, Fruchtbar?]
+        rowHeaders: true
+        rows:
+          - ["Pferdestute × Eselhengst", "Maultier", "Hengste nie, Stuten selten"]
+          - ["Löwenmännchen × Tigerweibchen", "Liger (nur in Menschenhand)", "Männchen nein, Weibchen oft"]
+          - ["Dackel × Schäferhund", "Mischlingshund", "ja"]
+          - ["Wolf × Haushund", "Wolfshund", "ja"]
+  - type: section
+    id: erklaerung
+    title: Wann zwei Lebewesen eine Art sind
+    blocks:
+      - type: section
+        id: regel
+        title: Die Regel
+        blocks:
+          - type: text
+            text: |
+              Der **biologische Artbegriff** sagt: Zu einer **Art** gehören alle Lebewesen, die sich untereinander fortpflanzen können
+              und dabei fruchtbare Nachkommen haben, und die von anderen solchen Gruppen fortpflanzungsmäßig getrennt sind. Dahinter
+              steckt eine Gemeinschaft, die ihre Erbanlagen über Generationen mischt. Zwei Arten tauschen in der Natur keine Erbanlagen aus.
+              Dackel und Schäferhund sind Rassen derselben Art, weil ihre Nachkommen fruchtbar sind. Der Haushund ist
+              sogar eine Form des Wolfs. Pferd und Esel sind zwei Arten, weil das Maultier in der Regel nicht fruchtbar ist.
+      - type: section
+        id: warum
+        title: Warum das Maultier unfruchtbar ist
+        blocks:
+          - type: text
+            text: |
+              Das Pferd hat 64 Chromosomen in den Körperzellen, der Esel 62. Das Maultier bekommt von der Mutter 32 und vom Vater 31,
+              zusammen 63. Das ist eine ungerade Zahl. In der Meiose müssen sich Chromosomen paaren, und bei 63 hat manches Chromosom
+              keinen Partner. Die Keimzellen werden darum meist fehlerhaft, und das Tier ist unfruchtbar. Seltene Ausnahmen, etwa
+              fruchtbare Stuten, gibt es. Darum gilt der Artbegriff nicht „immer“, sondern als Regel mit Ausnahmen.
+      - type: section
+        id: grenzen
+        title: Wo der Artbegriff an Grenzen stößt
+        blocks:
+          - type: text
+            text: |
+              Der Begriff passt nur dort, wo sich Lebewesen geschlechtlich fortpflanzen. Bakterien teilen sich einfach, da gibt es keine
+              Paarung, die man prüfen könnte. Bei Fossilien lässt sich nicht testen, ob sich zwei Tiere gekreuzt hätten. Dort
+              vergleicht man den Körperbau. Auch in der Natur kreuzen sich manche Arten gelegentlich, zum Beispiel Raben- und Nebelkrähe. Der
+              Artbegriff ist darum ein Werkzeug mit Grenzen, kein Naturgesetz.
+      - type: definition
+        term: Art
+        explanation: Eine Art ist eine Gruppe von Lebewesen, die sich untereinander fortpflanzen und fruchtbare Nachkommen haben und von anderen solchen Gruppen getrennt sind.
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: Entscheidend ist nicht, ob sich zwei Tiere paaren können, sondern ob ihre Nachkommen fruchtbar sind und ob sie in der Natur Erbanlagen austauschen. Rassen derselben Art sind fruchtbar miteinander kreuzbar.
+  - type: section
+    id: uebung
+    title: Aufgaben
+    blocks:
+      - type: number
+        id: maultier-chromosomen
+        text: "Ein Pferd hat 64 Chromosomen in seinen Körperzellen, ein Esel 62. Von jedem Elternteil kommt die Hälfte in die Keimzelle. Wie viele Chromosomen hat ein Maultier in den Körperzellen?"
+        answer: 63
+        tolerance: 0
+        unit: Chromosomen
+        mistakes:
+          - answer: 126
+            message: "126 ist die Summe der Körperzellen beider Eltern. Aber nur die halben Sätze der Keimzellen kommen zusammen."
+          - answer: 64
+            message: "64 hat das Pferd. Das Maultier bekommt von beiden Eltern, vom Esel 31, nicht 32 Chromosomen."
+          - answer: 62
+            message: "62 hat der Esel. Das Maultier bekommt Chromosomen von beiden Eltern."
+        explanation: Aus dem Pferd kommen 32 Chromosomen, aus dem Esel 31. Das sind 63. Die ungerade Zahl stört die Paarung in der Meiose.
+      - type: single-choice
+        id: liger
+        text: Ein Ligerweibchen in einem Zoo bekommt Junge. Lena sagt, damit seien Löwe und Tiger eine einzige Art. Was ist dazu richtig?
+        options:
+          - text: Lena hat recht, denn fruchtbare Nachkommen beweisen immer dieselbe Art.
+            correct: false
+            info: Das Wort "immer" ist zu stark. Liger gibt es nur in Menschenhand, und die Männchen sind unfruchtbar.
+          - text: Lena hat nicht recht. Löwe und Tiger kreuzen sich in der Natur nicht, nur in Zoos, und nur ein Teil der Nachkommen ist fruchtbar. Die Gruppen tauschen in der Natur keine Erbanlagen aus.
+            correct: true
+            info: "Richtig. Entscheidend ist das Gesamtbild: Ob sie sich in der Natur mischen und ob die Nachkommen meist fruchtbar sind."
+          - text: Lena hat nicht recht, denn Löwen und Tiger sehen verschieden aus.
+            correct: false
+            info: Das Aussehen entscheidet nicht. Dackel und Schäferhund sehen sehr verschieden aus und sind trotzdem eine Art.
+          - text: Lena hat recht, denn Raubkatzen sind alle eine Art.
+            correct: false
+            info: Raubkatzen sind eine Familie mit vielen Arten.
+        explanation: Der Artbegriff verlangt, dass Nachkommen meist fruchtbar sind und dass die Gruppen sich in der Natur mischen. Das trifft für Löwe und Tiger nicht zu.
+      - type: multiple-choice
+        id: rassen-arten
+        text: Welche Aussagen über Hunde und Wölfe stimmen?
+        options:
+          - text: Chihuahua und Deutsche Dogge gehören zur selben Art, auch wenn sie sehr verschieden aussehen.
+            correct: true
+            info: Richtig. Rassen sind vom Menschen gezüchtete Formen einer Art. Ihre Nachkommen sind fruchtbar.
+          - text: Haushund und Wolf sind verschiedene Arten, weil der Hund gezüchtet wurde.
+            correct: false
+            info: Der Haushund gilt als Form des Wolfs. Die Kreuzungen sind fruchtbar.
+          - text: Eine Rasse unterscheidet sich von einer Art dadurch, dass Rassen untereinander fruchtbar sind.
+            correct: true
+            info: Richtig. Verschiedene Arten haben in der Regel keine fruchtbaren Nachkommen oder mischen sich in der Natur nicht.
+          - text: Wer verschieden aussieht, gehört auch zu verschiedenen Arten.
+            correct: false
+            info: Das Aussehen sagt nichts über die Art. Entscheidend ist die Fortpflanzung.
+        explanation: Rassen sind Formen einer Art. Verschiedene Arten tauschen in der Natur keine Erbanlagen aus.
+      - type: single-choice
+        id: fossil-art
+        text: In einem Steinbruch findet man Knochen zweier Tiere, die sich im Körperbau leicht unterscheiden. Eine Forscherin will wissen, ob es zwei Arten waren. Warum hilft der biologische Artbegriff hier wenig?
+        options:
+          - text: Weil man bei Fossilien nicht prüfen kann, ob sich zwei Tiere fruchtbar gepaart hätten, und deshalb den Körperbau vergleicht.
+            correct: true
+            info: Richtig. Der Artbegriff verlangt eine Prüfung der Fortpflanzung. Bei Fossilien bleibt nur der Vergleich der Merkmale.
+          - text: Weil Fossilien immer zu verschiedenen Arten gehören.
+            correct: false
+            info: Das stimmt nicht. Tiere derselben Art können im Körperbau etwas verschieden sein.
+          - text: Weil alle Fossilien ungeschlechtlich entstanden.
+            correct: false
+            info: Das ist falsch. Die Fortpflanzung ist am Fossil nur nicht mehr zu beobachten.
+          - text: Weil man fossile Tiere nicht datieren kann.
+            correct: false
+            info: Das Alter lässt sich bestimmen, wie du auf einer früheren Seite gesehen hast. Es sagt aber nichts über die Fortpflanzung.
+        explanation: Der biologische Artbegriff braucht Beobachtungen zur Fortpflanzung. Bei Fossilien sind sie nicht möglich.
+  - type: section
+    id: ausblick
+    title: Wie es weitergehen soll
+    blocks:
+      - type: text
+        text: |
+          Wenn Arten getrennte Fortpflanzungsgemeinschaften sind, entsteht die Frage, wie aus einer zwei werden. Dafür brauchst du
+          erst die Kräfte, die eine Population verändern: die Evolutionsfaktoren.

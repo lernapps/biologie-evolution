@@ -83,3 +83,39 @@ export function outcome(from: number, to: number): Guess {
   if (from - to > 5) return "sinkt";
   return "bleibt";
 }
+
+/** Some beetles of each population cross the river: `rate` percent of each side change sides, chosen at random. */
+export function migrate(a: Population, b: Population, rate: number, random: () => number): [Population, Population] {
+  const move = (from: Population, count: number): Population => {
+    let dunkel = 0;
+    let hell = 0;
+    const size = from.dunkel + from.hell;
+    for (let i = 0; i < count; i++) {
+      if (random() * (size - i) < from.dunkel - dunkel) dunkel++;
+      else hell++;
+    }
+    return { dunkel, hell };
+  };
+  const nA = Math.round(((a.dunkel + a.hell) * rate) / 100);
+  const nB = Math.round(((b.dunkel + b.hell) * rate) / 100);
+  const outA = move(a, nA);
+  const outB = move(b, nB);
+  return [
+    { dunkel: a.dunkel - outA.dunkel + outB.dunkel, hell: a.hell - outA.hell + outB.hell },
+    { dunkel: b.dunkel - outB.dunkel + outA.dunkel, hell: b.hell - outB.hell + outA.hell },
+  ];
+}
+
+/** One generation on both sides of a river: each side has its own ground, then `rate` percent cross over. */
+export function stepTwo(
+  west: Population,
+  east: Population,
+  settingsWest: Settings,
+  settingsEast: Settings,
+  rate: number,
+  random: () => number,
+): [Population, Population] {
+  const w = step(west, settingsWest, random);
+  const e = step(east, settingsEast, random);
+  return rate > 0 ? migrate(w, e, rate, random) : [w, e];
+}
