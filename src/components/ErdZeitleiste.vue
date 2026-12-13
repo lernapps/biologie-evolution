@@ -12,6 +12,7 @@ import {
   seconds,
   textColour,
   visibleEvents,
+  windowYears,
   xOf,
   DAY,
   WINDOW_START,
@@ -35,6 +36,10 @@ const props = defineProps<{
     vor: string;
     waehlen: string;
     zeitabschnitte: string;
+    ausschnitt: string;
+    nummern: string;
+    bis: string;
+    heute: string;
   };
 }>();
 
@@ -45,23 +50,28 @@ const W = 720;
 const rows = computed(() => [bands(props.zeitalter, 1, level.value, W), bands(props.zeitalter, 2, level.value, W)]);
 const events = computed(() => visibleEvents(props.ereignisse, level.value));
 const marks = computed(() => {
-  const xs = events.value.map((e) => Math.min(W - 14, Math.max(14, xOf(seconds(e.vorMio), level.value, W))));
+  const xs = events.value.map((e) => Math.min(W - 19, Math.max(19, xOf(seconds(e.vorMio), level.value, W))));
   const r = markerRows(xs, 30);
   return events.value.map((_, i) => ({ x: xs[i] ?? 0, row: r[i] ?? 0 }));
 });
 const ticks = computed(() => {
   const start = WINDOW_START[level.value] ?? 0;
-  const mode = level.value === 3 ? "seconds" : "minutes";
+  const mode = level.value >= 2 ? "seconds" : "minutes";
   return [0, 1, 2, 3, 4].map((i) => {
     const sec = start + ((DAY - start) * i) / 4;
     return { x: (i * W) / 4, label: formatClock(sec, mode) };
   });
 });
-const periods = computed(() => rows.value[1] ?? []);
 
 function choose(i: number): void {
   level.value = i;
   selected.value = -1;
+}
+function range(von: number, bis: number): string {
+  return fill(props.texte.bis, {
+    von: formatYears(von, "Jahre").replace(/ Jahre$/, ""),
+    bis: bis === 0 ? props.texte.heute : formatYears(bis, "Jahre"),
+  });
 }
 function fill(text: string, values: Record<string, string | number>): string {
   return text.replace(/\{(\w+)\}/g, (_, key: string) => String(values[key] ?? ""));
@@ -75,7 +85,7 @@ function fill(text: string, values: Record<string, string | number>): string {
         {{ name }}
       </button>
     </div>
-    <svg class="zeit-strip" :viewBox="`0 0 ${W} 180`" role="img" :aria-label="alt">
+    <svg class="zeit-strip" :viewBox="`0 0 ${W} 205`" role="img" :aria-label="alt">
       <g v-for="(row, r) in rows" :key="r">
         <g v-for="band in row" :key="band.era.name">
           <rect
@@ -88,11 +98,11 @@ function fill(text: string, values: Record<string, string | number>): string {
             stroke-width="1"
           />
           <text
-            v-if="band.to - band.from > 110"
+            v-if="band.to - band.from > 120"
             :x="(band.from + band.to) / 2"
-            :y="29 + r * 44"
+            :y="31 + r * 44"
             text-anchor="middle"
-            font-size="20"
+            font-size="24"
             :fill="textColour(band.era.farbe)"
           >
             {{ band.era.name }}
@@ -103,42 +113,47 @@ function fill(text: string, values: Record<string, string | number>): string {
         <line :x1="tick.x" :x2="tick.x" y1="92" y2="100" class="zeit-tick" />
         <text
           :x="tick.x"
-          y="116"
+          y="120"
           :text-anchor="i === 0 ? 'start' : i === 4 ? 'end' : 'middle'"
-          font-size="18"
+          font-size="22"
           class="zeit-label"
         >
           {{ tick.label }}
         </text>
       </g>
-      <g v-for="(e, i) in events" :key="e.titel">
+      <g v-for="(e, i) in events" :key="e.titel" class="zeit-click" @click="selected = selected === i ? -1 : i">
         <circle
           :cx="marks[i]?.x"
-          :cy="132 + (marks[i]?.row ?? 0) * 28"
-          :r="selected === i ? 17 : 14"
+          :cy="148 + (marks[i]?.row ?? 0) * 36"
+          :r="selected === i ? 19 : 17"
           class="zeit-marker"
           :class="{ 'zeit-marker-on': selected === i }"
         />
         <text
           :x="marks[i]?.x"
-          :y="139 + (marks[i]?.row ?? 0) * 28"
+          :y="156 + (marks[i]?.row ?? 0) * 36"
           text-anchor="middle"
-          font-size="19"
+          font-size="23"
           class="zeit-marker-text"
         >
           {{ i + 1 }}
         </text>
       </g>
     </svg>
+    <p class="zeit-hint">{{ fill(texte.ausschnitt, { zeit: formatYears(windowYears(level), "Jahre") }) }}</p>
     <p class="zeit-h">
       <strong>{{ texte.zeitabschnitte }}</strong>
     </p>
-    <ul class="zeit-legend">
-      <li v-for="band in [...(rows[0] ?? []), ...periods]" :key="band.era.name">
-        <span class="zeit-swatch" :style="{ background: band.era.farbe }"></span>
-        {{ band.era.name }}
-      </li>
-    </ul>
+    <div v-for="(row, r) in rows" :key="r">
+      <p class="zeit-rowname">{{ r === 0 ? texte.zeile1 : texte.zeile2 }}</p>
+      <ul class="zeit-legend">
+        <li v-for="band in row" :key="band.era.name">
+          <span class="zeit-swatch" :style="{ background: band.era.farbe }"></span>
+          <strong>{{ band.era.name }}</strong>
+          <span class="zeit-when">{{ range(band.era.vonMio, band.era.bisMio) }}</span>
+        </li>
+      </ul>
+    </div>
     <p class="zeit-h">
       <strong>{{ texte.ereignisse }}</strong>
     </p>
@@ -157,7 +172,7 @@ function fill(text: string, values: Record<string, string | number>): string {
         <p v-if="selected === i" class="zeit-text">{{ e.text }}</p>
       </li>
     </ol>
-    <p class="zeit-hint">{{ texte.waehlen }}</p>
+    <p class="zeit-hint">{{ texte.waehlen }} {{ texte.nummern }}</p>
   </div>
 </template>
 
@@ -201,6 +216,13 @@ function fill(text: string, values: Record<string, string | number>): string {
 .zeit-marker-text {
   fill: var(--page-on-accent);
   font-weight: 700;
+}
+.zeit-click {
+  cursor: pointer;
+}
+.zeit-rowname {
+  margin: 0 0 0.25rem;
+  color: var(--page-muted);
 }
 .zeit-h {
   margin: 0;

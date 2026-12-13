@@ -20,10 +20,11 @@ blocks:
         text: |
           4,54 Milliarden Jahre kann sich niemand vorstellen. Darum drücken wir die Erdgeschichte in einen Tag mit 24 Stunden
           zusammen. Die Erde entsteht um 0:00 Uhr, heute ist 24:00 Uhr. Eine Stunde dieser Uhr sind etwa 189 Millionen
-          Jahre, eine Minute etwa 3,2 Millionen Jahre und eine Sekunde etwa 52 000 Jahre. Die beiden oberen Streifen zeigen
-          die Zeitalter (oben die großen, darunter die kleineren). Jede Zahl im Kreis steht für ein Ereignis aus der Liste
-          darunter. Mit den vier Knöpfen zoomst du näher an Mitternacht heran. Suche zuerst, wann die Dinosaurier und wann
-          der Mensch erscheinen.
+          Jahre, eine Minute etwa 3,2 Millionen Jahre und eine Sekunde etwa 52 000 Jahre. Der Streifen hat zwei Reihen:
+          oben die Ären, die großen Zeitalter, darunter die Perioden, die kleineren Abschnitte. Im Präkambrium heißen die
+          Abschnitte Hadaikum, Archaikum und Proterozoikum. Jede Zahl im Kreis steht für ein Ereignis aus der Liste darunter.
+          Mit den vier Knöpfen zoomst du näher an Mitternacht heran: Das Ende bleibt immer 24:00 Uhr, nur der Anfang des
+          Ausschnitts rückt näher. Probiere alle vier Knöpfe aus und tippe Ereignisse an, die dich interessieren.
       - type: vue-component
         component: ErdZeitleiste
         props:
@@ -40,6 +41,10 @@ blocks:
             uhr: "Uhrzeit {uhr}"
             vor: "vor {zeit}"
             waehlen: Tippe ein Ereignis an, dann erscheint eine kurze Erklärung.
+            nummern: Die Nummern gelten nur für den gewählten Ausschnitt.
+            ausschnitt: "Dieser Ausschnitt zeigt die letzten {zeit} der Erdgeschichte."
+            bis: "vor {von} bis {bis}"
+            heute: heute
         nojs: |
           Die Erdgeschichte als ein Tag: Die Erde entsteht um 0:00 Uhr, heute ist 24:00 Uhr. Ereignisse: älteste Lebensspuren
           um 3:55 Uhr, Sauerstoff in der Luft um 11:19 Uhr, Tiktaalik um 22:01 Uhr, Massenaussterben Perm/Trias um 22:40 Uhr,
@@ -57,7 +62,7 @@ blocks:
             text: |
               Forschende teilen die Erdgeschichte dort, wo sich die Fossilien in den Gesteinsschichten stark ändern: Viele Arten
               verschwinden, neue tauchen auf. Darum beginnen die großen Zeitalter oft nach einem Massenaussterben. Das
-              Präkambrium dauert bis etwa 21:09 Uhr, fast 88 % des Tages. Erst dann beginnt das Paläozoikum (Erdaltertum) mit
+              Präkambrium (mit Hadaikum, Archaikum und Proterozoikum) dauert bis etwa 21:09 Uhr, fast 88 % des Tages. Erst dann beginnt das Paläozoikum (Erdaltertum) mit
               dem Kambrium, in dem viele Tiergruppen mit Hartteilen auftreten.
           - type: table
             caption: Die vier großen Zeitalter
@@ -82,14 +87,15 @@ blocks:
               Der Übergang vom Wasser an Land dauerte viele Millionen Jahre. Ein Fossil zeigt ihn: Tiktaalik, etwa 375 Millionen
               Jahre alt, auf der Uhr gegen 22:01 Uhr. Zu jedem Teil seines Körpers gehört eine Aufgabe, weil seine Umwelt flaches Wasser war:
 
-              - **Kiemen und Schuppen:** Bau wie bei Fischen, darum konnte er im Wasser atmen und schwimmen.
-              - **Hals und flacher Kopf:** Er konnte den Kopf unabhängig vom Körper drehen und im flachen Wasser an der Oberfläche schnappen.
+              - **Kiemen:** Bau wie bei Fischen, darum konnte er im Wasser atmen.
+              - **Schuppen:** Sie schützen die Haut, darum konnte er im flachen Wasser über Steine und Pflanzen gleiten.
+              - **Hals und flacher Kopf:** Er konnte den Kopf unabhängig vom Körper drehen, und der flache Kopf passte ins flache Wasser, darum konnte er an der Oberfläche nach Beute schnappen.
               - **Rippen und Lungen:** Die Rippen stützten den Körper, wenn er auf dem Grund lag. Wohl hatte er auch Lungen, darum konnte er Luft an der
                 Oberfläche atmen, wenn das Wasser sauerstoffarm war.
               - **Knochen in den Flossen mit einem Gelenk wie ein Handgelenk:** Er konnte sich auf dem Grund abstützen, weil die Flosse
                 Knochen hatte, die tragen.
 
-              Das heißt nicht, dass Tiktaalik an Land gehen wollte. Tiere mit solchen Merkmalen überlebten im flachen Wasser besser
+              Aus solchen Merkmalen konnten sich über viele Millionen Jahre Gliedmaßen entwickeln, die das Gewicht auch an Land tragen. Das geschah Schritt für Schritt, durch Selektion. Es heißt nicht, dass Tiktaalik an Land gehen wollte. Tiere mit solchen Merkmalen überlebten im flachen Wasser besser
               und hatten mehr Nachkommen, wie bei den Käfern. Ein Fund wie Tiktaalik zeigt Merkmale aus zwei Gruppen. Er muss
               aber nicht der direkte Vorfahr der Landwirbeltiere sein.
       - type: definition
@@ -102,7 +108,7 @@ blocks:
         title: Merke
         blocks:
           - type: text
-            text: Das Präkambrium ist fast der ganze Tag. Dinosaurier (ohne die Vögel) gibt es gut 50 Minuten, und der Mensch kommt in den letzten Sekunden.
+            text: Das Präkambrium ist fast der ganze Tag. Dinosaurier (ohne die Vögel) gibt es nur einen kleinen Teil des Tages, und der Mensch kommt in den letzten Sekunden.
   - type: section
     id: uebung
     title: Aufgaben
@@ -152,6 +158,19 @@ blocks:
           - answer: 2
             message: "2 sind die Millionen Jahre. Auf der Uhr ist das viel weniger, weil eine ganze Minute für 3,2 Millionen Jahre steht."
         explanation: 2 geteilt durch 3,2 sind etwa 0,63 Minuten, das sind etwa 38 Sekunden. So wenig Unterschied in der Uhr ist der Unterschied der Messwerte.
+      - type: matching
+        id: zeitalter-zuordnen
+        text: In welches Zeitalter gehört jeder Fund? Ordne nach seinem Alter zu.
+        pairs:
+          - left: Älteste Lebensspuren, etwa 3,8 Milliarden Jahre alt
+            right: Präkambrium
+          - left: Tiktaalik, etwa 375 Millionen Jahre alt
+            right: Paläozoikum
+          - left: Archaeopteryx, etwa 150 Millionen Jahre alt
+            right: Mesozoikum
+          - left: Älteste Funde des Homo sapiens, etwa 300 000 Jahre alt
+            right: Känozoikum
+        explanation: Die Grenzen liegen bei 539, 252 und 66 Millionen Jahren vor heute. Tiktaalik liegt zwischen 539 und 252, Archaeopteryx zwischen 252 und 66, und der Mensch jünger als 66.
       - type: single-choice
         id: fossil-devon
         text: Ein Fossil aus dem Devon hat Schuppen, Kiemen und Flossen mit kräftigen Knochen. Es wurde in Schichten eines flachen Gewässers gefunden. Was schließt du daraus?

@@ -44,14 +44,18 @@ export function eventClock(vorMio: number): string {
   return formatClock(sec, rest >= 60 ? "seconds" : "tenths");
 }
 
-/** A number of millions of years as text: "375 Mio. Jahre" or "300 000 Jahre", with the German decimal comma. */
-export function formatYears(vorMio: number): string {
-  if (vorMio >= 1) {
-    const text = Number.isInteger(vorMio) ? String(vorMio) : String(vorMio).replace(".", ",");
-    return vorMio >= 1000 ? `${(vorMio / 1000).toString().replace(".", ",")} Mrd. Jahre` : `${text} Mio. Jahre`;
-  }
+/** A number of millions of years as text: "375 Mio. Jahren" or "300 000 Jahren" (dative, "vor ..."), with the German decimal comma. */
+export function formatYears(vorMio: number, noun: "Jahren" | "Jahre" = "Jahren"): string {
+  if (vorMio >= 1000) return `${(vorMio / 1000).toString().replace(".", ",")} Mrd. ${noun}`;
+  if (vorMio >= 1) return `${String(Math.round(vorMio * 100) / 100).replace(".", ",")} Mio. ${noun}`;
   const years = Math.round(vorMio * 1_000_000);
-  return `${String(years).replace(/\B(?=(\d{3})+(?!\d))/g, " ")} Jahre`;
+  return `${String(years).replace(/\B(?=(\d{3})+(?!\d))/g, " ")} ${noun}`;
+}
+
+/** The length of the window of a zoom level in millions of years. */
+export function windowYears(level: number): number {
+  const start = WINDOW_START[level] ?? 0;
+  return ((DAY - start) / DAY) * ERDE_MIO;
 }
 
 /** The position of a second of the day in a strip of the given width for a zoom level. */

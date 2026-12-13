@@ -33,9 +33,9 @@
   }
 - {
     titel: Erste Dinosaurier,
-    vorMio: 225,
-    ab: 1,
-    text: "Dinosaurier entstehen in der Trias, vor etwa 225 bis 230 Millionen Jahren. Das Datum ist eine Näherung.",
+    vorMio: 235,
+    ab: 0,
+    text: "Die ersten Dinosaurier gibt es in der Trias, vor etwa 230 bis 240 Millionen Jahren. Das Datum ist eine Näherung, die Funde sind selten.",
   }
 - {
     titel: Archaeopteryx,

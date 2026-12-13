@@ -12,6 +12,7 @@ import {
   seconds,
   textColour,
   visibleEvents,
+  windowYears,
   xOf,
   type Era,
   type Event,
@@ -32,10 +33,13 @@ test("the clock follows the age of the earth: landing on land after 22 o'clock, 
 });
 
 test("years are written with units and the German comma", () => {
-  expect(formatYears(375)).toBe("375 Mio. Jahre");
-  expect(formatYears(251.9)).toBe("251,9 Mio. Jahre");
-  expect(formatYears(0.3)).toBe("300 000 Jahre");
-  expect(formatYears(3800)).toBe("3,8 Mrd. Jahre");
+  expect(formatYears(375)).toBe("375 Mio. Jahren");
+  expect(formatYears(251.9)).toBe("251,9 Mio. Jahren");
+  expect(formatYears(0.3)).toBe("300 000 Jahren");
+  expect(formatYears(3800)).toBe("3,8 Mrd. Jahren");
+  expect(formatYears(3.15, "Jahre")).toBe("3,15 Mio. Jahre");
+  expect(Math.round(windowYears(1))).toBe(378);
+  expect(Math.round(windowYears(3) * 100)).toBe(315);
 });
 
 test("every period lies inside its era, the periods follow one another and each row covers the whole day", () => {
