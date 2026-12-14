@@ -134,9 +134,9 @@ einen Tag mit 24 Stunden dar und siehst, wann Tiktaalik, die Dinosaurier und wir
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Quallen gab es damals noch nicht, sonst wären sie im Gestein zu finden. – Das Fehlen im Gestein beweist nicht, dass es sie nicht gab. Quallen bestehen fast nur aus Wasser und hinterlassen kaum Spuren.
   - ✗ Quallen lebten in anderen Gewässern, darum liegen ihre Reste in anderen Steinbrüchen. – Das könnte sein, ist aber nicht der Grund, der hier zwingend ist. Auch im selben Meer findet man kaum Quallen.
-  - ✓ Das Fehlen beweist nichts. Quallen haben keine Hartteile und zerfallen rasch, darum werden sie kaum Fossilien. – Richtig. Der Fossilbericht ist verzerrt: Tiere mit Hartteilen bleiben viel häufiger erhalten als Weichtiere.
+  - ✓ Das beweist nichts. Quallen haben keine Hartteile und werden kaum Fossilien. – Richtig. Der Fossilbericht ist verzerrt: Tiere mit Hartteilen bleiben viel häufiger erhalten als Weichtiere.
   - ✗ Die Muscheln haben die Quallen verdrängt, darum blieben von ihnen keine Reste. – Verdrängung erklärt nicht, warum Reste fehlen. Auch verdrängte Arten würden Reste hinterlassen, wenn sie Hartteile hätten.
-- Lösung: Das Fehlen beweist nichts. Quallen haben keine Hartteile und zerfallen rasch, darum werden sie kaum Fossilien.
+- Lösung: Das beweist nichts. Quallen haben keine Hartteile und werden kaum Fossilien.
 - Erklärung: Wer keine Hartteile hat, wird selten Fossil. Aus dem Fehlen eines Fossils folgt nicht, dass es die Art nicht gab.
 - Link: [../?via=tutor#muschel-qualle](../?via=tutor#muschel-qualle)
 

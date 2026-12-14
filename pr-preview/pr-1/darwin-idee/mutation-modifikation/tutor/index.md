@@ -144,10 +144,10 @@ siehst du die Spuren dieser Geschichte im Gestein: Fossilien und die Zeitleiste 
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Eine Mutation geht auf die Kinder über, denn was im Erbgut steht, wird vererbt. – Vererbt wird eine Mutation nur, wenn sie in einer Keimzelle liegt. Eine Mutation in einer Hautzelle bleibt beim Menschen, bei dem sie entstand.
-  - ✓ Sie entstehen nie gezielt, sondern zufällig. Ob sie nützen, schaden oder nichts ausmachen, hängt von der Umwelt ab. – Richtig. Die dunkle Form des Birkenspanners nützte auf rußiger Rinde und schadete auf heller Rinde.
+  - ✓ Sie entstehen nie gezielt. Ob sie nützen oder schaden, hängt von der Umwelt ab. – Richtig. Die dunkle Form des Birkenspanners nützte auf rußiger Rinde und schadete auf heller Rinde.
   - ✗ Sie sind schädlich, weil sie die geordnete Reihenfolge der DNA durcheinanderbringen. – Viele Mutationen bleiben ohne Folgen, manche schaden, manche nützen je nach Umwelt.
   - ✗ Sie treten auf, wenn Strahlung oder Gift auf das Lebewesen wirkt, sonst bleibt das Erbgut gleich. – Mutationen können auch spontan entstehen, wenn beim Kopieren der DNA ein Fehler passiert.
-- Lösung: Sie entstehen nie gezielt, sondern zufällig. Ob sie nützen, schaden oder nichts ausmachen, hängt von der Umwelt ab.
+- Lösung: Sie entstehen nie gezielt. Ob sie nützen oder schaden, hängt von der Umwelt ab.
 - Erklärung: Mutationen sind zufällig und ungerichtet. Die Umwelt entscheidet über ihren Nutzen.
 - Link: [../?via=tutor#mutation-urteil](../?via=tutor#mutation-urteil)
 
