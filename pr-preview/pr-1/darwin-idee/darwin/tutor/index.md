@@ -124,7 +124,7 @@ niemand etwas plant?
 - Aufgabe: Auf einer Insel mit schwarzem Lavagestein stieg der Anteil dunkler Mäuse von 10 % auf 80 %. Greifvögel jagen die Mäuse. Dann bedeckt ein Vulkanausbruch die Insel mit hellem Aschesand. Was erwartest du für die nächsten Generationen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Die dunklen Mäuse färben sich dem Sand an und sind schon nach wenigen Tagen alle hell. – Ein einzelnes Tier verändert sein Fell nicht, weil sich der Boden ändert. Fell gehört zum Erbgut, es ändert sich nur der Anteil in der Population.
+  - ✗ Die Greifvögel suchen sich nun andere Beute, darum ändert sich bei den Mäusen nichts. – Auf hellem Sand sehen die Greifvögel dunkle Mäuse besser. Sie fressen dann mehr dunkle, und der Anteil ändert sich.
   - ✗ Der Anteil dunkler Mäuse steigt weiter, weil sich ihr dunkles Fell auf der Insel bewährt hat. – Dunkle Mäuse haben sich nur auf dunklem Gestein bewährt. Auf hellem Sand fallen sie den Greifvögeln auf.
   - ✗ Der Anteil bleibt bei 80 %, denn eine einmal angepasste Population ändert sich nicht mehr. – Angepasst ist eine Population immer nur an die Umwelt von heute. Ändert sich der Boden, ändert sich auch, wer überlebt.
   - ✓ Helle Tiere sind nun besser getarnt, haben mehr Junge und werden dadurch häufiger. – Richtig. Dieselbe Auswahl wirkt jetzt in die andere Richtung, weil der Boden sich geändert hat. Die helle Fellfarbe war in der Population noch da.
@@ -165,7 +165,7 @@ niemand etwas plant?
   - ✗ Ida sagt, es sei Züchtung, weil der Raubfisch bestimmte Fische gezielt auswählt. – Bei der Züchtung wählt ein Mensch mit einem Ziel aus. Ein Raubfisch hat kein Ziel, er jagt nur, und doch wirkt seine Auswahl.
   - ✗ Tarik sagt, es sei Zufall, weil ein Raubfisch kein Ziel hat und deshalb nichts auswählen kann. – Auswahl braucht kein Ziel. Hier trifft es vor allem die großen Fische, darum verschiebt sich der Durchschnitt in eine Richtung. Reiner Zufall träfe große und kleine gleich oft.
   - ✓ Lena sagt, es sei Selektion, weil kleinere Fische öfter überleben und mehr Junge haben. – Richtig. Die Fische unterscheiden sich in der Größe, die Größe ist erblich, und der Raubfisch wählt aus, ohne ein Ziel zu haben.
-  - ✗ Karim sagt, jeder Fisch sei kleiner geworden, weil das Wasser zu wenig Futter bot. – Wer im Leben kleiner bleibt, vererbt das nicht. Es erklärt auch nicht, warum der Durchschnitt über Generationen sinkt.
+  - ✗ Karim sagt, die Fische seien kleiner geworden, weil das Wasser zu wenig Futter bot. – Wer im Leben kleiner bleibt, vererbt das nicht. Es erklärt auch nicht, warum der Durchschnitt über Generationen sinkt.
 - Lösung: Lena sagt, es sei Selektion, weil kleinere Fische öfter überleben und mehr Junge haben.
 - Erklärung: Der Raubfisch wählt aus, ohne Ziel. Die kleineren Fische haben mehr Nachkommen. Das ist Selektion, keine Züchtung.
 - Link: [../?via=tutor#reiher](../?via=tutor#reiher)

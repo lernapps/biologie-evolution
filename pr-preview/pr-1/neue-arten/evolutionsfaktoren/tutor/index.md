@@ -120,7 +120,7 @@ Auswahl und Zufall auf beiden Seiten verschieden wirken und wie so zwei Arten en
   - ✗ Die Farbe, die zuerst verschwindet, war die schlechter angepasste. – Im Modell gab es keine Auswahl. Welche Farbe verschwindet, entscheidet allein der Zufall.
   - ✗ Große Populationen entwickeln sich schneller, weil mehr Tiere mehr Veränderungen bringen. – Die Zahlen zeigen nur, wie stark Zufall wirkt, nicht wie schnell eine Population sich entwickelt.
   - ✓ Der Zufall verschiebt Anteile bei wenigen Tieren viel stärker als bei vielen. – Richtig. Bei wenigen Tieren verschiebt Zufall die Anteile stark, bei vielen gleicht er sich aus.
-  - ✗ In kleinen Populationen wirkt die Selektion stärker, weil jedes Tier einzeln ausgewählt wird. – Im Modell gibt es keine Selektion. Gezeigt wird die Gendrift.
+  - ✗ In kleinen Populationen wirkt die Selektion stärker, weil Tiere einzeln ausgewählt werden. – Im Modell gibt es keine Selektion. Gezeigt wird die Gendrift.
 - Lösung: Der Zufall verschiebt Anteile bei wenigen Tieren viel stärker als bei vielen.
 - Erklärung: Gendrift wirkt in kleinen Populationen stark, in großen schwach.
 - Link: [../?via=tutor#drift-daten](../?via=tutor#drift-daten)
@@ -131,8 +131,8 @@ Auswahl und Zufall auf beiden Seiten verschieden wirken und wie so zwei Arten en
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Sobald die Art wieder wächst, kommt die verlorene Variation von selbst zurück. – Variation wächst nicht mit der Zahl der Tiere. Verlorene Varianten kommen nicht zurück, neue entstehen nur durch Mutation.
-  - ✗ Die Tiere haben sich im Flaschenhals nicht verändert, sie wurden nur weniger. – Genau der Zufall im Flaschenhals hat die Anteile der Varianten stark verändert.
-  - ✗ Selektion sorgte dafür, dass im Flaschenhals nur die besten Varianten übrig blieben. – Wer bei so einer Katastrophe überlebt, entscheidet oft der Zufall, nicht die Eignung.
+  - ✗ Die Tiere haben sich im Flaschenhals nicht verändert, sie wurden weniger. – Genau der Zufall im Flaschenhals hat die Anteile der Varianten stark verändert.
+  - ✗ Selektion sorgte dafür, dass im Flaschenhals die besten Varianten übrig blieben. – Wer bei so einer Katastrophe überlebt, entscheidet oft der Zufall, nicht die Eignung.
   - ✓ Wenige Überlebende verloren zufällig Varianten, und neue schafft nur Mutation. – Richtig. Verlorene Varianten kommen durch das Wachsen der Population nicht zurück. Neue entstehen nur durch Mutation.
 - Lösung: Wenige Überlebende verloren zufällig Varianten, und neue schafft nur Mutation.
 - Erklärung: Ein Flaschenhals verkleinert die Variation durch Zufall, und sie wächst nur langsam durch Mutation wieder.
@@ -144,9 +144,9 @@ Auswahl und Zufall auf beiden Seiten verschieden wirken und wie so zwei Arten en
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Ohne Vögel wählt niemand aus, es kann Zufall sein, und ein zweiter Lauf kann anders enden. – Richtig. Erst wenn ein Ergebnis bei vielen Wiederholungen in dieselbe Richtung geht, spricht das für Selektion.
-  - ✗ Dunkle Käfer sind nie besser angepasst, sie fallen auf jedem Boden stärker auf als helle. – Das hängt von der Umwelt ab. Auf dunklem Boden sind sie besser getarnt.
-  - ✗ Aus einem Modell darf man nie etwas über die Natur schließen, es ist ja nur gerechnet. – Modelle helfen beim Erklären. Man muss nur wissen, was sie enthalten.
-  - ✗ Der Anteil kann sich nur durch eine Mutation ändern, darum muss im Modell eine passiert sein. – Im Modell gibt es keine Mutation. Der Anteil ändert sich durch Zufall bei der Fortpflanzung.
+  - ✗ Dunkle Käfer sind schlechter angepasst, sie fallen auf dem Boden stärker auf als helle. – Das hängt von der Umwelt ab. Auf dunklem Boden sind sie besser getarnt.
+  - ✗ Aus einem Modell kann man wenig über die Natur schließen, es ist ja gerechnet. – Modelle helfen beim Erklären. Man muss nur wissen, was sie enthalten.
+  - ✗ Der Anteil ändert sich durch eine Mutation, darum muss im Modell eine passiert sein. – Im Modell gibt es keine Mutation. Der Anteil ändert sich durch Zufall bei der Fortpflanzung.
 - Lösung: Ohne Vögel wählt niemand aus, es kann Zufall sein, und ein zweiter Lauf kann anders enden.
 - Erklärung: Ein einzelner Lauf ohne Auswahl zeigt Zufall. Selektion erkennt man daran, dass viele Läufe in dieselbe Richtung gehen.
 - Link: [../?via=tutor#drift-fehler](../?via=tutor#drift-fehler)

@@ -143,7 +143,7 @@ Stammbaum.
   - ✗ Dass sich die Dinosaurier länger gehalten haben, als es auf der Uhr aussieht. – Die Uhr zeigt die Zeit maßstabsgetreu. Dinosaurier ohne Vögel sind vor etwa 66 Millionen Jahren ausgestorben.
   - ✓ Dass der Maßstab stark staucht: Eine einzige Minute dort sind Millionen Jahre. – Richtig. Die Uhr verkürzt stark. Gut 20 Minuten auf der Uhr sind mehr als 60 Millionen Jahre.
   - ✗ Dass Menschen und Dinosaurier eine Zeit lang gleichzeitig auf der Erde gelebt haben. – Den Homo sapiens gibt es erst seit etwa 300 000 Jahren, also lange nach den Dinosauriern.
-  - ✗ Dass die Uhr nur die Dinosaurierzeit zeigt, der Mensch kommt auf ihr gar nicht vor. – Die Uhr zeigt die ganze Erdgeschichte. Der Homo sapiens erscheint um 23:59:54 Uhr.
+  - ✗ Dass die Uhr die Dinosaurierzeit zeigt und der Mensch auf ihr nicht vorkommt. – Die Uhr zeigt die ganze Erdgeschichte. Der Homo sapiens erscheint um 23:59:54 Uhr.
 - Lösung: Dass der Maßstab stark staucht: Eine einzige Minute dort sind Millionen Jahre.
 - Erklärung: Zeit auf der Uhr ist stark gestaucht. Eine Minute der Uhr steht für etwa 3,2 Millionen Jahre, 20 Minuten also für etwa 66 Millionen Jahre.
 - Link: [../?via=tutor#dinos-mensch](../?via=tutor#dinos-mensch)
@@ -173,10 +173,10 @@ Stammbaum.
 - Aufgabe: Ein Fossil aus dem Devon hat Schuppen, Kiemen und Flossen mit kräftigen Knochen. Es wurde in Schichten eines flachen Gewässers gefunden. Was schließt du daraus?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Es lebte als reines Landtier, weil Knochen in den Flossen nur zum Laufen dienen. – Kiemen brauchen Wasser. Knochen in den Flossen können auch zum Abstützen im flachen Wasser dienen.
+  - ✗ Es lebte als Landtier, weil Knochen in den Flossen zum Laufen dienen. – Kiemen brauchen Wasser. Knochen in den Flossen können auch zum Abstützen im flachen Wasser dienen.
   - ✗ Es ist der direkte Vorfahr aller heutigen Landwirbeltiere und lief schon an Land. – Ein Fund mit Merkmalen zweier Gruppen zeigt, wie ein Übergang aussehen konnte. Ob er der direkte Vorfahr ist, lässt sich so nicht sagen.
   - ✓ Es lebte im Flachwasser und stützte sich mit den Flossen am Grund ab. – Richtig. Kiemen und Schuppen gehören zum Wasser, Knochen in den Flossen tragen Gewicht.
-  - ✗ Es war ein ganz gewöhnlicher Fisch, denn Knochen in den Flossen haben alle Fische. – Die meisten Fische haben Flossen mit dünnen Strahlen. Knochen, die Gewicht tragen, passen zu Tieren auf dem Weg an Land.
+  - ✗ Es war ein gewöhnlicher Strahlenflosser, denn Schuppen und Kiemen passen zu jedem Fisch. – Die meisten Fische haben Flossen mit dünnen Strahlen. Knochen, die Gewicht tragen, passen zu Tieren auf dem Weg an Land.
 - Lösung: Es lebte im Flachwasser und stützte sich mit den Flossen am Grund ab.
 - Erklärung: Bau und Umwelt hängen zusammen. Kiemen verlangen Wasser, tragende Knochen in den Flossen erlauben das Abstützen.
 - Link: [../?via=tutor#fossil-devon](../?via=tutor#fossil-devon)

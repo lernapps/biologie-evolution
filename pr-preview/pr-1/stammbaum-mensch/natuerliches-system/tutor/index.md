@@ -118,8 +118,8 @@ zu seinen nächsten Verwandten und siehst, was Fossilfunde über seine Geschicht
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Tarik hat recht, denn Aussehen und Lebensweise zeigen die Verwandtschaft am besten. – Aussehen und Lebensweise können täuschen. Das System ordnet nach gemeinsamen Vorfahren.
   - ✓ Wolf und Fuchs teilen eine Familie, die Katze gehört nur zur selben Ordnung. – Richtig. Wolf und Fuchs teilen mehr Stufen, ihr gemeinsamer Vorfahr liegt näher an der Gegenwart.
-  - ✗ Alle drei sind gleich eng verwandt, denn alle drei gehören zu den Raubtieren. – Raubtiere ist die Ordnung, die alle drei teilen. Wolf und Fuchs teilen darüber hinaus die Familie.
-  - ✗ Verwandtschaft lässt sich mit dem System nicht ablesen, es dient nur dem Benennen. – Das natürliche System bildet Verwandtschaft ab. Jede Gruppe entspricht einem Ast im Stammbaum.
+  - ✗ Die drei sind gleich eng verwandt, denn sie gehören zu den Raubtieren. – Raubtiere ist die Ordnung, die alle drei teilen. Wolf und Fuchs teilen darüber hinaus die Familie.
+  - ✗ Verwandtschaft lässt sich mit dem System nicht ablesen, es dient dem Benennen. – Das natürliche System bildet Verwandtschaft ab. Jede Gruppe entspricht einem Ast im Stammbaum.
 - Lösung: Wolf und Fuchs teilen eine Familie, die Katze gehört nur zur selben Ordnung.
 - Erklärung: Wer mehr Stufen teilt, ist näher verwandt. Wolf und Fuchs teilen eine Familie, die Katze nur die Ordnung.
 - Link: [../?via=tutor#fuchs-katze](../?via=tutor#fuchs-katze)
@@ -129,23 +129,23 @@ zu seinen nächsten Verwandten und siehst, was Fossilfunde über seine Geschicht
 - Aufgabe: Der Goldschakal heißt Canis aureus, der Wolf Canis lupus. Was folgt daraus für ihre Stellung im System?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Beide sind dieselbe Art, nur mit verschiedenen Namen, denn beide tragen den Namen Canis. – Eine Art hat einen eigenen zweiten Namen. Wolf und Goldschakal sind zwei Arten, die zu einer Gattung gehören.
+  - ✗ Beide sind dieselbe Art, mit verschiedenen Namen, denn beide tragen den Namen Canis. – Eine Art hat einen eigenen zweiten Namen. Wolf und Goldschakal sind zwei Arten, die zu einer Gattung gehören.
   - ✗ Sie gehören in dieselbe Familie, aber in verschiedene Gattungen, weil ihre zweiten Namen verschieden sind. – Der erste Name nennt die Gattung. Ist er gleich, ist die Gattung gleich. Der zweite Name trennt nur die Arten.
   - ✓ Sie gehören zur selben Gattung. Damit gehören sie auch in dieselbe Familie und Ordnung. – Richtig. Der erste Name ist der Gattungsname. Jede Gattung steckt in einer Familie, diese in einer Ordnung.
-  - ✗ Sie sind nur entfernt verwandt, weil sich ihre Artnamen unterscheiden und Arten getrennte Gruppen sind. – Zwei Arten derselben Gattung sind eng verwandt. Je mehr Stufen zwei Lebewesen teilen, desto näher sind sie verwandt.
+  - ✗ Sie sind entfernt verwandt, weil sich ihre Artnamen unterscheiden und Arten getrennte Gruppen sind. – Zwei Arten derselben Gattung sind eng verwandt. Je mehr Stufen zwei Lebewesen teilen, desto näher sind sie verwandt.
 - Lösung: Sie gehören zur selben Gattung. Damit gehören sie auch in dieselbe Familie und Ordnung.
 - Erklärung: Der erste Teil des wissenschaftlichen Namens ist die Gattung. Wer die Gattung teilt, teilt auch alle größeren Gruppen.
 - Link: [../?via=tutor#gattung](../?via=tutor#gattung)
 
 ### Aufgabe wal-system
 
-- Aufgabe: Ein Wal lebt im Wasser, hat eine Flosse und eine stromlinienförmige Gestalt wie ein Hai. Trotzdem steht er im System bei den Säugetieren. Warum?
+- Aufgabe: Ein Wal hat eine Stromlinienform, atmet mit Lungen, säugt seine Jungen mit Milchdrüsen und hat in der Flosse Knochen wie in einem Arm. Welche Zuordnung stimmt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die Form täuscht. Lungen, Milchdrüsen und Flossenknochen sind homolog zu Säugetieren. – Richtig. Homologe Merkmale zeigen den gemeinsamen Vorfahren, ähnliche Formen durch gleiche Umwelt täuschen.
-  - ✗ Weil Wale an Land geboren werden, später ins Wasser wechseln und dort wie Fische leben. – Wale leben ihr ganzes Leben im Wasser, auch bei der Geburt.
-  - ✗ Weil das System nach der Lebensweise ordnet und es auch Säugetiere im Wasser gibt. – Das System ordnet nicht nach der Lebensweise, sondern nach Verwandtschaft.
-  - ✗ Weil man Wale aus alter Gewohnheit so einordnet, obwohl sie eigentlich Fischen ähneln. – Die Einordnung beruht auf Merkmalen, die gemeinsamen Ursprung zeigen.
-- Lösung: Die Form täuscht. Lungen, Milchdrüsen und Flossenknochen sind homolog zu Säugetieren.
-- Erklärung: Das System ordnet nach homologen Merkmalen. Äußere Ähnlichkeit durch gleiche Umwelt zählt nicht.
+  - ✓ Lunge, Milchdrüsen und Flossenknochen zeigen Verwandtschaft mit Säugetieren. Die Stromlinienform ist eine Anpassung ans Wasser. – Richtig. Homologe Merkmale zeigen den gemeinsamen Vorfahren, die Form ähnelt Fischen durch gleiche Umwelt.
+  - ✗ Die Stromlinienform zeigt Verwandtschaft mit Fischen. Lunge und Milchdrüsen sind Anpassungen ans Wasser. – Lungen und Milchdrüsen gehören zu den Säugetieren. Die Stromlinienform gleicht nur die Umwelt an.
+  - ✗ Die Flossenknochen zeigen Verwandtschaft mit Fischen. Die Milchdrüsen sind ein Zufall ohne Bedeutung. – Die Knochen in der Walflosse entsprechen den Armknochen anderer Säugetiere, nicht den Flossenstrahlen der Fische.
+  - ✗ Alle vier Merkmale sind Anpassungen ans Wasser und sagen nichts über Verwandtschaft. – Lunge, Milchdrüsen und Flossenknochen sind keine Anpassungen ans Wasser, sie sind von Säugetier-Vorfahren geerbt.
+- Lösung: Lunge, Milchdrüsen und Flossenknochen zeigen Verwandtschaft mit Säugetieren. Die Stromlinienform ist eine Anpassung ans Wasser.
+- Erklärung: Verwandtschaft zeigen Merkmale mit gemeinsamem Ursprung. Eine ähnliche Form durch gleiche Umwelt täuscht sie nur vor.
 - Link: [../?via=tutor#wal-system](../?via=tutor#wal-system)

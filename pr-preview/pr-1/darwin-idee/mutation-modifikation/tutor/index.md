@@ -105,6 +105,8 @@ Die Umwelt verändert Merkmale, aber nicht das Erbgut. Vererbt wird nur, was sic
 
 - Aufgabe `neue-farbe` (unten)
 
+- Aufgabe `haut-mutation` (unten)
+
 ### Wie es weitergeht
 
 Damit kennst du Darwins Gedanken und woher die Unterschiede kommen, auf die die Auswahl wirkt. Im nächsten Kapitel
@@ -141,18 +143,31 @@ siehst du die Spuren dieser Geschichte im Gestein: Fossilien und die Zeitleiste 
 - Aufgabe: Welche Aussage über Mutationen stimmt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Jede Mutation geht auf die Kinder über, denn alles, was im Erbgut steht, wird vererbt. – Vererbt wird eine Mutation nur, wenn sie in einer Keimzelle liegt. Eine Mutation in einer Hautzelle bleibt beim Menschen, bei dem sie entstand.
-  - ✓ Sie entstehen zufällig. Ob sie nützen, schaden oder nichts ausmachen, hängt von der Umwelt ab. – Richtig. Die dunkle Form des Birkenspanners nützte auf rußiger Rinde und schadete auf heller Rinde.
-  - ✗ Sie sind immer schädlich, weil sie die geordnete Reihenfolge der DNA durcheinanderbringen. – Viele Mutationen bleiben ohne Folgen, manche schaden, manche nützen je nach Umwelt.
-  - ✗ Sie treten nur auf, wenn Strahlung oder Gift auf das Lebewesen wirkt, sonst bleibt das Erbgut gleich. – Mutationen können auch spontan entstehen, wenn beim Kopieren der DNA ein Fehler passiert.
-- Lösung: Sie entstehen zufällig. Ob sie nützen, schaden oder nichts ausmachen, hängt von der Umwelt ab.
+  - ✗ Eine Mutation geht auf die Kinder über, denn was im Erbgut steht, wird vererbt. – Vererbt wird eine Mutation nur, wenn sie in einer Keimzelle liegt. Eine Mutation in einer Hautzelle bleibt beim Menschen, bei dem sie entstand.
+  - ✓ Sie entstehen nie gezielt, sondern zufällig. Ob sie nützen, schaden oder nichts ausmachen, hängt von der Umwelt ab. – Richtig. Die dunkle Form des Birkenspanners nützte auf rußiger Rinde und schadete auf heller Rinde.
+  - ✗ Sie sind schädlich, weil sie die geordnete Reihenfolge der DNA durcheinanderbringen. – Viele Mutationen bleiben ohne Folgen, manche schaden, manche nützen je nach Umwelt.
+  - ✗ Sie treten auf, wenn Strahlung oder Gift auf das Lebewesen wirkt, sonst bleibt das Erbgut gleich. – Mutationen können auch spontan entstehen, wenn beim Kopieren der DNA ein Fehler passiert.
+- Lösung: Sie entstehen nie gezielt, sondern zufällig. Ob sie nützen, schaden oder nichts ausmachen, hängt von der Umwelt ab.
 - Erklärung: Mutationen sind zufällig und ungerichtet. Die Umwelt entscheidet über ihren Nutzen.
 - Link: [../?via=tutor#mutation-urteil](../?via=tutor#mutation-urteil)
 
 ### Aufgabe neue-farbe
 
-- Aufgabe: Eine neue Farbe kann sich in einer Population ausbreiten. Bringe die Schritte in die richtige Reihenfolge.
+- Aufgabe: Eine Käferpopulation lebt auf grünem Moos. Durch eine Mutation kommt ein grüner Käfer zur Welt. Bringe in die Reihenfolge, wie sich Grün in der Population ausbreitet.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Eine Mutation verändert das Erbgut einer Keimzelle., 2. Ein Nachkomme trägt die neue Eigenschaft., 3. Die Umwelt entscheidet, ob die Träger öfter überleben., 4. Über viele Generationen wird die Eigenschaft häufiger oder seltener.
-- Erklärung: Ohne Mutation in einer Keimzelle erbt niemand das neue Merkmal. Erst dann kann die Umwelt auswählen, und der Anteil verschiebt sich über Generationen.
+- Lösung: 1. Ein Käfer wird grün geboren, weil sich das Erbgut einer Keimzelle seiner Eltern verändert hat., 2. Vögel entdecken die grünen Käfer auf dem Moos schlechter als die braunen., 3. Grüne Käfer haben mehr überlebende Junge, und diese erben die grüne Farbe., 4. Nach vielen Generationen sind die meisten Käfer grün.
+- Erklärung: Zuerst muss die Mutation in einer Keimzelle liegen, sonst erbt niemand die neue Farbe. Danach wählt die Umwelt aus, und der Anteil verschiebt sich über Generationen.
 - Link: [../?via=tutor#neue-farbe](../?via=tutor#neue-farbe)
+
+### Aufgabe haut-mutation
+
+- Aufgabe: Ein Mensch bekommt durch viel Sonne eine Mutation in einer Hautzelle. Seine Kinder erben sie nicht. Warum nicht?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Mutationen durch Sonne sind schwächer als andere Mutationen und werden deshalb nicht vererbt. – Es gibt keine schwachen und starken Mutationen in diesem Sinn. Entscheidend ist, in welcher Zelle sie liegt.
+  - ✗ Die Haut heilt, und mit der Heilung verschwindet die Mutation aus dem ganzen Körper. – Die Mutation bleibt in den Nachkommen der Hautzelle, sie liegt nur nicht in den Keimzellen.
+  - ✓ Nur Mutationen in Eizellen oder Spermien kommen in ein Kind, Hautzellen werden nicht zu Keimzellen. – Richtig. Das Kind entsteht aus Keimzellen. Eine Mutation in einer Körperzelle bleibt beim Menschen.
+  - ✗ Mutationen, die im Lauf des Lebens entstehen, kann ein Mensch nie vererben, auch nicht aus Keimzellen. – Auch Mutationen, die später im Leben in Keimzellen entstehen, können weitergegeben werden.
+- Lösung: Nur Mutationen in Eizellen oder Spermien kommen in ein Kind, Hautzellen werden nicht zu Keimzellen.
+- Erklärung: Vererbt wird nur, was in einer Keimzelle liegt. Hautzellen gehören nicht dazu.
+- Link: [../?via=tutor#haut-mutation](../?via=tutor#haut-mutation)

@@ -129,15 +129,15 @@ einen Tag mit 24 Stunden dar und siehst, wann Tiktaalik, die Dinosaurier und wir
 
 ### Aufgabe muschel-qualle
 
-- Aufgabe: In einem Steinbruch findet man tausende Fossilien von Muscheln, aber nur ganz wenige Abdrücke von Quallen. Wie erklärst du das?
+- Aufgabe: In einem Steinbruch findet man tausende Muschelschalen, aber keinen einzigen Abdruck einer Qualle. Was lässt sich daraus schließen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Muscheln gab es früher viel häufiger als Quallen, darum blieb von ihnen mehr übrig. – Das wäre möglich, ist hier aber nicht der Grund. Quallen sind heute und früher zahlreich, sie hinterlassen nur selten Spuren.
-  - ✗ Quallen sind giftig, darum frisst sie kein Tier, und ihr Körper verwest nicht so schnell. – Auch giftige Tiere verwesen. Das Fehlen von Hartteilen ist der Grund.
-  - ✓ Eine Muschelschale ist hart und hält lange, ein Quallenkörper verwest meist rasch. – Richtig. Hartteile bleiben länger erhalten, Weichteile verwesen schnell. Darum ist der Fossilbericht verzerrt.
-  - ✗ Quallen leben im Meer, und im Wasser können Körper nicht zu Fossilien werden. – Die meisten Fossilien stammen aus ehemaligen Meeren oder Seen. Schlamm am Grund bettet Körper schnell ein.
-- Lösung: Eine Muschelschale ist hart und hält lange, ein Quallenkörper verwest meist rasch.
-- Erklärung: Hartteile bleiben erhalten, Weichteile fast nie. Darum findet man viel mehr Muscheln als Quallen.
+  - ✗ Quallen gab es damals noch nicht, sonst wären sie im Gestein zu finden. – Das Fehlen im Gestein beweist nicht, dass es sie nicht gab. Quallen bestehen fast nur aus Wasser und hinterlassen kaum Spuren.
+  - ✗ Quallen lebten in anderen Gewässern, darum liegen ihre Reste in anderen Steinbrüchen. – Das könnte sein, ist aber nicht der Grund, der hier zwingend ist. Auch im selben Meer findet man kaum Quallen.
+  - ✓ Das Fehlen beweist nichts. Quallen haben keine Hartteile und zerfallen rasch, darum werden sie kaum Fossilien. – Richtig. Der Fossilbericht ist verzerrt: Tiere mit Hartteilen bleiben viel häufiger erhalten als Weichtiere.
+  - ✗ Die Muscheln haben die Quallen verdrängt, darum blieben von ihnen keine Reste. – Verdrängung erklärt nicht, warum Reste fehlen. Auch verdrängte Arten würden Reste hinterlassen, wenn sie Hartteile hätten.
+- Lösung: Das Fehlen beweist nichts. Quallen haben keine Hartteile und zerfallen rasch, darum werden sie kaum Fossilien.
+- Erklärung: Wer keine Hartteile hat, wird selten Fossil. Aus dem Fehlen eines Fossils folgt nicht, dass es die Art nicht gab.
 - Link: [../?via=tutor#muschel-qualle](../?via=tutor#muschel-qualle)
 
 ### Aufgabe kohlenstoff
@@ -159,7 +159,7 @@ einen Tag mit 24 Stunden dar und siehst, wann Tiktaalik, die Dinosaurier und wir
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Die beiden Schichten sind ungefähr gleich alt, auch wenn die Orte weit entfernt sind. – Richtig. Eine kurzlebige, weit verbreitete Art ist ein Leitfossil. Wo sie vorkommt, ist die Schicht etwa so alt wie die Art.
   - ✗ Die Schicht im weiter entfernten Steinbruch ist deutlich älter als die im anderen. – Die Entfernung sagt nichts über das Alter. Entscheidend ist, wie lange die Art lebte.
-  - ✗ Man kann nichts sagen, denn Schichten entstehen an jedem Ort verschieden schnell. – Wie dick eine Schicht ist, hängt vom Ort ab. Das Alter lässt sich trotzdem vergleichen, wenn dieselbe kurzlebige, weit verbreitete Art darin steckt.
+  - ✗ Man kann nichts sagen, denn Schichten entstehen an verschiedenen Orten verschieden schnell. – Wie dick eine Schicht ist, hängt vom Ort ab. Das Alter lässt sich trotzdem vergleichen, wenn dieselbe kurzlebige, weit verbreitete Art darin steckt.
   - ✗ Die Ammoniten wanderten später in den zweiten Steinbruch, darum ist dort die Schicht jünger. – Wenn die Art dort in derselben Zeit lebte, liegt sie in gleich alten Schichten. Das Wandern ändert das nicht.
 - Lösung: Die beiden Schichten sind ungefähr gleich alt, auch wenn die Orte weit entfernt sind.
 - Erklärung: Eine Art, die weit verbreitet war und nur kurz lebte, ist ein Leitfossil. Sie kennzeichnet einen bestimmten Zeitabschnitt.
@@ -179,7 +179,7 @@ einen Tag mit 24 Stunden dar und siehst, wann Tiktaalik, die Dinosaurier und wir
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Archaeopteryx konnte nicht fliegen, darum ist er kein Vogel und sagt nichts über Vögel. – Federn und Flügel sind Vogelmerkmale, auch wenn unsicher ist, wie gut er flog. Verwandtschaft zeigt sich an Merkmalen, nicht an der Flugleistung.
-  - ✗ Archaeopteryx hatte gar keine Federn, sondern nur Schuppen wie ein heutiges Reptil. – Neben den Knochen sind Federn im Kalkstein abgedrückt. Das ist ein Kennzeichen der Vögel.
+  - ✗ Archaeopteryx hatte keine Federn, sondern Schuppen wie ein heutiges Reptil. – Neben den Knochen sind Federn im Kalkstein abgedrückt. Das ist ein Kennzeichen der Vögel.
   - ✗ Vögel stammen nicht von Reptilien ab, sondern von frühen Säugetieren, die fliegen lernten. – Vögel haben Merkmale mit Reptilien gemeinsam, zum Beispiel Eier mit Schale und Schuppen an den Füßen.
   - ✓ Er zeigt Verwandtschaft, kann aber auch ein Seitenzweig ohne Nachkommen sein. – Richtig. Ein Brückentier zeigt, dass Gruppen verwandt sind. Ob es ein Vorfahr oder ein Seitenzweig ist, lässt sich so nicht sagen.
 - Lösung: Er zeigt Verwandtschaft, kann aber auch ein Seitenzweig ohne Nachkommen sein.

@@ -82,7 +82,7 @@ Schnabel ist ein Bau, der zur Nahrung passt, weil Vögel mit dem passenden Schna
 
 Dass Selektion messbar ist, zeigten Forschende auf der Insel Daphne Major. In einer Dürre 1977 starben von etwa 1 200 Mittleren
 Grundfinken über 1 000. Es überlebten vor allem Vögel mit großen Schnäbeln, die auch harte Samen knacken konnten. Die Nachkommen
-hatten im Mittel einen etwa 3 bis 4 % tieferen Schnabel als die Vögel vor der Dürre (die Schnabeltiefe ist die Höhe des Schnabels am Ansatz). Kein einzelner Vogel hatte seinen Schnabel verändert.
+hatten im Mittel einen etwas tieferen Schnabel als die Vögel vor der Dürre (die Schnabeltiefe ist die Höhe des Schnabels am Ansatz). Kein einzelner Vogel hatte seinen Schnabel verändert.
 
 - **Geografische Isolation**: Geografische Isolation heißt, dass eine Barriere wie ein Fluss, ein Gebirge oder Meer eine Population in Teile trennt, die keine Erbanlagen mehr austauschen.
 
@@ -123,7 +123,7 @@ Erdgeschichte zeigt, wie viel Zeit dafür zur Verfügung stand.
 
 ### Aufgabe finken-deuten
 
-- Aufgabe: Nach der Dürre von 1977 hatten die Finken-Nachkommen im Mittel einen etwa 3 bis 4 % tieferen Schnabel. Karim sagt, die Vögel hätten ihre Schnäbel angestrengt benutzt und sie so stärker gemacht. Was ist die Erklärung nach dem, was du gelernt hast?
+- Aufgabe: Nach der Dürre von 1977 hatten die Finken-Nachkommen im Mittel einen etwas tieferen Schnabel. Karim sagt, die Vögel hätten ihre Schnäbel angestrengt benutzt und sie so stärker gemacht. Was ist die Erklärung nach dem, was du gelernt hast?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Karim hat recht, denn Körperteile, die man oft benutzt, werden kräftiger und das wird vererbt. – Eine durch Gebrauch erworbene Veränderung wird nicht vererbt.
@@ -142,7 +142,7 @@ Erdgeschichte zeigt, wie viel Zeit dafür zur Verfügung stand.
   - ✓ Ich prüfe, ob sie sich in der Natur mischen und fruchtbare Nachkommen haben. – Richtig. Das ist der biologische Artbegriff. Mischen sie sich fruchtbar, sind es noch eine Art. Nur wenn nicht mehr, sind es zwei.
   - ✗ Ich vergleiche Farbe und Körperbau. Unterscheiden sie sich deutlich, sind es zwei Arten. – Aussehen entscheidet nicht. Rassen einer Art sehen sehr verschieden aus.
   - ✗ Ich zähle, wie viele Jahre sie getrennt waren. Nach 1000 Jahren sind es zwei Arten. – Es gibt keine feste Zeit. Manche Gruppen brauchen Hunderttausende Jahre, andere nur wenige Hundert.
-  - ✗ Ich prüfe nur, welcher Boden dunkler ist, denn der Boden bestimmt, welche Art entsteht. – Der Boden erklärt die Farbe, sagt aber nichts darüber, ob sie sich fruchtbar mischen.
+  - ✗ Ich prüfe, welcher Boden dunkler ist, denn der Boden bestimmt, welche Art entsteht. – Der Boden erklärt die Farbe, sagt aber nichts darüber, ob sie sich fruchtbar mischen.
 - Lösung: Ich prüfe, ob sie sich in der Natur mischen und fruchtbare Nachkommen haben.
 - Erklärung: Zwei Arten sind getrennte Fortpflanzungsgemeinschaften. Das prüft man an der Fortpflanzung, nicht am Aussehen.
 - Link: [../?via=tutor#neue-art-pruefen](../?via=tutor#neue-art-pruefen)

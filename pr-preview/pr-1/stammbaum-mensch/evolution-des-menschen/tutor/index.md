@@ -50,7 +50,7 @@ Frage beantworten. Du brauchst dafür Stammbäume und Fossilien von den Seiten d
 ### Funde aus Afrika und Eurasien
 
 Die Tabelle zeigt Funde von Vorfahren und nahen Verwandten des heutigen Menschen mit ihrer Zeit und dem ungefähren Volumen des
-Gehirns. Die Werte sind Näherungen, die Quellen unterscheiden sich. Achte auf die Zeiten: Welche Arten gab es zur selben Zeit?
+Gehirns. Die Werte sind Näherungen, die Quellen unterscheiden sich (Quellen: Smithsonian Human Origins und Australian Museum). Achte auf die Zeiten: Welche Arten gab es zur selben Zeit?
 
 Fossilfunde im Überblick:
 - Art | Zeit in Mio. Jahren vor heute | Gehirn in cm³
@@ -125,7 +125,7 @@ zeigst du an Käfern und an Vögeln.
   - ✗ Das stimmt nicht, denn der Mensch stammt vom Gorilla ab, nicht vom Schimpansen. – Auch Gorillas sind eine heutige Spitze und kein Vorfahr des Menschen.
   - ✗ Das stimmt, denn Schimpansen sind einfacher gebaut und darum die älteren Verwandten. – Einfacher gebaut heißt nicht älter. Schimpansen hatten seit der Trennung genauso lange Zeit wie wir.
   - ✓ Schimpansen sind kein Vorfahr. Beide Linien teilen einen gemeinsamen Vorfahren. – Richtig. Beide Linien haben sich seit der Trennung weiterentwickelt.
-  - ✗ Das stimmt nicht, weil Menschen und Schimpansen nicht verwandt sind, sondern nur ähnlich aussehen. – Der Mensch gehört selbst zu den Menschenaffen. Sein nächster lebender Verwandter ist der Schimpanse.
+  - ✗ Das stimmt nicht, weil Menschen und Schimpansen nicht verwandt sind, sie sehen sich bloß ähnlich. – Der Mensch gehört selbst zu den Menschenaffen. Sein nächster lebender Verwandter ist der Schimpanse.
 - Lösung: Schimpansen sind kein Vorfahr. Beide Linien teilen einen gemeinsamen Vorfahren.
 - Erklärung: Verwandtschaft liest man an den Knoten. Mensch und Schimpanse haben einen gemeinsamen Vorfahren.
 - Link: [../?via=tutor#vom-affen](../?via=tutor#vom-affen)
@@ -135,10 +135,10 @@ zeigst du an Käfern und an Vögeln.
 - Aufgabe: Ida zeichnet für die Tabelle der Fossilfunde eine Reihe mit Pfeilen von Sahelanthropus bis Homo sapiens. Was zeigt die Tabelle, das gegen diese Reihe spricht?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Das Gehirn wird von Art zu Art immer größer, und das passt nicht zu einer Reihe. – Das stimmt nicht: Der Neandertaler hatte im Mittel ein größeres Gehirn als Homo sapiens. Ein Gegenargument zur Reihe ist das aber nicht.
+  - ✗ Das Gehirn wird von Art zu Art größer, und das passt nicht zu einer Reihe. – Das stimmt nicht: Der Neandertaler hatte im Mittel ein größeres Gehirn als Homo sapiens. Ein Gegenargument zur Reihe ist das aber nicht.
   - ✓ Arten wie Neandertaler und Homo sapiens lebten zeitgleich nebeneinander. – Richtig. Wenn mehrere Arten gleichzeitig lebten, passt eine Reihe, in der eine Art in die nächste übergeht, nicht.
-  - ✗ Jede Art hat ein anderes Gehirnvolumen, also können sie nicht verwandt sein. – Verschiedene Merkmale zeigen nur, dass sich Arten verändert haben. Gegen die Reihe spricht, dass die Zeiten überlappen.
-  - ✗ Alle Arten kommen nur in Afrika vor, darum kann keine in die nächste übergehen. – Der Neandertaler lebte in Europa und Westasien. Das spricht aber nicht gegen eine Reihe.
+  - ✗ Die Arten haben verschiedene Gehirnvolumen, also können sie nicht verwandt sein. – Verschiedene Merkmale zeigen nur, dass sich Arten verändert haben. Gegen die Reihe spricht, dass die Zeiten überlappen.
+  - ✗ Die Arten kommen in Afrika vor, darum kann keine in die nächste übergehen. – Der Neandertaler lebte in Europa und Westasien. Das spricht aber nicht gegen eine Reihe.
 - Lösung: Arten wie Neandertaler und Homo sapiens lebten zeitgleich nebeneinander.
 - Erklärung: Mehrere Arten lebten gleichzeitig. Darum ist die Evolution des Menschen ein Busch.
 - Link: [../?via=tutor#busch-tabelle](../?via=tutor#busch-tabelle)
@@ -150,7 +150,7 @@ zeigst du an Käfern und an Vögeln.
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Das Tier lebte im Wasser, weil das Loch bei Wasserlebewesen so weit unten liegt. – Die Lage des Hinterhauptslochs hat mit dem Leben im Wasser nichts zu tun.
   - ✗ Das Tier hatte schon ein so großes Gehirn wie wir, denn das Loch sitzt unter dem Gehirn. – Dazu sagt das Loch nichts. Das Hirnvolumen misst man an der Schädelkapsel.
-  - ✗ Das Tier war schon ein Mensch der Gattung Homo, denn nur Menschen gehen aufrecht. – Aufrechter Gang ist älter als die Gattung Homo. Die Fußspuren von Laetoli sind etwa 3,6 Millionen Jahre alt.
+  - ✗ Das Tier war schon ein Mensch der Gattung Homo, denn aufrecht gehen können Menschen. – Aufrechter Gang ist älter als die Gattung Homo. Die Fußspuren von Laetoli sind etwa 3,6 Millionen Jahre alt.
   - ✓ Der Kopf saß aufrecht auf der Wirbelsäule, das spricht für Gehen auf zwei Beinen. – Richtig. Die Lage des Lochs ist ein Hinweis auf aufrechte Haltung. Becken und Beinknochen sichern den Schluss ab.
 - Lösung: Der Kopf saß aufrecht auf der Wirbelsäule, das spricht für Gehen auf zwei Beinen.
 - Erklärung: Ein Hinterhauptsloch weit unten spricht für aufrechte Haltung. Sicher wird der Schluss erst durch weitere Knochen.

@@ -151,7 +151,7 @@ Unterschiede?“ Auf der nächsten Seite klärst du, wie ein neues Merkmal entst
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Erworbenes wird nicht vererbt. Die dunkle Form gab es schon, sie wurde häufiger, weil sie getarnt war. – Richtig. Selektion macht keine neuen Merkmale, sie sortiert vorhandene.
-  - ✗ Ruß kann Falter gar nicht schwärzen, weil Falter nur nachts fliegen und der Ruß sie dann nicht erreicht. – Es geht nicht darum, ob Ruß an Flügeln haftet, sondern darum, dass erworbene Veränderungen nicht vererbt werden.
+  - ✗ Ruß kann Falter nicht schwärzen, weil Falter nachts fliegen und der Ruß sie dann nicht erreicht. – Es geht nicht darum, ob Ruß an Flügeln haftet, sondern darum, dass erworbene Veränderungen nicht vererbt werden.
   - ✗ Die dunkle Form gab es vor den Fabriken nicht, sie entstand erst durch den Ruß in der Luft. – Dunkle Falter gab es schon vor der Industrie, aber nur wenige. Der Ruß hat die Farbe nicht erzeugt.
   - ✗ Die dunklen Falter waren stärker als die hellen und haben sich deshalb durchgesetzt. – Es geht um Tarnung, nicht um Stärke. Auf rußiger Rinde sahen Vögel die dunklen Falter schlechter.
 - Lösung: Erworbenes wird nicht vererbt. Die dunkle Form gab es schon, sie wurde häufiger, weil sie getarnt war.
@@ -163,7 +163,7 @@ Unterschiede?“ Auf der nächsten Seite klärst du, wie ein neues Merkmal entst
 - Aufgabe: Eine Stabschrecke sieht aus wie ein dünner Zweig und sitzt tagsüber ruhig an Büschen. Wie entstand diese Angepasstheit?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Die Vorfahren saßen so lange auf Zweigen, bis ihr Körper die Form eines Zweigs annahm. – Eine Form, die sich im Leben ändert, wird nicht vererbt. Das ist der Gedanke von Lamarck.
+  - ✗ Die Stabschrecken wurden zweigähnlich, damit ihre Art nicht ausstirbt. – Eine Art hat kein Ziel. Selektion wirkt auf einzelne Tiere, die mehr Nachkommen haben, nicht zum Wohl der Art.
   - ✗ Die Stabschrecke wollte nicht gefressen werden und hat sich deshalb zweigähnlich gemacht. – Kein Tier verändert seinen Körper, weil es etwas will.
   - ✓ Manche Vorfahren glichen Zweigen mehr, wurden seltener gefressen und hatten mehr Junge. – Richtig. Variation, Auswahl durch Feinde und Vererbung erklären die Angepasstheit ohne Absicht.
   - ✗ Die Natur hat die Stabschrecke von Anfang an so geplant, dass sie auf Büschen leben kann. – Selektion hat kein Ziel und keinen Plan. Sie wirkt auf Unterschiede, die schon da sind.
