@@ -114,7 +114,7 @@ blocks:
           - text: Quallen lebten in anderen Gewässern, darum liegen ihre Reste in anderen Steinbrüchen.
             correct: false
             info: Das könnte sein, ist aber nicht der Grund, der hier zwingend ist. Auch im selben Meer findet man kaum Quallen.
-          - text: Das Fehlen beweist nichts. Quallen haben keine Hartteile und zerfallen rasch, darum werden sie kaum Fossilien.
+          - text: Das beweist nichts. Quallen haben keine Hartteile und werden kaum Fossilien.
             correct: true
             info: "Richtig. Der Fossilbericht ist verzerrt: Tiere mit Hartteilen bleiben viel häufiger erhalten als Weichtiere."
           - text: Die Muscheln haben die Quallen verdrängt, darum blieben von ihnen keine Reste.

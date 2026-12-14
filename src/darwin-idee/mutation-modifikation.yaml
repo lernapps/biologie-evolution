@@ -123,7 +123,7 @@ blocks:
           - text: Eine Mutation geht auf die Kinder über, denn was im Erbgut steht, wird vererbt.
             correct: false
             info: Vererbt wird eine Mutation nur, wenn sie in einer Keimzelle liegt. Eine Mutation in einer Hautzelle bleibt beim Menschen, bei dem sie entstand.
-          - text: Sie entstehen nie gezielt, sondern zufällig. Ob sie nützen, schaden oder nichts ausmachen, hängt von der Umwelt ab.
+          - text: Sie entstehen nie gezielt. Ob sie nützen oder schaden, hängt von der Umwelt ab.
             correct: true
             info: Richtig. Die dunkle Form des Birkenspanners nützte auf rußiger Rinde und schadete auf heller Rinde.
           - text: Sie sind schädlich, weil sie die geordnete Reihenfolge der DNA durcheinanderbringen.

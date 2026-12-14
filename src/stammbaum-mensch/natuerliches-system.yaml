@@ -123,7 +123,7 @@ blocks:
         id: wal-system
         text: "Ein Wal hat eine Stromlinienform, atmet mit Lungen, säugt seine Jungen mit Milchdrüsen und hat in der Flosse Knochen wie in einem Arm. Welche Zuordnung stimmt?"
         options:
-          - text: Lunge, Milchdrüsen und Flossenknochen zeigen Verwandtschaft mit Säugetieren. Die Stromlinienform ist eine Anpassung ans Wasser.
+          - text: Lunge, Milchdrüsen und Flossenknochen zeigen Säugetier-Verwandtschaft, die Stromlinienform ist Anpassung.
             correct: true
             info: Richtig. Homologe Merkmale zeigen den gemeinsamen Vorfahren, die Form ähnelt Fischen durch gleiche Umwelt.
           - text: Die Stromlinienform zeigt Verwandtschaft mit Fischen. Lunge und Milchdrüsen sind Anpassungen ans Wasser.
@@ -132,7 +132,7 @@ blocks:
           - text: Die Flossenknochen zeigen Verwandtschaft mit Fischen. Die Milchdrüsen sind ein Zufall ohne Bedeutung.
             correct: false
             info: Die Knochen in der Walflosse entsprechen den Armknochen anderer Säugetiere, nicht den Flossenstrahlen der Fische.
-          - text: Alle vier Merkmale sind Anpassungen ans Wasser und sagen nichts über Verwandtschaft.
+          - text: Alle vier Merkmale sind Anpassungen ans Wasser, darum sagt keines etwas über Verwandtschaft aus.
             correct: false
             info: Lunge, Milchdrüsen und Flossenknochen sind keine Anpassungen ans Wasser, sie sind von Säugetier-Vorfahren geerbt.
         explanation: Verwandtschaft zeigen Merkmale mit gemeinsamem Ursprung. Eine ähnliche Form durch gleiche Umwelt täuscht sie nur vor.
