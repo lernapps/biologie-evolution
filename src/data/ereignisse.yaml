@@ -1,0 +1,87 @@
+# Ereignisse der Erd- und Lebensgeschichte. vorMio: Millionen Jahre vor heute (Näherung, siehe .vibe/research/fakten-1-2.md
+# und fakten-3-4.md). ab: die erste Zoomstufe der Zeitleiste (0 Tag, 1 zwei Stunden, 2 zehn Minuten, 3 eine Minute), in der
+# das Ereignis erscheint.
+- {
+    titel: Die Erde entsteht,
+    vorMio: 4540,
+    ab: 0,
+    text: "Die Erde ist etwa 4,54 Milliarden Jahre alt. Auf der Zeitleiste ist das Mitternacht, 0:00 Uhr.",
+  }
+- {
+    titel: Älteste Lebensspuren,
+    vorMio: 3800,
+    ab: 0,
+    text: "Die ältesten Hinweise auf Leben sind etwa 3,8 Milliarden Jahre alt: winzige Einzeller.",
+  }
+- {
+    titel: Sauerstoff in der Luft,
+    vorMio: 2400,
+    ab: 0,
+    text: "Einzeller, die Fotosynthese betreiben, geben Sauerstoff ab. Vor etwa 2,4 Milliarden Jahren steigt er stark an.",
+  }
+- {
+    titel: Tiktaalik zwischen Fisch und Landwirbeltier,
+    vorMio: 375,
+    ab: 0,
+    text: "Tiktaalik hatte Kiemen und Schuppen wie ein Fisch, aber auch Hals, Rippen und ein Handgelenk in der Flosse. Er lebte im flachen Wasser.",
+  }
+- {
+    titel: Massenaussterben an der Grenze Perm/Trias,
+    vorMio: 251.9,
+    ab: 1,
+    text: "Die meisten Arten starben aus. Danach beginnt das Erdmittelalter, das Mesozoikum.",
+  }
+- {
+    titel: Erste Dinosaurier,
+    vorMio: 230,
+    ab: 0,
+    text: "Die ersten Dinosaurier gibt es in der Trias, vor etwa 230 Millionen Jahren. Das Datum ist eine Näherung, die Funde sind selten.",
+  }
+- {
+    titel: Archaeopteryx,
+    vorMio: 150,
+    ab: 1,
+    text: "Der Urvogel Archaeopteryx hatte Federn, aber auch Zähne und einen langen Schwanz mit Wirbeln wie ein Reptil.",
+  }
+- {
+    titel: Aussterben der Dinosaurier,
+    vorMio: 66,
+    ab: 0,
+    text: "Vor 66 Millionen Jahren endet das Erdmittelalter: Die Dinosaurier sterben bis auf die Vögel aus.",
+  }
+- {
+    titel: Sahelanthropus,
+    vorMio: 7,
+    ab: 2,
+    text: "Der Schädel aus dem Tschad ist etwa 7 Millionen Jahre alt. Er hat kleine Eckzähne und ein Hinterhauptsloch weit unten.",
+  }
+- {
+    titel: Lucy (Australopithecus afarensis),
+    vorMio: 3.2,
+    ab: 2,
+    text: "Lucy ging aufrecht und konnte klettern. Ihr Skelett ist etwa 3,2 Millionen Jahre alt.",
+  }
+- {
+    titel: Homo erectus,
+    vorMio: 1.9,
+    ab: 2,
+    text: "Homo erectus tritt vor etwa 1,9 Millionen Jahren auf und hat schon Körperproportionen wie wir.",
+  }
+- {
+    titel: Neandertaler,
+    vorMio: 0.4,
+    ab: 3,
+    text: "Neandertaler leben von etwa 400 000 bis 40 000 Jahren vor heute und überlappen mit dem Homo sapiens.",
+  }
+- {
+    titel: Homo sapiens,
+    vorMio: 0.3,
+    ab: 0,
+    text: "Die ältesten Funde des Homo sapiens sind etwa 300 000 Jahre alt. Das sind die letzten 6 Sekunden vor Mitternacht.",
+  }
+- {
+    titel: Beginn der Schrift,
+    vorMio: 0.005,
+    ab: 3,
+    text: "Die Schrift gibt es seit etwa 5 000 Jahren, auf der Uhr den letzten Bruchteil einer Sekunde.",
+  }

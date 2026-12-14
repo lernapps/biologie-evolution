@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 200" role="img" aria-label="Skizze der Zeitleiste: Streifen der 24-Stunden-Erdgeschichte mit Zeitaltern und Lupe auf die letzte Stunde">
+<rect width="720" height="200" fill="#fff"/>
+<rect x="10" y="40" width="470" height="40" fill="#9fa3a7"/><text x="20" y="64" font-size="12">Präkambrium 0:00-21:00 Uhr</text>
+<rect x="480" y="40" width="75" height="40" fill="#99c08d"/><text x="484" y="64" font-size="11">Paläozoikum</text>
+<rect x="555" y="40" width="55" height="40" fill="#67c5ca"/><text x="557" y="64" font-size="11">Mesozoikum</text>
+<rect x="610" y="40" width="100" height="40" fill="#f2f91d"/><text x="614" y="64" font-size="11">Känozoikum</text>
+<text x="10" y="30" font-size="12">Erde 0:00</text><text x="650" y="30" font-size="12">heute 24:00</text>
+<path d="M650 80 L560 120 M710 80 L700 120" stroke="#333" fill="none"/>
+<rect x="10" y="120" width="700" height="40" fill="#eee" stroke="#333"/><text x="20" y="144" font-size="12">Lupe: letzte Stunde 23:00-24:00 und letzte Sekunden (Mensch 23:59:54)</text>
+<text x="10" y="185" font-size="11">Skizze, Farben nach ICS, Zeitalter beschriftet; Marker mit Uhrzeit; Regler für Lupe</text></svg>

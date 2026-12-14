@@ -1,0 +1,204 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Die Evolution des Menschen
+description: "Anhand von Fossilfunden beschreiben, wie sich Merkmale in der Evolution des Menschen verändert haben."
+competencies: [evolution-des-menschen]
+blocks:
+  - type: section
+    id: ziel
+    title: Was du hier lernst
+    blocks:
+      - type: text
+        text: |
+          Im Museum steht eine Vitrine mit Schädeln. Lena fragt: „Stammt der Mensch eigentlich vom Affen ab?“ Nach dieser Seite kannst du
+          anhand von Fossilfunden beschreiben, wie sich Merkmale in der Evolution des Menschen verändert haben, und du kannst Lenas
+          Frage beantworten. Du brauchst dafür Stammbäume und Fossilien von den Seiten davor.
+  - type: section
+    id: einstieg
+    title: Funde aus Afrika und Eurasien
+    blocks:
+      - type: text
+        text: |
+          Die Tabelle zeigt Funde von Vorfahren und nahen Verwandten des heutigen Menschen mit ihrer Zeit und dem ungefähren Volumen des
+          Gehirns. Die Werte sind Näherungen, die Quellen unterscheiden sich (Quellen: Smithsonian Human Origins und Australian Museum). Achte auf die Zeiten: Welche Arten gab es zur selben Zeit?
+      - type: table
+        caption: Fossilfunde im Überblick
+        header: [Art, Zeit in Mio. Jahren vor heute, Gehirn in cm³]
+        rowHeaders: true
+        rows:
+          - ["Sahelanthropus tchadensis", "etwa 7 bis 6", "etwa 350 bis 380"]
+          - ["Australopithecus afarensis (Lucy)", "etwa 3,9 bis 3,0", "unter 500, im Mittel etwa 450"]
+          - ["Homo habilis", "etwa 2,4 bis 1,4", "etwa 500 bis 900"]
+          - ["Homo erectus", "etwa 1,9 bis 0,1", "etwa 550 bis 1250, im Mittel etwa 1000"]
+          - ["Neandertaler (Homo neanderthalensis)", "etwa 0,4 bis 0,04", "im Mittel etwa 1500"]
+          - ["Homo sapiens", "ab etwa 0,3", "im Mittel etwa 1300"]
+  - type: section
+    id: erklaerung
+    title: Der Mensch im Stammbaum
+    blocks:
+      - type: section
+        id: busch
+        title: Ein Busch, keine Leiter
+        blocks:
+          - type: text
+            text: |
+              Der Mensch stammt nicht vom Schimpansen ab. Mensch und Schimpanse haben einen **gemeinsamen Vorfahren**, der vor
+              etwa 8 bis 6 Millionen Jahren lebte, die Schätzungen reichen von 13 bis 5 Millionen Jahren. Dieser Vorfahr war weder
+              Mensch noch Schimpanse. Seitdem haben sich beide Linien verändert. Heutige Schimpansen sind also nicht „unsere Vorfahren“. Der Mensch gehört selbst zu den Menschenaffen.
+
+              Der Stammbaum des Menschen verzweigt sich mehrfach. Mehrere Arten lebten zur selben Zeit: Homo habilis und Homo erectus
+              überlappen in der Tabelle, Neandertaler und Homo sapiens lebten viele Tausend Jahre nebeneinander. Darum ist die
+              Menschwerdung ein Busch mit vielen Ästen und kein Marsch von einer Art zur nächsten. Die meisten Äste enden ohne
+              heutige Nachkommen. Menschen, die außerhalb Afrikas leben, tragen noch etwa 1 bis 4 % Neandertaler-Erbgut, weil sich beide Arten
+              gelegentlich vermischten.
+      - type: section
+        id: merkmale
+        title: Merkmale, Gründe und Folgen
+        blocks:
+          - type: text
+            text: |
+              An Fossilien lassen sich Merkmale vergleichen. Jedes hat einen Bau, einen Grund und eine Aufgabe:
+
+              - **Hinterhauptsloch:** Das ist die Öffnung an der Schädelbasis, durch die das Rückenmark tritt. Liegt sie bei einem Fossil
+                weit unten statt weit hinten, sitzt der Schädel oben auf der Wirbelsäule. Darum spricht das für aufrechtes Gehen.
+              - **Becken und Fuß:** Ein kurzes, schüsselförmiges Becken trägt die Organe, wenn man aufrecht geht. Ein Fußgewölbe federt die
+                Schritte. Darum sind sie Hinweise auf zweibeiniges Gehen. Fußspuren bei Laetoli in Tansania sind etwa 3,6 Millionen
+                Jahre alt und zeigen es.
+              - **Gebiss:** Kleine Eckzähne bei den Funden zeigen, dass Zähne weniger zum Drohen und Beißen genutzt wurden.
+              - **Gehirn:** Das Volumen wuchs über Millionen Jahre insgesamt stark, aber nicht gleichmäßig. Der Neandertaler hatte im Mittel sogar
+                ein größeres Gehirn als der heutige Mensch.
+          - type: labelled-figure
+            image: images/schaedel-vergleich.svg
+            alt: "Fünf Schädel in der Seitenansicht in zwei Reihen, alle nach links gerichtet. 1 Homo erectus, 2 Schimpanse, 3 Homo sapiens, 4 Australopithecus afarensis, 5 Neandertaler. Der Schimpanse und Australopithecus haben einen weit vorstehenden Kiefer, einen kräftigen Wulst über den Augen und einen kleinen Hirnschädel. Homo sapiens hat eine hohe Stirn, einen flachen Kiefer mit Kinn und den größten Hirnschädel im Verhältnis zum Gesicht. Homo erectus und der Neandertaler haben einen starken Wulst über den Augen."
+            caption: "Fünf Schädel im Vergleich, in gleichem Maßstab. Die Reihenfolge im Bild ist kein Stammbaum und keine Entwicklungsreihe."
+            legend: true
+            labels:
+              - { marker: "1", x: 18.2, y: 15.8, text: Homo erectus }
+              - { marker: "2", x: 54.8, y: 16.2, text: Schimpanse }
+              - { marker: "3", x: 83.8, y: 16.6, text: Homo sapiens }
+              - { marker: "4", x: 20.8, y: 61.8, text: Australopithecus afarensis }
+              - { marker: "5", x: 51.2, y: 61.2, text: Neandertaler }
+            source: eigene Zeichnung
+            author: Oliver Jägle
+            licence: CC-BY-SA-4.0
+          - type: text
+            text: |
+              Diese Merkmale entstanden nicht, weil unsere Vorfahren aufrecht gehen oder klüger werden wollten. Wie bei den Käfern
+              hatten Individuen mit passenden Merkmalen in ihrer Umwelt mehr Nachkommen. Welche Vorteile den Ausschlag gaben, ist noch
+              Gegenstand der Forschung.
+      - type: definition
+        term: Gemeinsamer Vorfahr
+        explanation: Ein gemeinsamer Vorfahr ist ein Lebewesen, von dem zwei oder mehr heutige Gruppen abstammen. Er ist keine der heutigen Gruppen.
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: Der Mensch stammt nicht vom Schimpansen ab, sondern beide haben einen gemeinsamen Vorfahren. Die Entwicklung des Menschen verlief als Busch mit mehreren gleichzeitigen Arten.
+  - type: section
+    id: uebung
+    title: Aufgaben
+    blocks:
+      - type: single-choice
+        id: vom-affen
+        text: In einer Zeitung steht, der Mensch stamme vom Schimpansen ab. Wie widerlegst du das mit dem, was du über Stammbäume weißt?
+        options:
+          - text: Das stimmt nicht, denn der Mensch stammt vom Gorilla ab, nicht vom Schimpansen.
+            correct: false
+            info: Auch Gorillas sind eine heutige Spitze und kein Vorfahr des Menschen.
+          - text: Das stimmt, denn Schimpansen sind einfacher gebaut und darum die älteren Verwandten.
+            correct: false
+            info: Einfacher gebaut heißt nicht älter. Schimpansen hatten seit der Trennung genauso lange Zeit wie wir.
+          - text: Schimpansen sind kein Vorfahr. Beide Linien teilen einen gemeinsamen Vorfahren.
+            correct: true
+            info: Richtig. Beide Linien haben sich seit der Trennung weiterentwickelt.
+          - text: Das stimmt nicht, weil Menschen und Schimpansen nicht verwandt sind, sie sehen sich bloß ähnlich.
+            correct: false
+            info: Der Mensch gehört selbst zu den Menschenaffen. Sein nächster lebender Verwandter ist der Schimpanse.
+        explanation: Verwandtschaft liest man an den Knoten. Mensch und Schimpanse haben einen gemeinsamen Vorfahren.
+      - type: single-choice
+        id: busch-tabelle
+        text: Ida zeichnet für die Tabelle der Fossilfunde eine Reihe mit Pfeilen von Sahelanthropus bis Homo sapiens. Was zeigt die Tabelle, das gegen diese Reihe spricht?
+        options:
+          - text: Das Gehirn wird von Art zu Art größer, und das passt nicht zu einer Reihe.
+            correct: false
+            info: "Das stimmt nicht: Der Neandertaler hatte im Mittel ein größeres Gehirn als Homo sapiens. Ein Gegenargument zur Reihe ist das aber nicht."
+          - text: Arten wie Neandertaler und Homo sapiens lebten zeitgleich nebeneinander.
+            correct: true
+            info: Richtig. Wenn mehrere Arten gleichzeitig lebten, passt eine Reihe, in der eine Art in die nächste übergeht, nicht.
+          - text: Die Arten haben verschiedene Gehirnvolumen, also können sie nicht verwandt sein.
+            correct: false
+            info: Verschiedene Merkmale zeigen nur, dass sich Arten verändert haben. Gegen die Reihe spricht, dass die Zeiten überlappen.
+          - text: Die Arten kommen in Afrika vor, darum kann keine in die nächste übergehen.
+            correct: false
+            info: Der Neandertaler lebte in Europa und Westasien. Das spricht aber nicht gegen eine Reihe.
+        explanation: Mehrere Arten lebten gleichzeitig. Darum ist die Evolution des Menschen ein Busch.
+      - type: single-choice
+        id: schaedel-neu
+        text: Ein neu gefundener Schädel ist etwa 4 Millionen Jahre alt. Sein Hinterhauptsloch liegt weit unten an der Schädelbasis. Was ist die beste Vermutung?
+        options:
+          - text: Das Tier lebte im Wasser, weil das Loch bei Wasserlebewesen so weit unten liegt.
+            correct: false
+            info: Die Lage des Hinterhauptslochs hat mit dem Leben im Wasser nichts zu tun.
+          - text: Das Tier hatte schon ein so großes Gehirn wie wir, denn das Loch sitzt unter dem Gehirn.
+            correct: false
+            info: Dazu sagt das Loch nichts. Das Hirnvolumen misst man an der Schädelkapsel.
+          - text: Das Tier war schon ein Mensch der Gattung Homo, denn aufrecht gehen können Menschen.
+            correct: false
+            info: Aufrechter Gang ist älter als die Gattung Homo. Die Fußspuren von Laetoli sind etwa 3,6 Millionen Jahre alt.
+          - text: Der Kopf saß aufrecht auf der Wirbelsäule, das spricht für Gehen auf zwei Beinen.
+            correct: true
+            info: Richtig. Die Lage des Lochs ist ein Hinweis auf aufrechte Haltung. Becken und Beinknochen sichern den Schluss ab.
+        explanation: Ein Hinterhauptsloch weit unten spricht für aufrechte Haltung. Sicher wird der Schluss erst durch weitere Knochen.
+      - type: multiple-choice
+        id: schaedel-lesen
+        text: Betrachte die fünf Schädel im Bild. Welche Aussagen lassen sich am Bild ablesen?
+        material:
+          - type: labelled-figure
+            image: images/schaedel-vergleich.svg
+            alt: "Fünf Schädel in der Seitenansicht. 1 Homo erectus, 2 Schimpanse, 3 Homo sapiens, 4 Australopithecus afarensis, 5 Neandertaler."
+            caption: Fünf Schädel im Vergleich, in gleichem Maßstab.
+            legend: true
+            labels:
+              - { marker: "1", x: 18.2, y: 15.8, text: Homo erectus }
+              - { marker: "2", x: 54.8, y: 16.2, text: Schimpanse }
+              - { marker: "3", x: 83.8, y: 16.6, text: Homo sapiens }
+              - { marker: "4", x: 20.8, y: 61.8, text: Australopithecus afarensis }
+              - { marker: "5", x: 51.2, y: 61.2, text: Neandertaler }
+            source: eigene Zeichnung
+            author: Oliver Jägle
+            licence: CC-BY-SA-4.0
+        options:
+          - text: Der Hirnschädel des Neandertalers ist im Bild deutlich kleiner als der des Schimpansen.
+            correct: false
+            info: Im Bild und in der Tabelle ist der Neandertaler-Schädel deutlich größer als der des Schimpansen.
+          - text: Das Bild zeigt, dass der Mensch vom Schimpansen abstammt, weil die Schädel so ähnlich sind.
+            correct: false
+            info: Das Bild vergleicht Merkmale. Die Reihenfolge der Schädel sagt nichts über Abstammung.
+          - text: Homo erectus hat einen deutlich kräftigeren Wulst über den Augen als Homo sapiens.
+            correct: true
+            info: Richtig. Der Homo sapiens hat kaum einen Wulst, Homo erectus einen deutlichen.
+          - text: Schimpanse und Australopithecus haben einen weiter vorstehenden Kiefer als Homo sapiens.
+            correct: true
+            info: Richtig. Der Kiefer ragt bei beiden weit nach vorn, beim Homo sapiens liegt das Gesicht eher unter dem Hirnschädel.
+        explanation: "Am Bild lassen sich Merkmale vergleichen: Kiefer, Wulst über den Augen und Größe des Hirnschädels. Die Anordnung zeigt keine Abstammung."
+      - type: number
+        id: gehirn-zuwachs
+        text: "Das Gehirn von Australopithecus afarensis hatte im Mittel etwa 450 cm³, das von Homo erectus etwa 1000 cm³. Um wie viel Prozent ist das Gehirn von Homo erectus größer? Auf ganze Prozent gerundet."
+        answer: 122
+        tolerance: 2
+        unit: "%"
+        mistakes:
+          - answer: 45
+            message: "45 % wäre der Anteil von 450 an 1000. Gefragt ist, um wie viel Prozent der größere Wert den kleineren übertrifft, bezogen auf den kleineren."
+          - answer: 222
+            message: "222 % ist das Verhältnis 1000 zu 450. Der Zuwachs ist das Verhältnis minus 100 %."
+          - answer: 550
+            message: "550 cm³ ist der Unterschied, keine Prozentzahl. Setze ihn ins Verhältnis zu 450."
+        explanation: Der Unterschied ist 550 cm³. 550 geteilt durch 450 ergibt etwa 1,22, also etwa 122 %.
+  - type: section
+    id: ausblick
+    title: Wie es weitergeht
+    blocks:
+      - type: text
+        text: |
+          Im letzten Kapitel fragst du, wann aus einer Art zwei werden: Was genau ist eine Art, und wie trennen sich Gruppen? Das
+          zeigst du an Käfern und an Vögeln.

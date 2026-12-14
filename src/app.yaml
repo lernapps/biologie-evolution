@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+format: 2
+strand: biologie/vielfalt
+title: "Evolution: Wie Vielfalt entsteht"
+intro: |
+  Wie ist die Vielfalt der Lebewesen entstanden? Und warum passen Käfer, Finken und Fische so gut zu ihrer Umwelt, ohne
+  dass jemand sie so geplant hat? Die Klasse 9b besucht mit Herrn Okafor das Naturkundemuseum. Du schaust einer Käferpopulation
+  über viele Generationen zu, liest Fossilien und eine Zeitleiste der Erdgeschichte, deutest Stammbäume und fragst,
+  wie aus einer Art zwei werden. Für die Klassen 9 und 10.
+languages: [de]
+tasks:
+  start: first
+chapters: [darwin-idee, spuren-der-zeit, stammbaum-mensch, neue-arten]
+sources:
+  - title: "Klexikon, Evolution"
+    url: https://klexikon.zum.de/wiki/Evolution
+  - title: "Klexikon, Charles Darwin"
+    url: https://klexikon.zum.de/wiki/Charles_Darwin
+  - title: "UC Berkeley, Natural selection"
+    url: https://evolution.berkeley.edu/evolution-101/mechanisms-the-processes-of-evolution/natural-selection/
+  - title: "Natural History Museum London, Dinosaurs"
+    url: https://www.nhm.ac.uk/discover/dino-directory/
+  - title: "Internationale Stratigraphische Kommission, Tafel 2024/12"
+    url: https://stratigraphy.org/chart
+  - title: "Smithsonian Human Origins Program (Fossilfunde, Hirnvolumen, gemeinsamer Vorfahr)"
+    url: https://humanorigins.si.edu/evidence/human-fossils/species
+  - title: "Australian Museum, Human evolution (Hirnvolumen der Arten)"
+    url: https://australian.museum/learn/science/human-evolution/
+  - title: "PBS Evolution, Darwinfinken und die Dürre von 1977"
+    url: https://www.pbs.org/wgbh/evolution/educators/course/session4/elaborate_b_pop1.html

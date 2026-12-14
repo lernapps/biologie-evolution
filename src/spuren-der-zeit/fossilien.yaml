@@ -1,0 +1,192 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Fossilien
+description: "Erklären, wie Fossilien entstehen, wie man ihr Alter bestimmt und wie Brückentiere die Evolution belegen."
+competencies: [fossilien]
+blocks:
+  - type: section
+    id: ziel
+    title: Was du hier lernst
+    blocks:
+      - type: text
+        text: |
+          Im Museum liegt hinter Glas eine Steinplatte mit den Umrissen eines Tieres. Tarik aus der 9b fragt: „Wie kommt ein Tier in einen
+          Stein? Und woher weiß man, wie alt es ist?“ Nach dieser Seite kannst du erklären, wie ein **Fossil** entsteht und wie man
+          sein Alter bestimmt. Du kannst auch zeigen, warum ein Fund wie der Archaeopteryx die Evolution belegt, und was ein
+          Brückentier nicht bedeutet.
+  - type: section
+    id: einstieg
+    title: Ein Tier im Stein
+    blocks:
+      - type: figure
+        image: images/archaeopteryx-abguss.jpg
+        alt: "Eine hellbraune Steinplatte mit dem Abdruck eines Tieres. Man erkennt einen kleinen Schädel, Knochen der Beine und Arme, lange Schwanzknochen und fächerförmige Federn an beiden Seiten."
+        caption: "Abguss des Archaeopteryx-Fossils YPM VP 003705 aus Kalkstein. Neben den Knochen sind Federn abgedrückt."
+        source: "GBIF, Beleg YPM VP 003705, Yale Peabody Museum (Foto zugeschnitten und verkleinert), https://www.gbif.org/occurrence/1039439741"
+        author: Susan B. Hochgraf, Yale Peabody Museum
+        licence: CC0-1.0
+      - type: text
+        text: |
+          Das Foto zeigt einen Abguss, also eine Kopie, eines berühmten Fossils. Das Tier lebte vor etwa 150 Millionen Jahren. Der
+          Kalkstein hat nicht nur die Knochen bewahrt, sondern auch die Federn. Das ist selten, wie du gleich siehst.
+  - type: section
+    id: erklaerung
+    title: Wie Fossilien entstehen und wie man sie datiert
+    blocks:
+      - type: section
+        id: entstehung
+        title: Wie ein Fossil entsteht
+        blocks:
+          - type: text
+            text: |
+              Ein **Fossil** ist ein Überrest oder eine Spur eines Lebewesens aus einer früheren Zeit der Erde. Damit eines entsteht,
+              muss vieles zusammenkommen. Zu jeder Bedingung gehört ein Grund:
+
+              - **Hartteile:** Knochen, Zähne und Schalen sind hart und bestehen aus Mineralen, darum zerfallen sie langsamer als
+                Haut oder Muskeln. Weichteile verwesen schnell, darum bleiben sie nur selten erhalten.
+              - **Schnelle Einbettung:** Schlamm oder Sand begräbt den Körper, weil sonst Aasfresser und Fäulnis ihn zerstören.
+              - **Wenig Sauerstoff:** Unter Schlamm fehlt Sauerstoff, darum zersetzen Bakterien den Körper langsamer.
+
+              Es gibt mehrere Arten: Bei der **Versteinerung** ersetzen Minerale nach und nach den Knochen. Ein **Abdruck**
+              entsteht, wenn ein Körper oder eine Spur im weichen Boden Spuren hinterlässt, etwa eine Fußspur. Ein **Einschluss**
+              entsteht, wenn Baumharz einen Käfer umschließt und zu Bernstein wird. Auch Eis kann Tiere bewahren.
+          - type: text
+            text: |
+              Die meisten Lebewesen wurden nie Fossilien. Der Fossilbericht ist darum lückenhaft und verzerrt: Tiere mit Hartteilen sind
+              überrepräsentiert. Trotzdem reichen die Funde, um die Geschichte des Lebens nachzuzeichnen.
+      - type: section
+        id: alter
+        title: Wie alt ist ein Fossil?
+        blocks:
+          - type: text
+            text: |
+              Es gibt zwei Wege. Bei der **relativen Datierung** vergleichst du Schichten: Unten liegen die älteren, oben die
+              jüngeren, solange nichts umgelagert wurde. **Leitfossilien** helfen dabei, zum Beispiel Trilobiten oder Ammoniten. Das sind
+              Tiere, die weit verbreitet waren, aber nur kurz lebten. Findet man dasselbe Leitfossil in zwei weit entfernten
+              Schichten, sind sie etwa gleich alt.
+
+              Bei der **absoluten Datierung** misst man, wie viele Atome eines radioaktiven Stoffs zerfallen sind. Die
+              **Halbwertszeit** ist die Zeit, nach der die Hälfte davon zerfallen ist. Für Kohlenstoff-14 beträgt sie 5 730 Jahre,
+              darum reicht die Methode nur bis etwa 50 000 Jahre zurück. Für sehr alte Gesteine misst man Stoffe mit viel längerer
+              Halbwertszeit, etwa Uran.
+      - type: section
+        id: brueckentier
+        title: Brückentiere zeigen Verwandtschaft
+        blocks:
+          - type: text
+            text: |
+              Der Archaeopteryx lebte im Oberjura, vor etwa 150 Millionen Jahren, und wurde in den Kalksteinen bei Solnhofen in
+              Bayern gefunden. Er hat Merkmale von Vögeln und von Reptilien (Kriechtieren). Der Oberjura ist der späte Abschnitt der Jurazeit. Zu jedem Merkmal gehört ein Schluss:
+
+              - **Federn und Flügel:** wie bei Vögeln. Federn schützen vor Kälte und tragen beim Fliegen. Wie gut er fliegen konnte, ist unsicher.
+              - **Zähne und ein langer Schwanz mit Wirbeln:** wie bei Reptilien. Heutige Vögel haben keine Zähne und nur einen kurzen Schwanz.
+
+              Ein Tier mit Merkmalen zweier Gruppen nennt man **Brückentier**. Es zeigt, dass die Gruppen verwandt sind und aus
+              gemeinsamen Vorfahren hervorgingen. Es muss aber nicht der direkte Vorfahr der einen Gruppe sein. Es kann auch ein
+              Seitenzweig sein, der ähnliche Merkmale hatte.
+      - type: definition
+        term: Fossil
+        explanation: Ein Fossil ist ein Überrest oder eine Spur eines Lebewesens aus einer früheren Zeit der Erde, zum Beispiel ein versteinerter Knochen oder ein Abdruck.
+      - type: definition
+        term: Leitfossil
+        explanation: Ein Leitfossil ist ein Fossil einer Art, die weit verbreitet war, aber nur kurze Zeit lebte. Mit ihm lässt sich das Alter von Schichten vergleichen.
+      - type: definition
+        term: Halbwertszeit
+        explanation: Die Halbwertszeit ist die Zeit, nach der die Hälfte der Atome eines radioaktiven Stoffs zerfallen ist.
+      - type: definition
+        term: Brückentier
+        explanation: Ein Brückentier ist ein Tier, das Merkmale von zwei Gruppen vereint, zum Beispiel von Reptilien und Vögeln. Es zeigt, dass die Gruppen verwandt sind.
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: Fossilien entstehen, wenn Hartteile schnell eingebettet werden. Ihr Alter bestimmt man durch Schichten und Leitfossilien oder durch den Zerfall radioaktiver Stoffe. Ein Brückentier zeigt Verwandtschaft, nicht unbedingt einen Vorfahren.
+  - type: section
+    id: uebung
+    title: Aufgaben
+    blocks:
+      - type: single-choice
+        id: muschel-qualle
+        text: In einem Steinbruch findet man tausende Muschelschalen, aber keinen einzigen Abdruck einer Qualle. Was lässt sich daraus schließen?
+        options:
+          - text: Quallen gab es damals noch nicht, sonst wären sie im Gestein zu finden.
+            correct: false
+            info: Das Fehlen im Gestein beweist nicht, dass es sie nicht gab. Quallen bestehen fast nur aus Wasser und hinterlassen kaum Spuren.
+          - text: Quallen lebten in anderen Gewässern, darum liegen ihre Reste in anderen Steinbrüchen.
+            correct: false
+            info: Das könnte sein, ist aber nicht der Grund, der hier zwingend ist. Auch im selben Meer findet man kaum Quallen.
+          - text: Das beweist nichts. Quallen haben keine Hartteile und werden kaum Fossilien.
+            correct: true
+            info: "Richtig. Der Fossilbericht ist verzerrt: Tiere mit Hartteilen bleiben viel häufiger erhalten als Weichtiere."
+          - text: Die Muscheln haben die Quallen verdrängt, darum blieben von ihnen keine Reste.
+            correct: false
+            info: Verdrängung erklärt nicht, warum Reste fehlen. Auch verdrängte Arten würden Reste hinterlassen, wenn sie Hartteile hätten.
+        explanation: Wer keine Hartteile hat, wird selten Fossil. Aus dem Fehlen eines Fossils folgt nicht, dass es die Art nicht gab.
+      - type: number
+        id: kohlenstoff
+        text: Eine Holzprobe aus einer Höhle enthält nur noch ein Viertel (25 %) des Kohlenstoff-14, das lebendes Holz enthält. Die Halbwertszeit von Kohlenstoff-14 beträgt 5 730 Jahre. Wie alt ist die Probe ungefähr? Auf hundert Jahre genau.
+        answer: 11500
+        tolerance: 100
+        unit: Jahre
+        mistakes:
+          - answer: 5730
+            message: "5 730 Jahre ist nur eine Halbwertszeit. Dann wären noch 50 % übrig. Ein Viertel bedeutet, dass die Hälfte zweimal zerfallen ist."
+          - answer: 17190
+            message: "17 190 Jahre sind drei Halbwertszeiten. Dann wären nur noch 12,5 % übrig."
+          - answer: 22920
+            message: "22 920 Jahre sind vier Halbwertszeiten. Dann wäre nur noch ein Sechzehntel übrig."
+        explanation: Nach einer Halbwertszeit sind 50 % übrig, nach zwei Halbwertszeiten 25 %. Zwei mal 5 730 Jahre sind 11 460 Jahre.
+      - type: single-choice
+        id: leitfossil
+        text: Zwei Steinbrüche liegen 800 Kilometer auseinander. In beiden steckt in einer Schicht dieselbe Ammonitenart. Was folgt daraus?
+        options:
+          - text: Die beiden Schichten sind ungefähr gleich alt, auch wenn die Orte weit entfernt sind.
+            correct: true
+            info: Richtig. Eine kurzlebige, weit verbreitete Art ist ein Leitfossil. Wo sie vorkommt, ist die Schicht etwa so alt wie die Art.
+          - text: Die Schicht im weiter entfernten Steinbruch ist deutlich älter als die im anderen.
+            correct: false
+            info: Die Entfernung sagt nichts über das Alter. Entscheidend ist, wie lange die Art lebte.
+          - text: Man kann nichts sagen, denn Schichten entstehen an verschiedenen Orten verschieden schnell.
+            correct: false
+            info: Wie dick eine Schicht ist, hängt vom Ort ab. Das Alter lässt sich trotzdem vergleichen, wenn dieselbe kurzlebige, weit verbreitete Art darin steckt.
+          - text: Die Ammoniten wanderten später in den zweiten Steinbruch, darum ist dort die Schicht jünger.
+            correct: false
+            info: Wenn die Art dort in derselben Zeit lebte, liegt sie in gleich alten Schichten. Das Wandern ändert das nicht.
+        explanation: Eine Art, die weit verbreitet war und nur kurz lebte, ist ein Leitfossil. Sie kennzeichnet einen bestimmten Zeitabschnitt.
+      - type: matching
+        id: fossilarten
+        text: Welche Art von Fossil ist das? Ordne zu.
+        pairs:
+          - left: Ein Knochen, der heute so schwer ist wie Gestein, aber noch genau die Form des Knochens hat
+            right: Versteinerung
+          - left: Eine Vertiefung im Gestein in der Form eines Farnblatts, ohne dass noch Pflanzenreste darin sind
+            right: Abdruck
+          - left: Eine winzige Fliege, ganz erhalten in einem durchsichtigen, goldgelben Klumpen
+            right: Einschluss im Bernstein
+          - left: Ein Tier mit Haut, Fell und Mageninhalt, das in Sibirien tief im Boden gefunden wurde, wo es seit Jahrtausenden kalt ist
+            right: Einfrieren
+        explanation: Versteinerung ersetzt das Material, ein Abdruck bildet eine Form ab, ein Einschluss umschließt das Tier, und Kälte konserviert es.
+      - type: single-choice
+        id: brueckentier-fehler
+        text: Lena schreibt in ihr Heft, der Archaeopteryx sei der direkte Vorfahr aller heutigen Vögel, und deshalb belege er die Evolution. Was an dieser Begründung stimmt nicht?
+        options:
+          - text: Archaeopteryx konnte nicht fliegen, darum ist er kein Vogel und sagt nichts über Vögel.
+            correct: false
+            info: Federn und Flügel sind Vogelmerkmale, auch wenn unsicher ist, wie gut er flog. Verwandtschaft zeigt sich an Merkmalen, nicht an der Flugleistung.
+          - text: Archaeopteryx hatte keine Federn, sondern Schuppen wie ein heutiges Reptil.
+            correct: false
+            info: Neben den Knochen sind Federn im Kalkstein abgedrückt. Das ist ein Kennzeichen der Vögel.
+          - text: Vögel stammen nicht von Reptilien ab, sondern von frühen Säugetieren, die fliegen lernten.
+            correct: false
+            info: Vögel haben Merkmale mit Reptilien gemeinsam, zum Beispiel Eier mit Schale und Schuppen an den Füßen.
+          - text: Er zeigt Verwandtschaft, kann aber auch ein Seitenzweig ohne Nachkommen sein.
+            correct: true
+            info: Richtig. Ein Brückentier zeigt, dass Gruppen verwandt sind. Ob es ein Vorfahr oder ein Seitenzweig ist, lässt sich so nicht sagen.
+        explanation: Ein Brückentier vereint Merkmale zweier Gruppen und zeigt Verwandtschaft. Direkter Vorfahre muss es nicht sein.
+  - type: section
+    id: ausblick
+    title: Wie es weitergeht
+    blocks:
+      - type: text
+        text: |
+          Fossilien sind Zeugen, aber wann lebte welches Tier? Auf der nächsten Seite stellst du die ganze Erdgeschichte als
+          einen Tag mit 24 Stunden dar und siehst, wann Tiktaalik, die Dinosaurier und wir erscheinen.

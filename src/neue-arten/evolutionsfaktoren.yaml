@@ -1,0 +1,189 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Die Evolutionsfaktoren
+description: "Erklären, wie Mutation, Rekombination, Selektion, Zufall und Isolation zusammen Arten verändern."
+competencies: [evolutionsfaktoren]
+blocks:
+  - type: section
+    id: ziel
+    title: Was du hier lernst
+    blocks:
+      - type: text
+        text: |
+          Herr Okafor legt der Klasse 9b einen Zufallsversuch vor: Auch wenn kein Vogel jagt, verschieben sich die Anteile der
+          Käferfarben. Wie das geht? Nach dieser Seite kannst du erklären, wie **Mutation**, **Rekombination**, **Selektion**,
+          **Gendrift** und **Isolation** zusammen eine Population verändern. Selektion und Mutation kennst du von den ersten Seiten,
+          die Meiose aus der Wiederholung.
+  - type: section
+    id: einstieg
+    title: Das Käfermodell ohne Vögel
+    blocks:
+      - type: text
+        text: |
+          Im Modell kannst du jetzt die Vögel abschalten und die Größe der Population wählen: 10, 50 oder 100 Käfer. Es gibt keine Auswahl
+          mehr, keine Farbe ist besser getarnt. Vermute zuerst, ob sich der Anteil der dunklen Käfer trotzdem verschiebt, und lass dann
+          das Modell mehrere Male laufen, bei kleiner und bei großer Population. Jeder Lauf ist anders.
+      - type: vue-component
+        component: KaeferSimulation
+        props:
+          boden: hell
+          voegel: false
+          anteilDunkel: 50
+          groesse: 10
+          groessen: [10, 50, 100]
+          maxGenerationen: 15
+          alt: "Ein quadratischer Boden mit Käfern, dunkle und helle. Wie viele es sind, wählst du aus: 10, 50 oder 100."
+          texte:
+            frage: "Was geschieht ohne Vögel mit dem Anteil der dunklen Käfer?"
+            sinkt: Er sinkt.
+            bleibt: Er bleibt etwa gleich.
+            steigt: Er steigt.
+            weiter: Eine Generation weiter
+            zehn: Zehn Generationen
+            neu: Neu starten
+            generation: "Generation {g}"
+            anteil: Anteil dunkler Käfer je Generation
+            zuerstVermuten: Wähle zuerst deine Vermutung, dann kannst du das Modell starten.
+            ergebnis: "Der Anteil der dunklen Käfer ging von {von} % auf {bis} %."
+            vermutungRichtig: "Ohne Vögel gibt es keine Auswahl. Eine Verschiebung wie diese ist Zufall."
+            vermutungFalsch: "Ohne Vögel gibt es keine Auswahl. Eine Verschiebung wie diese ist Zufall."
+            dunkel: dunkel
+            hell: hell
+            zaehler: "Generation {generation}: {dunkel} dunkle und {hell} helle Käfer."
+            bedingungen: Bedingungen im Modell
+            bodenHell: Heller Sandboden
+            bodenDunkel: Dunkler Waldboden
+            voegel: Vögel jagen die Käfer
+            groesseFrage: Größe der Population
+            groesseOption: "{n} Käfer"
+            legende: "Schwarz ist ein dunkler Käfer, beige mit Punkt ein heller. Der schwarze Teil im Balken ist der Anteil dunkler Käfer."
+            regel: "Immer gleich: Die Größe bleibt in jeder Generation gleich, keine neuen Farben. Ohne Vögel wird kein Käfer gefressen."
+            ende: "Nach 15 Generationen endet das Modell. Mit „Neu starten“ beginnt ein neuer Lauf."
+        nojs: |
+          Ein Modell mit Käfern in zwei Farben ohne Vögel. In jeder Generation haben zufällig ausgewählte Käfer die Nachkommen. In einer Population
+          von 10 Käfern verschiebt sich der Anteil der dunklen Käfer im Mittel um etwa 37 Prozentpunkte in 10 Generationen, bei 50 Käfern
+          um etwa 17 und bei 100 um etwa 13 Prozent (eigene Modellrechnung). Ein Anteil kann auf 0 % oder 100 % fallen und
+          bleibt dort.
+  - type: section
+    id: erklaerung
+    title: Sechs Kräfte, die Populationen verändern
+    blocks:
+      - type: section
+        id: faktoren
+        title: Was jeder Faktor tut
+        blocks:
+          - type: table
+            caption: Die Evolutionsfaktoren
+            header: [Faktor, Was geschieht]
+            rowHeaders: true
+            rows:
+              - ["Mutation", "Neue erbliche Variante, zufällig"]
+              - ["Rekombination", "Erbanlagen werden neu gemischt"]
+              - ["Selektion", "Die Umwelt wählt aus"]
+              - ["Gendrift", "Zufall verschiebt Anteile"]
+              - ["Genfluss", "Erbanlagen wandern zwischen Populationen"]
+              - ["Isolation", "Kein Austausch von Erbanlagen mehr"]
+          - type: text
+            text: |
+              Rekombination mischt die Erbanlagen der Eltern bei der Fortpflanzung neu, darum sind schon Geschwister verschieden, ohne dass eine Mutation nötig ist. Mutation und Rekombination liefern die **Variation**, an der die anderen Faktoren ansetzen. Die Selektion sortiert sie nach der
+              Umwelt. Die **Gendrift** ist reiner Zufall: Wenn wenige Tiere Nachkommen haben, spielt es eine große Rolle, welche
+              das zufällig sind, weil eine Variante ganz verschwinden kann. Je kleiner die Population, desto stärker der Zufall.
+              Darum kann eine kleine Gruppe nach einem **Flaschenhals**, etwa nach einer Katastrophe oder bei Neugründung, viel Variation
+              verlieren. Der Nördliche See-Elefant wurde im 19. Jahrhundert fast ausgerottet, nach manchen Quellen blieben nur etwa 20 Tiere, nach anderen einige Hundert. Heute leben wieder
+              weit mehr als 30 000, aber mit wenig Variation. **Genfluss** durch Wanderung gleicht Unterschiede zwischen Populationen aus,
+              **Isolation** verhindert das.
+      - type: definition
+        term: Rekombination
+        explanation: Rekombination ist die Neukombination vorhandener Erbanlagen bei der geschlechtlichen Fortpflanzung. Darum sind schon Geschwister verschieden.
+      - type: definition
+        term: Gendrift
+        explanation: Gendrift ist die zufällige Verschiebung der Anteile von Erbanlagen in einer Population, weil manche Lebewesen zufällig mehr Nachkommen haben. Sie wirkt in kleinen Populationen stärker.
+      - type: definition
+        term: Isolation
+        explanation: Isolation trennt eine Population in Teile, die keine Erbanlagen mehr austauschen, zum Beispiel durch einen Fluss oder ein Gebirge.
+      - type: definition
+        term: Genfluss
+        explanation: Genfluss ist der Austausch von Erbanlagen zwischen Populationen, zum Beispiel durch wandernde Tiere oder Pollen.
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: Mutation und Rekombination schaffen Variation. Selektion, Gendrift und Genfluss verändern, welche Varianten häufig sind. Isolation hält Populationen getrennt. Nur die Selektion richtet sich nach der Umwelt.
+  - type: section
+    id: uebung
+    title: Aufgaben
+    blocks:
+      - type: matching
+        id: faktor-zuordnen
+        text: Welcher Evolutionsfaktor passt zu jedem Fall? Ordne zu.
+        pairs:
+          - left: Nach einer Dürre leben fast nur noch Vögel mit kräftigen Schnäbeln.
+            right: Selektion
+          - left: Ein Waldbrand lässt von einer Insektenart nur drei Tiere übrig, und eine Farbvariante fehlt danach ganz.
+            right: Gendrift
+          - left: Jedes Jahr wandern einige Männchen einer Vogelart in ein Nachbartal und paaren sich dort.
+            right: Genfluss
+          - left: Eine Hochwasserwelle trennt zwei Teile einer Echsenpopulation, die sich danach nicht mehr begegnen.
+            right: Isolation
+          - left: Beim Kopieren der DNA entsteht ein Fehler, und ein Junges hat eine ganz neue Fellfarbe.
+            right: Mutation
+        distractors: [Rekombination]
+        explanation: Selektion wählt nach der Umwelt aus. Gendrift ist Zufall bei wenigen Tieren. Genfluss bewegt Erbanlagen, Isolation hält sie getrennt, und Mutation schafft Neues. Rekombination mischt nur vorhandene Erbanlagen neu.
+      - type: single-choice
+        id: drift-daten
+        text: In einer eigenen Modellrechnung ohne Auswahl verschob sich der Anteil einer Käferfarbe nach 10 Generationen bei 10 Käfern im Mittel um etwa 37 Prozent, bei 50 Käfern um etwa 17 und bei 100 Käfern um etwa 13. Was zeigt das?
+        options:
+          - text: Die Farbe, die zuerst verschwindet, war die schlechter angepasste.
+            correct: false
+            info: Im Modell gab es keine Auswahl. Welche Farbe verschwindet, entscheidet allein der Zufall.
+          - text: Große Populationen entwickeln sich schneller, weil mehr Tiere mehr Veränderungen bringen.
+            correct: false
+            info: Die Zahlen zeigen nur, wie stark Zufall wirkt, nicht wie schnell eine Population sich entwickelt.
+          - text: Der Zufall verschiebt Anteile bei wenigen Tieren viel stärker als bei vielen.
+            correct: true
+            info: Richtig. Bei wenigen Tieren verschiebt Zufall die Anteile stark, bei vielen gleicht er sich aus.
+          - text: In kleinen Populationen wirkt die Selektion stärker, weil Tiere einzeln ausgewählt werden.
+            correct: false
+            info: Im Modell gibt es keine Selektion. Gezeigt wird die Gendrift.
+        explanation: Gendrift wirkt in kleinen Populationen stark, in großen schwach.
+      - type: single-choice
+        id: seeelefant
+        text: Nach einem Flaschenhals wuchs eine Tierart wieder auf Zehntausende Tiere, hat aber wenig Variation im Erbgut. Wie erklärst du das?
+        options:
+          - text: Sobald die Art wieder wächst, kommt die verlorene Variation von selbst zurück.
+            correct: false
+            info: Variation wächst nicht mit der Zahl der Tiere. Verlorene Varianten kommen nicht zurück, neue entstehen nur durch Mutation.
+          - text: Die Tiere haben sich im Flaschenhals nicht verändert, sie wurden weniger.
+            correct: false
+            info: Genau der Zufall im Flaschenhals hat die Anteile der Varianten stark verändert.
+          - text: Selektion sorgte dafür, dass im Flaschenhals die besten Varianten übrig blieben.
+            correct: false
+            info: Wer bei so einer Katastrophe überlebt, entscheidet oft der Zufall, nicht die Eignung.
+          - text: Wenige Überlebende verloren zufällig Varianten, und neue schafft nur Mutation.
+            correct: true
+            info: Richtig. Verlorene Varianten kommen durch das Wachsen der Population nicht zurück. Neue entstehen nur durch Mutation.
+        explanation: Ein Flaschenhals verkleinert die Variation durch Zufall, und sie wächst nur langsam durch Mutation wieder.
+      - type: single-choice
+        id: drift-fehler
+        text: Ida sieht im Modell ohne Vögel, dass die dunklen Käfer nach 12 Generationen 90 % ausmachen. Sie schließt daraus, dass dunkle Käfer besser angepasst sind. Was stimmt daran nicht?
+        options:
+          - text: Ohne Vögel wählt niemand aus, es kann Zufall sein, und ein zweiter Lauf kann anders enden.
+            correct: true
+            info: Richtig. Erst wenn ein Ergebnis bei vielen Wiederholungen in dieselbe Richtung geht, spricht das für Selektion.
+          - text: Dunkle Käfer sind schlechter angepasst, sie fallen auf dem Boden stärker auf als helle.
+            correct: false
+            info: Das hängt von der Umwelt ab. Auf dunklem Boden sind sie besser getarnt.
+          - text: Aus einem Modell kann man wenig über die Natur schließen, es ist ja gerechnet.
+            correct: false
+            info: Modelle helfen beim Erklären. Man muss nur wissen, was sie enthalten.
+          - text: Der Anteil ändert sich durch eine Mutation, darum muss im Modell eine passiert sein.
+            correct: false
+            info: Im Modell gibt es keine Mutation. Der Anteil ändert sich durch Zufall bei der Fortpflanzung.
+        explanation: Ein einzelner Lauf ohne Auswahl zeigt Zufall. Selektion erkennt man daran, dass viele Läufe in dieselbe Richtung gehen.
+  - type: section
+    id: ausblick
+    title: Wie es weitergeht
+    blocks:
+      - type: text
+        text: |
+          Jetzt hast du alle Kräfte beisammen. Auf der letzten Seite lässt du einen Fluss die Käferpopulation teilen und siehst, wie
+          Auswahl und Zufall auf beiden Seiten verschieden wirken und wie so zwei Arten entstehen können.

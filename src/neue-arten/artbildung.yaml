@@ -1,0 +1,183 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Wie aus einer Art zwei werden
+description: "Erklären, wie aus einer Art durch geografische Isolation und Selektion neue Arten entstehen können."
+competencies: [artbildung]
+blocks:
+  - type: section
+    id: ziel
+    title: Was du hier lernst
+    blocks:
+      - type: text
+        text: |
+          Zum Schluss des Museumsbesuchs steht die Klasse 9b vor einer Landkarte der Galápagos-Inseln. Karim fragt: „Wie kommen von einer
+          Vogelart so viele Arten zusammen?“ Nach dieser Seite kannst du erklären, wie aus einer Art durch **geografische Isolation**
+          und **Selektion** neue Arten entstehen können. Du brauchst den Artbegriff und die Evolutionsfaktoren von den Seiten davor.
+  - type: section
+    id: einstieg
+    title: Ein Fluss teilt die Käfer
+    blocks:
+      - type: text
+        text: |
+          Im Modell leben 50 Käfer auf jeder Seite eines Flusses. Das Westufer hat hellen Sandboden, das Ostufer dunklen Waldboden. Am
+          Anfang sind auf beiden Seiten die Hälfte der Käfer dunkel. Vögel jagen auf beiden Ufern. Vermute zuerst, was geschieht, und
+          lass dann Generationen laufen. Schalte danach die Brücke ein: Dann wechseln in jeder Generation einige Käfer das Ufer.
+      - type: vue-component
+        component: TrennungSimulation
+        props:
+          groesse: 50
+          maxGenerationen: 15
+          alt: "Zwei Ufer eines Flusses mit je 50 Käfern. Links hellerer Sandboden, rechts dunkler Waldboden, dazwischen ein blauer Streifen für den Fluss."
+          texte:
+            frage: "Was geschieht mit den Käfern auf beiden Ufern?"
+            gleich: Beide Ufer bleiben etwa gleich.
+            getrennt: Am hellen Ufer überwiegen helle, am dunklen Ufer dunkle Käfer.
+            beideDunkel: Auf beiden Ufern werden die Käfer meist dunkel.
+            weiter: Eine Generation weiter
+            zehn: Zehn Generationen
+            neu: Neu starten
+            west: Westufer, heller Boden
+            ost: Ostufer, dunkler Boden
+            fluss: Fluss
+            bruecke: Brücke über den Fluss, Käfer wechseln das Ufer
+            generation: "Generation {g}"
+            anteilDunkel: "Anteil dunkler Käfer je Generation, links Westufer, rechts Ostufer"
+            zuerstVermuten: Wähle zuerst deine Vermutung, dann kannst du das Modell starten.
+            ergebnis: "Nach den Generationen sind {west} % der Käfer am Westufer und {ost} % am Ostufer dunkel."
+            vermutungRichtig: Deine Vermutung stimmt.
+            vermutungFalsch: Deine Vermutung stimmt nicht. Vergleiche die beiden Ufer genau.
+            zaehler: "Generation {generation}: dunkel am Westufer {west} %, am Ostufer {ost} %."
+            legende: "Schwarz ist ein dunkler Käfer, beige mit Punkt ein heller. Jedes Ufer hat 50 Käfer. Die Vögel fressen auf jedem Ufer 30 % der auffälligen und 10 % der getarnten Käfer. Mit der Brücke wechseln pro Generation 20 % der Käfer."
+            ende: "Nach 15 Generationen endet das Modell. Mit „Neu starten“ beginnt ein neuer Lauf."
+        nojs: |
+          Ein Fluss teilt eine Käferpopulation in zwei Gruppen mit je 50 Käfern. Am Westufer ist der Boden hell, am Ostufer dunkel. Ohne
+          Brücke bleibt der Anteil dunkler Käfer am Westufer nach 15 Generationen meist niedrig, am Ostufer hoch. Mit Brücke
+          wechseln in jeder Generation einige Käfer das Ufer, und die Unterschiede bleiben klein.
+  - type: section
+    id: erklaerung
+    title: Wie aus einer Art zwei werden
+    blocks:
+      - type: section
+        id: schritte
+        title: Drei Schritte
+        blocks:
+          - type: text
+            text: |
+              Eine neue Art entsteht in Schritten, jeweils mit einem Grund:
+
+              1. **Isolation:** Ein Fluss, ein Gebirge oder das Meer trennt eine Population. Die Teile tauschen keine Erbanlagen mehr
+                 aus, weil die Tiere nicht mehr zusammenkommen. Das nennt man geografische Isolation.
+              2. **Verschiedene Entwicklung:** In beiden Teilen entstehen verschiedene Mutationen, und die Umwelt wählt verschieden aus. Auch der
+                 Zufall wirkt verschieden. Darum werden die Teilpopulationen einander unähnlicher, im Modell an der Farbe.
+              3. **Fortpflanzungsbarrieren:** Mit der Zeit entstehen Unterschiede, die eine Paarung oder fruchtbare Nachkommen verhindern.
+                 Die Tiere passen vielleicht nicht mehr zusammen, balzen verschieden oder haben unvereinbare Chromosomen. Erst dann sind
+                 es zwei Arten im Sinn des biologischen Artbegriffs.
+
+              Im Modell ändert sich nur die Farbe. Die Farbe allein macht aus zwei Gruppen noch nicht zwei Arten. Das zeigt erst ein
+              Test: Kommen sie wieder zusammen, tauschen sie weiterhin Erbanlagen aus und haben sie fruchtbare Nachkommen? Je nachdem sind
+              es noch eine Art oder schon zwei. Mit einer Brücke, also Genfluss, mischen sich die Teile wieder, und die Trennung bleibt klein.
+      - type: section
+        id: finken
+        title: "Ein Fall: die Darwinfinken"
+        blocks:
+          - type: text
+            text: |
+              Auf den Galápagos-Inseln leben etwa 18 Arten von Darwinfinken, die wohl alle von einer einzigen Art abstammen, die vor mehr als
+              einer Million Jahren aus Südamerika kam. Auf den Inseln fanden sie verschiedene Nahrung: Der Waldsängerfink hat einen
+              dünnen, spitzen Schnabel für Insekten, der Mittlere Grundfink einen kräftigen kurzen Schnabel zum Knacken von Samen. Der
+              Schnabel ist ein Bau, der zur Nahrung passt, weil Vögel mit dem passenden Schnabel mehr Nahrung fanden und mehr Nachkommen hatten.
+
+              Dass Selektion messbar ist, zeigten Forschende auf der Insel Daphne Major. In einer Dürre 1977 starben von etwa 1 200 Mittleren
+              Grundfinken über 1 000. Es überlebten vor allem Vögel mit großen Schnäbeln, die auch harte Samen knacken konnten. Die Nachkommen
+              hatten im Mittel einen etwas tieferen Schnabel als die Vögel vor der Dürre (die Schnabeltiefe ist die Höhe des Schnabels am Ansatz). Kein einzelner Vogel hatte seinen Schnabel verändert.
+      - type: definition
+        term: Geografische Isolation
+        explanation: Geografische Isolation heißt, dass eine Barriere wie ein Fluss, ein Gebirge oder Meer eine Population in Teile trennt, die keine Erbanlagen mehr austauschen.
+      - type: definition
+        term: Artbildung
+        explanation: Artbildung ist die Entstehung neuer Arten. Meist beginnt sie mit einer Isolation, danach entwickeln sich die Teile verschieden.
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: Artbildung beginnt oft mit einer Isolation. Danach entwickeln sich die Teile verschieden, weil Mutation, Selektion und Zufall dort verschieden wirken. Erst wenn sie sich nicht mehr fruchtbar mischen, sind es zwei Arten.
+  - type: section
+    id: uebung
+    title: Aufgaben
+    blocks:
+      - type: single-choice
+        id: bruecke
+        text: Im Käfermodell wurde eine Brücke über den Fluss gebaut, und in jeder Generation wechseln einige Käfer das Ufer. Was erwartest du für die Farbanteile auf beiden Seiten im Vergleich zum Modell ohne Brücke?
+        options:
+          - text: Die Unterschiede werden größer, weil sich die Käfer mit der Brücke besser auf beide Ufer verteilen.
+            correct: false
+            info: Wechselnde Käfer bringen Erbanlagen mit und gleichen die Anteile aus, sie vergrößern die Unterschiede nicht.
+          - text: Sie bleiben kleiner, weil wechselnde Käfer Erbanlagen auf das andere Ufer bringen.
+            correct: true
+            info: Richtig. Genfluss gleicht die Anteile aus und wirkt der Trennung entgegen.
+          - text: Es ändert sich nichts, denn die Vögel sind auf beiden Seiten dieselben und jagen gleich.
+            correct: false
+            info: Die Brücke mischt die Populationen, das ändert die Entwicklung deutlich.
+          - text: Es entstehen schneller zwei Arten, weil sich auf der Brücke verschiedene Käfer begegnen.
+            correct: false
+            info: Eine Brücke wirkt der Trennung entgegen. Zwei Arten entstehen, wenn Gruppen getrennt bleiben, nicht durch Begegnung.
+        explanation: Genfluss wirkt gegen Isolation. Erst wenn der Austausch fehlt, können sich Teilpopulationen verschieden entwickeln.
+      - type: single-choice
+        id: finken-deuten
+        text: Nach der Dürre von 1977 hatten die Finken-Nachkommen im Mittel einen etwas tieferen Schnabel. Karim sagt, die Vögel hätten ihre Schnäbel angestrengt benutzt und sie so stärker gemacht. Was ist die Erklärung nach dem, was du gelernt hast?
+        options:
+          - text: Karim hat recht, denn Körperteile, die man oft benutzt, werden kräftiger und das wird vererbt.
+            correct: false
+            info: Eine durch Gebrauch erworbene Veränderung wird nicht vererbt.
+          - text: Die Finken wollten überleben und haben ihre Schnäbel deshalb gezielt größer wachsen lassen.
+            correct: false
+            info: Kein Tier kann das beschließen. Variation und Auswahl erklären die Verschiebung.
+          - text: Während der Dürre entstanden durch Mutationen tiefere Schnäbel, weil die Vögel sie brauchten.
+            correct: false
+            info: Mutationen entstehen zufällig und nicht, weil ein Lebewesen sie braucht.
+          - text: Tiefschnäbler überlebten öfter und vererbten das Merkmal. Kein Vogel veränderte sich.
+            correct: true
+            info: Richtig. Das ist Selektion. Die Tiefe des Schnabels war in der Population verschieden und erblich.
+        explanation: Die Dürre wählte unter vorhandenen Unterschieden aus. Die Überlebenden gaben ihre Schnabeltiefe weiter.
+      - type: single-choice
+        id: neue-art-pruefen
+        text: Zwei Käferpopulationen lebten viele Generationen lang getrennt, die eine hell, die andere dunkel. Dann kommen sie wieder zusammen. Wie prüfst du, ob eine oder zwei Arten vorliegen?
+        options:
+          - text: Ich prüfe, ob sie sich in der Natur mischen und fruchtbare Nachkommen haben.
+            correct: true
+            info: Richtig. Das ist der biologische Artbegriff. Mischen sie sich fruchtbar, sind es noch eine Art. Nur wenn nicht mehr, sind es zwei.
+          - text: Ich vergleiche Farbe und Körperbau. Unterscheiden sie sich deutlich, sind es zwei Arten.
+            correct: false
+            info: Aussehen entscheidet nicht. Rassen einer Art sehen sehr verschieden aus.
+          - text: Ich zähle, wie viele Jahre sie getrennt waren. Nach 1000 Jahren sind es zwei Arten.
+            correct: false
+            info: Es gibt keine feste Zeit. Manche Gruppen brauchen Hunderttausende Jahre, andere nur wenige Hundert.
+          - text: Ich prüfe, welcher Boden dunkler ist, denn der Boden bestimmt, welche Art entsteht.
+            correct: false
+            info: Der Boden erklärt die Farbe, sagt aber nichts darüber, ob sie sich fruchtbar mischen.
+        explanation: Zwei Arten sind getrennte Fortpflanzungsgemeinschaften. Das prüft man an der Fortpflanzung, nicht am Aussehen.
+      - type: multiple-choice
+        id: apfelfliege
+        text: Die Apfelfliege legte früher Eier nur an Weißdorn. Seit etwa 160 Jahren, belegt ab 1864, legen in Nordamerika manche Fliegen ihre Eier auch an Äpfeln, die Einwanderer mitbrachten. Die Weibchen suchen die Frucht, an der sie selbst geschlüpft sind, und die Männchen warten dort auf Partner. Welche Aussagen sind richtig?
+        options:
+          - text: Es gibt schon eine vollständig neue Art, weil Fliegen verschiedene Früchte bevorzugen.
+            correct: false
+            info: Es sind erste genetische Unterschiede. Der Prozess ist nicht abgeschlossen.
+          - text: Fliegen, die an verschiedenen Früchten bleiben, tauschen weniger Erbanlagen aus.
+            correct: true
+            info: Richtig. Das ist ein Anfang von Isolation, auch ohne Fluss oder Gebirge.
+          - text: Eine Trennung kann auch beginnen, ohne dass Fluss oder Gebirge dazwischen liegen.
+            correct: true
+            info: Richtig. Sie kann hier mit der Wahl der Frucht beginnen.
+          - text: Artbildung ist nach wenigen hundert Jahren abgeschlossen, das zeigt auch dieses Beispiel.
+            correct: false
+            info: Es gibt keine feste Dauer. Manche Fälle brauchen viel länger.
+        explanation: Die Fliegen zeigen, wie eine Trennung beginnen kann. Ob daraus zwei Arten werden, lässt sich erst später sagen.
+  - type: section
+    id: ausblick
+    title: Zum Schluss
+    blocks:
+      - type: text
+        text: |
+          Damit hast du den Weg von Darwins Gedanken bis zur Entstehung neuer Arten gesehen. Das Muster ist immer dasselbe: Variation,
+          Auswahl durch die Umwelt, Vererbung, und für neue Arten die Trennung von Populationen über lange Zeit. Die Zeitleiste der
+          Erdgeschichte zeigt, wie viel Zeit dafür zur Verfügung stand.

@@ -1,0 +1,208 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Variation und Selektion
+description: "Erklären, warum sich die Farben einer Käferpopulation über viele Generationen verschieben."
+competencies: [evolutionstheorie-darwin]
+blocks:
+  - type: section
+    id: ziel
+    title: Was du hier lernst
+    blocks:
+      - type: text
+        text: |
+          Im Naturkundemuseum stellt der Lehrer Herr Okafor der Klasse 9b ein Käfermodell hin. Ida, eine Schülerin der Klasse, fragt: „Wie kann sich eine ganze
+          Tierart verändern, wenn kein einziger Käfer etwas will?“ Nach dieser Seite kannst du das mit Darwins Grundgedanken
+          erklären: Variation, Überproduktion, natürliche Selektion und Fortpflanzungserfolg.
+  - type: section
+    id: einstieg
+    title: "Das Käfermodell: erst vermuten, dann laufen lassen"
+    blocks:
+      - type: text
+        text: |
+          Im Modell leben 100 Käfer auf hellem Sandboden, halb dunkel, halb hell. Die Farbe ist erblich. Vögel jagen die Käfer.
+          So ist das Modell gebaut: Dunkle Käfer sind schwarz, helle sind beige mit einem Punkt. Der Balken unter dem Bild
+          zeigt, wie viel Prozent der Käfer dunkel sind. Die Vögel fressen auf jedem Boden 30 % der Käfer, die auffallen,
+          und 10 % der getarnten. Danach haben die Überlebenden zusammen so viele Nachkommen, dass wieder 100 Käfer leben.
+          Neue Farben entstehen im Modell nicht. Du kannst Boden und Vögel ändern. Wähle erst eine Vermutung, was mit dem
+          Anteil der dunklen Käfer über viele Generationen geschieht, und starte dann das Modell. Jeder Lauf verläuft
+          etwas anders, weil der Zufall mitspielt.
+      - type: vue-component
+        component: KaeferSimulation
+        props:
+          boden: hell
+          voegel: true
+          anteilDunkel: 50
+          groesse: 100
+          maxGenerationen: 15
+          alt: "Ein quadratischer Boden. Darauf sitzen 100 Käfer in zehn Reihen, dunkle und helle. Die dunklen sind schwarz, die hellen sind beige mit einem Punkt."
+          texte:
+            frage: "Was geschieht mit dem Anteil der dunklen Käfer?"
+            sinkt: Er sinkt.
+            bleibt: Er bleibt etwa gleich.
+            steigt: Er steigt.
+            weiter: Eine Generation weiter
+            zehn: Zehn Generationen
+            neu: Neu starten
+            generation: "Generation {g}"
+            anteil: Anteil dunkler Käfer je Generation
+            zuerstVermuten: Wähle zuerst deine Vermutung, dann kannst du das Modell starten.
+            ergebnis: "Der Anteil der dunklen Käfer ging von {von} % auf {bis} %."
+            vermutungRichtig: Deine Vermutung stimmt. Warum, erklärt der nächste Abschnitt.
+            vermutungFalsch: Deine Vermutung stimmt nicht. Der nächste Abschnitt erklärt, was im Modell geschieht.
+            dunkel: dunkel
+            hell: hell
+            zaehler: "Generation {generation}: {dunkel} dunkle und {hell} helle Käfer."
+            bedingungen: Bedingungen im Modell
+            bodenHell: Heller Sandboden
+            bodenDunkel: Dunkler Waldboden
+            voegel: Vögel jagen die Käfer
+            legende: "Schwarz ist ein dunkler Käfer, beige mit Punkt ein heller. Der schwarze Teil im Balken ist der Anteil dunkler Käfer."
+            regel: "Immer gleich: 100 Käfer, 30 % der auffälligen und 10 % der getarnten Käfer werden gefressen, keine neuen Farben."
+            ende: "Nach 15 Generationen endet das Modell. Mit „Neu starten“ beginnt ein neuer Lauf."
+        nojs: |
+          Ein Modell mit 100 Käfern auf hellem Sandboden, halb dunkel, halb hell. Vögel fressen dunkle Käfer öfter als helle. Das Modell rechnet Generation für Generation. In einem Beispiellauf
+          sinkt der Anteil der dunklen Käfer von 50 % in Generation 0 auf 39 % in Generation 5, 18 % in Generation 10
+          und 4 % in Generation 15 (ein langsamer Lauf). Jeder Lauf verläuft anders, die Richtung bleibt gleich. Im Mittel vieler Läufe sind es in Generation 5, 10 und 15 etwa 23 %, 8 % und 3 %.
+  - type: section
+    id: erklaerung
+    title: Wie die Umwelt auswählt
+    blocks:
+      - type: section
+        id: grundgedanken
+        title: Darwins vier Grundgedanken
+        blocks:
+          - type: text
+            text: |
+              Charles Darwin beschrieb 1859 in seinem Buch „Die Entstehung der Arten“, wie das geschieht. Seine vier Grundgedanken, jeweils mit dem Grund:
+
+              - **Variation:** Die Käfer einer Population sind nicht gleich: Manche sind dunkel, manche hell. Darum hat die
+                Umwelt überhaupt etwas zum Auswählen.
+              - **Überproduktion:** Käfer bekommen viel mehr Nachkommen, als später als erwachsene Käfer leben können.
+                Weil Futter und Platz knapp sind und Feinde fressen, überleben nur manche.
+              - **Natürliche Selektion:** Wer überlebt, ist nicht reiner Zufall. Auf hellem Boden sieht ein Vogel einen
+                dunklen Käfer besser, darum wird er öfter gefressen. Ein heller Käfer ist besser getarnt, weil seine Farbe zum
+                Boden passt.
+              - **Fortpflanzungserfolg:** Wer überlebt und sich fortpflanzt, hat mehr Nachkommen. Die Farbe ist erblich, darum
+                haben die Nachkommen oft die Farbe ihrer Eltern. So wird der Anteil heller Käfer von Generation zu Generation größer.
+          - type: figure
+            image: images/darwin.jpg
+            alt: Schwarz-weiß-Foto von Charles Darwin als Mann mittleren Alters mit hoher Stirn und Koteletten. Er sitzt und blickt zur Seite.
+            caption: Charles Darwin (1809 bis 1882), Foto, vermutlich von 1854.
+            source: "Wikimedia Commons, Charles Darwin seated crop (Ausschnitt verkleinert), https://commons.wikimedia.org/wiki/File:Charles_Darwin_seated_crop.jpg"
+            author: Maull & Fox (Henry Maull und John Fox)
+            licence: gemeinfrei
+      - type: section
+        id: tarnung
+        title: "Bau und Aufgabe: warum Tarnung hilft"
+        blocks:
+          - type: text
+            text: |
+              Dahinter steckt eine Verbindung von Bau und Aufgabe: Die Farbe von Panzer, Fell oder Gefieder ist ein Bau, der eine
+              Aufgabe hat. Passt die Farbe zum Hintergrund, erkennt ein Feind die Umrisse schlecht. Der Käfer ist getarnt, weil
+              Farbe und Boden sich gleichen, darum wird er seltener gefressen. Hebt sich die Farbe ab, ist es umgekehrt.
+          - type: text
+            text: |
+              Wie bei der Züchtung bekommen nur manche Tiere Nachwuchs. Bei der Selektion wählt aber die Umwelt aus, hier die Vögel.
+              Der Vergleich passt nur zum Teil: Die Umwelt hat kein Ziel und plant nichts. Ein einzelner Käfer wird auch nicht
+              heller, weil er auf hellem Boden lebt. Verändert hat sich nur der Anteil in der Population.
+      - type: section
+        id: begriffe
+        title: Begriffe und Merksatz
+        blocks:
+          - type: definition
+            term: Variation
+            explanation: Variation heißt, dass sich die Lebewesen einer Population in ihren Merkmalen unterscheiden, zum Beispiel in der Farbe.
+          - type: definition
+            term: Überproduktion
+            explanation: Überproduktion heißt, dass mehr Nachkommen entstehen, als in der Umwelt überleben können.
+          - type: definition
+            term: Natürliche Selektion
+            explanation: Natürliche Selektion heißt, dass die Umwelt auswählt. Lebewesen mit passenden Merkmalen überleben öfter und haben mehr Nachkommen.
+          - type: definition
+            term: Fortpflanzungserfolg
+            explanation: Der Fortpflanzungserfolg ist die Zahl der Nachkommen, die ein Lebewesen hinterlässt und die selbst wieder überleben.
+          - type: definition
+            term: Population
+            explanation: Eine Population sind alle Lebewesen einer Art, die in einem Gebiet zusammen leben und sich miteinander fortpflanzen.
+          - type: note
+            title: Merke
+            blocks:
+              - type: text
+                text: Nicht der einzelne Käfer ändert sich. Weil sich die Käfer unterscheiden und mehr Käfer geboren werden, als überleben, bekommen die besser getarnten mehr Nachkommen. So verschiebt sich der Anteil in der Population.
+  - type: section
+    id: uebung
+    title: Aufgaben
+    blocks:
+      - type: single-choice
+        id: lava-maeuse
+        text: Auf einer Insel mit schwarzem Lavagestein stieg der Anteil dunkler Mäuse von 10 % auf 80 %. Greifvögel jagen die Mäuse. Dann bedeckt ein Vulkanausbruch die Insel mit hellem Aschesand. Was erwartest du für die nächsten Generationen?
+        options:
+          - text: Die Greifvögel suchen sich nun andere Beute, darum ändert sich bei den Mäusen nichts.
+            correct: false
+            info: Auf hellem Sand sehen die Greifvögel dunkle Mäuse besser. Sie fressen dann mehr dunkle, und der Anteil ändert sich.
+          - text: Der Anteil dunkler Mäuse steigt weiter, weil sich ihr dunkles Fell auf der Insel bewährt hat.
+            correct: false
+            info: Dunkle Mäuse haben sich nur auf dunklem Gestein bewährt. Auf hellem Sand fallen sie den Greifvögeln auf.
+          - text: Der Anteil bleibt bei 80 %, denn eine einmal angepasste Population ändert sich nicht mehr.
+            correct: false
+            info: Angepasst ist eine Population immer nur an die Umwelt von heute. Ändert sich der Boden, ändert sich auch, wer überlebt.
+          - text: Helle Tiere sind nun besser getarnt, haben mehr Junge und werden dadurch häufiger.
+            correct: true
+            info: Richtig. Dieselbe Auswahl wirkt jetzt in die andere Richtung, weil der Boden sich geändert hat. Die helle Fellfarbe war in der Population noch da.
+        explanation: Welche Farbe überlebt, hängt vom Boden ab. Mit hellem Sand werden die hellen Mäuse getarnt, darum haben sie mehr Nachkommen.
+      - type: single-choice
+        id: fehler-finden
+        text: Ida schreibt vier Sätze zu Faltern auf Baumrinde. Welcher enthält den Fehler?
+        options:
+          - text: Auf heller Rinde werden alle dunklen Falter gefressen und kein heller.
+            correct: true
+            info: "Das ist der Fehler. Tarnung schützt nur zum Teil: Auch auffällige Falter überleben manchmal, getarnte werden manchmal gefressen. Selektion ändert die Wahrscheinlichkeiten, nicht alles auf einmal."
+          - text: Auf heller Rinde fallen dunkle Falter den Vögeln eher auf als helle.
+            correct: false
+            info: Das stimmt. Wie gut ein Falter getarnt ist, hängt vom Hintergrund ab.
+          - text: Die Farbe ist erblich, darum sehen die Nachkommen den Eltern meist ähnlich.
+            correct: false
+            info: Das stimmt. Nur was erblich ist, kann sich über Generationen in der Population verschieben.
+          - text: Ein einzelner Falter ändert seine Farbe nie, nur der Anteil in der Population verschiebt sich.
+            correct: false
+            info: Das stimmt. Was ein Falter im Leben an sich ändert, wird nicht vererbt. Der Anteil verschiebt sich, weil manche Farben öfter überleben.
+        explanation: "Selektion arbeitet mit Wahrscheinlichkeiten: Auffällige Falter werden öfter gefressen, aber nicht alle. Darum verschiebt sich der Anteil erst über viele Generationen."
+      - type: number
+        id: naechste-generation
+        text: "Im Modell mit 30 % und 10 % fressen die Vögel auf hellem Boden von 50 dunklen Käfern 15 und von 50 hellen Käfern 5. Die Überlebenden haben zusammen so viele Nachkommen, dass wieder 100 Käfer leben. Wie viele davon sind im Mittel dunkel? Auf ganze Käfer gerundet."
+        answer: 44
+        tolerance: 1
+        unit: Käfer
+        mistakes:
+          - answer: 35
+            message: "35 ist die Zahl der überlebenden dunklen Käfer. Die Population wird aber wieder auf 100 aufgefüllt, du musst den Anteil der Überlebenden auf 100 übertragen."
+          - answer: 56
+            message: "56 ist der Anteil der hellen Überlebenden. Gefragt sind die dunklen."
+          - answer: 50
+            message: "50 war die Zahl zu Beginn. Die Vögel haben mehr dunkle als helle Käfer gefressen, darum hat sie sich verschoben."
+        explanation: Es überleben 35 dunkle und 45 helle Käfer, zusammen 80. Der Anteil der dunklen ist 35 geteilt durch 80, etwa 44 %. Bei 100 Käfern sind das im Mittel 44 dunkle.
+      - type: single-choice
+        id: reiher
+        text: Stell dir einen Teich vor, in dem ein Raubfisch nur die größten Fische jagt. Die Körpergröße der Fische ist erblich. Nach 20 Jahren sind die Fische im Durchschnitt kleiner. Wer hat recht?
+        options:
+          - text: Ida sagt, es sei Züchtung, weil der Raubfisch bestimmte Fische gezielt auswählt.
+            correct: false
+            info: Bei der Züchtung wählt ein Mensch mit einem Ziel aus. Ein Raubfisch hat kein Ziel, er jagt nur, und doch wirkt seine Auswahl.
+          - text: Tarik sagt, es sei Zufall, weil ein Raubfisch kein Ziel hat und deshalb nichts auswählen kann.
+            correct: false
+            info: Auswahl braucht kein Ziel. Hier trifft es vor allem die großen Fische, darum verschiebt sich der Durchschnitt in eine Richtung. Reiner Zufall träfe große und kleine gleich oft.
+          - text: Lena sagt, es sei Selektion, weil kleinere Fische öfter überleben und mehr Junge haben.
+            correct: true
+            info: Richtig. Die Fische unterscheiden sich in der Größe, die Größe ist erblich, und der Raubfisch wählt aus, ohne ein Ziel zu haben.
+          - text: Karim sagt, die Fische seien kleiner geworden, weil das Wasser zu wenig Futter bot.
+            correct: false
+            info: Wer im Leben kleiner bleibt, vererbt das nicht. Es erklärt auch nicht, warum der Durchschnitt über Generationen sinkt.
+        explanation: Der Raubfisch wählt aus, ohne Ziel. Die kleineren Fische haben mehr Nachkommen. Das ist Selektion, keine Züchtung.
+  - type: section
+    id: ausblick
+    title: Wie es weitergeht
+    blocks:
+      - type: text
+        text: |
+          Im Museum hängt ein Foto von Faltern auf Baumrinde, einmal hell, einmal dunkel. Ida will wissen, ob das ein echtes
+          Beispiel ist. Auf der nächsten Seite prüfst du Zahlen aus der Natur: Wie passen Lebewesen zu ihrer Umwelt, wenn
+          niemand etwas plant?

@@ -1,0 +1,205 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Die Erdgeschichte als ein Tag
+description: "Die Geschichte des Lebens auf einer Zeitleiste der Erdzeitalter darstellen, auch den Übergang vom Wasser an Land."
+competencies: [erdzeitalter]
+blocks:
+  - type: section
+    id: ziel
+    title: Was du hier lernst
+    blocks:
+      - type: text
+        text: |
+          Im Museum hängt ein langer Streifen an der Wand: die Geschichte der Erde. Lena aus der Klasse 9b fragt: „Wann kamen eigentlich die
+          Dinosaurier, und wann wir?“ Nach dieser Seite kannst du die Geschichte des Lebens auf einer Zeitleiste der
+          Erdzeitalter darstellen. Du kannst auch zeigen, wann Wirbeltiere vom Wasser an Land gingen.
+  - type: section
+    id: einstieg
+    title: "Die Zeitleiste: erst anschauen, dann einordnen"
+    blocks:
+      - type: text
+        text: |
+          4,54 Milliarden Jahre kann sich niemand vorstellen. Darum drücken wir die Erdgeschichte in einen Tag mit 24 Stunden
+          zusammen. Die Erde entsteht um 0:00 Uhr, heute ist 24:00 Uhr. Eine Stunde dieser Uhr sind etwa 189 Millionen
+          Jahre, eine Minute etwa 3,2 Millionen Jahre und eine Sekunde etwa 52 500 Jahre. Der Streifen hat zwei Reihen:
+          oben die Ären, die großen Zeitalter, darunter die Perioden, die kleineren Abschnitte. Im Präkambrium heißen die
+          Abschnitte Hadaikum, Archaikum und Proterozoikum. Jede Zahl im Kreis steht für ein Ereignis aus der Liste darunter.
+          Mit den vier Knöpfen zoomst du näher an Mitternacht heran: Das Ende bleibt immer 24:00 Uhr, nur der Anfang des
+          Ausschnitts rückt näher. Probiere alle vier Knöpfe aus und tippe Ereignisse an, die dich interessieren.
+      - type: vue-component
+        component: ErdZeitleiste
+        props:
+          zeitalter: { data: erdzeitalter }
+          ereignisse: { data: ereignisse }
+          alt: "Ein waagerechter Streifen für die Erdgeschichte als ein Tag. Zwei Reihen farbiger Abschnitte, darunter eine Uhrzeitskala und nummerierte Marker für Ereignisse. Fast der ganze Streifen gehört zum Präkambrium, Dinosaurier und Mensch liegen ganz rechts."
+          texte:
+            zoom: Zoomstufe der Zeitleiste
+            stufen: ["Ganzer Tag", "Letzte 2 Stunden", "Letzte 10 Minuten", "Letzte Minute"]
+            zeile1: Zeitalter
+            zeile2: Perioden
+            ereignisse: Ereignisse
+            zeitabschnitte: Abschnitte im Streifen
+            uhr: "Uhrzeit {uhr}"
+            vor: "vor {zeit}"
+            waehlen: Tippe ein Ereignis an, dann erscheint eine kurze Erklärung.
+            nummern: Die Nummern gelten nur für den gewählten Ausschnitt.
+            ausschnitt: "Dieser Ausschnitt zeigt die letzten {zeit} der Erdgeschichte."
+            bis: "vor {von} bis {bis}"
+            heute: heute
+        nojs: |
+          Die Erdgeschichte als ein Tag: Die Erde entsteht um 0:00 Uhr, heute ist 24:00 Uhr. Ereignisse: älteste Lebensspuren
+          um 3:55 Uhr, Sauerstoff in der Luft um 11:19 Uhr, Tiktaalik um 22:01 Uhr, Massenaussterben Perm/Trias um 22:40 Uhr,
+          erste Dinosaurier um 22:47 Uhr, Archaeopteryx um 23:12 Uhr, Aussterben der Dinosaurier um 23:39 Uhr und Homo sapiens
+          um 23:59:54 Uhr.
+  - type: section
+    id: erklaerung
+    title: Wie die Zeitalter eingeteilt sind
+    blocks:
+      - type: section
+        id: zeitalter
+        title: Vier große Zeitalter
+        blocks:
+          - type: text
+            text: |
+              Forschende teilen die Erdgeschichte dort, wo sich die Fossilien in den Gesteinsschichten stark ändern: Viele Arten
+              verschwinden, neue tauchen auf. Darum beginnen die großen Zeitalter oft nach einem Massenaussterben. Das
+              Präkambrium (mit Hadaikum, Archaikum und Proterozoikum) dauert bis etwa 21:09 Uhr, fast 88 % des Tages. Erst dann beginnt das Paläozoikum (Erdaltertum) mit
+              dem Kambrium, in dem viele Tiergruppen mit Hartteilen auftreten.
+          - type: table
+            caption: Die vier großen Zeitalter
+            header: [Zeitalter, Vor Mio. Jahren, Uhrzeit]
+            rowHeaders: true
+            rows:
+              - ["Präkambrium", "4540 bis 539", "0:00 bis 21:09"]
+              - ["Paläozoikum (Erdaltertum)", "539 bis 252", "21:09 bis 22:40"]
+              - ["Mesozoikum (Erdmittelalter)", "252 bis 66", "22:40 bis 23:39"]
+              - ["Känozoikum (Erdneuzeit)", "66 bis heute", "23:39 bis 24:00"]
+          - type: text
+            text: |
+              Die Grenzen sind Messwerte mit einer Unsicherheit. Die internationale Tafel von 2024 setzt das Ende der Kreide bei
+              66 und ihren Beginn bei 143 Millionen Jahren. Ältere Schulbücher nennen 145. Darum steht in Büchern manchmal ein
+              anderer Wert.
+      - type: section
+        id: landgang
+        title: "Vom Wasser an Land: Bau, Grund und Aufgabe"
+        blocks:
+          - type: figure
+            image: images/tiktaalik-fossil.jpg
+            alt: "Ein dunkelbrauner versteinerter Fisch auf schwarzem Tuch. Links der Rumpf mit Schuppenmustern, rechts ein flacher, breiter Kopf mit zwei Augenhöhlen. Daneben liegt ein Maßstab."
+            caption: "Fossil von Tiktaalik roseae aus dem Spätdevon, mit Maßstab. Der flache Kopf und die Schuppen sind gut zu erkennen."
+            source: "GBIF, Beleg YPM VP 058578, Yale Peabody Museum (Foto verkleinert), https://www.gbif.org/occurrence/2846272301"
+            author: "YPM Vertebrate Paleontology Staff, Yale Peabody Museum"
+            licence: CC0-1.0
+          - type: text
+            text: |
+              Der Übergang vom Wasser an Land dauerte viele Millionen Jahre. Ein Fossil zeigt ihn: Tiktaalik, etwa 375 Millionen
+              Jahre alt, auf der Uhr gegen 22:01 Uhr. Zu jedem Teil seines Körpers gehört eine Aufgabe, weil seine Umwelt flaches Wasser war:
+
+              - **Kiemen:** Bau wie bei Fischen, darum konnte er im Wasser atmen.
+              - **Schuppen:** Sie schützen die Haut, darum konnte er im flachen Wasser über Steine und Pflanzen gleiten.
+              - **Hals und flacher Kopf:** Er konnte den Kopf unabhängig vom Körper drehen, und der flache Kopf passte ins flache Wasser, darum konnte er an der Oberfläche nach Beute schnappen.
+              - **Rippen und Lungen:** Die Rippen stützten den Körper, wenn er auf dem Grund lag. Wohl hatte er auch Lungen, darum konnte er Luft an der
+                Oberfläche atmen, wenn das Wasser sauerstoffarm war.
+              - **Knochen in den Flossen mit einem Gelenk wie ein Handgelenk:** Er konnte sich auf dem Grund abstützen, weil die Flosse
+                Knochen hatte, die tragen.
+
+              Aus solchen Merkmalen konnten sich über viele Millionen Jahre Gliedmaßen entwickeln, die das Gewicht auch an Land tragen. Das geschah Schritt für Schritt, durch Selektion. Es heißt nicht, dass Tiktaalik an Land gehen wollte. Tiere mit solchen Merkmalen überlebten im flachen Wasser besser
+              und hatten mehr Nachkommen, wie bei den Käfern. Ein Fund wie Tiktaalik zeigt Merkmale aus zwei Gruppen. Er muss
+              aber nicht der direkte Vorfahr der Landwirbeltiere sein.
+      - type: definition
+        term: Erdzeitalter
+        explanation: Ein Erdzeitalter ist ein Abschnitt der Erdgeschichte, an dessen Grenzen sich die Fossilien in den Gesteinsschichten stark ändern.
+      - type: definition
+        term: Massenaussterben
+        explanation: Ein Massenaussterben ist ein Zeitraum, in dem in kurzer Zeit sehr viele Arten verschwinden.
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: Das Präkambrium ist fast der ganze Tag. Dinosaurier (ohne die Vögel) gibt es nur einen kleinen Teil des Tages, und der Mensch kommt in den letzten Sekunden.
+  - type: section
+    id: uebung
+    title: Aufgaben
+    blocks:
+      - type: number
+        id: dinosaurier-minuten
+        text: "Die ersten Dinosaurier gibt es vor etwa 230 Millionen Jahren. Vor 66 Millionen Jahren sterben sie bis auf die Vögel aus. Eine Minute der Uhr sind etwa 3,2 Millionen Jahre. Wie viele Minuten der Uhr gab es Dinosaurier? Auf ganze Minuten gerundet."
+        answer: 51
+        tolerance: 2
+        unit: Minuten
+        mistakes:
+          - answer: 164
+            message: "164 sind die Millionen Jahre. Teile sie durch 3,2, um Minuten zu bekommen."
+          - answer: 58
+            message: "58 Minuten ist das ganze Mesozoikum (252 bis 66 Millionen Jahre). Die Dinosaurier entstanden erst später."
+          - answer: 21
+            message: "21 Minuten ist die Zeit seit dem Aussterben der Dinosaurier bis Mitternacht, nicht ihre Dauer."
+        explanation: Von 230 bis 66 Millionen Jahren vor heute sind es 164 Millionen Jahre. 164 geteilt durch 3,2 ergibt etwa 51 Minuten.
+      - type: single-choice
+        id: dinos-mensch
+        text: Lena sagt, auf der Uhr liegen nur gut 20 Minuten zwischen dem Ende der Dinosaurier und dem Menschen. Also sei das noch gar nicht lange her. Was übersieht sie?
+        options:
+          - text: Dass sich die Dinosaurier länger gehalten haben, als es auf der Uhr aussieht.
+            correct: false
+            info: Die Uhr zeigt die Zeit maßstabsgetreu. Dinosaurier ohne Vögel sind vor etwa 66 Millionen Jahren ausgestorben.
+          - text: "Dass der Maßstab stark staucht: Eine einzige Minute dort sind Millionen Jahre."
+            correct: true
+            info: Richtig. Die Uhr verkürzt stark. Gut 20 Minuten auf der Uhr sind mehr als 60 Millionen Jahre.
+          - text: Dass Menschen und Dinosaurier eine Zeit lang gleichzeitig auf der Erde gelebt haben.
+            correct: false
+            info: Den Homo sapiens gibt es erst seit etwa 300 000 Jahren, also lange nach den Dinosauriern.
+          - text: Dass die Uhr die Dinosaurierzeit zeigt und der Mensch auf ihr nicht vorkommt.
+            correct: false
+            info: Die Uhr zeigt die ganze Erdgeschichte. Der Homo sapiens erscheint um 23:59:54 Uhr.
+        explanation: Zeit auf der Uhr ist stark gestaucht. Eine Minute der Uhr steht für etwa 3,2 Millionen Jahre, 20 Minuten also für etwa 66 Millionen Jahre.
+      - type: number
+        id: kreide-sekunden
+        text: "Die internationale Tafel von 2024 setzt den Beginn der Kreide bei 143 Millionen Jahren vor heute, ältere Schulbücher bei 145. Wie viele Sekunden der Uhr entsprechen diesen 2 Millionen Jahren? Eine Minute der Uhr sind etwa 3,2 Millionen Jahre. Auf ganze Sekunden gerundet."
+        answer: 38
+        tolerance: 2
+        unit: Sekunden
+        mistakes:
+          - answer: 0.6
+            message: "0,6 sind Minuten. Gefragt sind Sekunden: Multipliziere mit 60."
+          - answer: 120
+            message: "120 hast du erhalten, wenn du 2 mit 60 multiplizierst, ohne durch 3,2 zu teilen."
+          - answer: 2
+            message: "2 sind die Millionen Jahre. Auf der Uhr ist das viel weniger, weil eine ganze Minute für 3,2 Millionen Jahre steht."
+        explanation: 2 geteilt durch 3,2 sind etwa 0,63 Minuten, das sind etwa 38 Sekunden. Ein Unterschied der Messwerte von 2 Millionen Jahren ist auf der Uhr nur eine halbe Minute.
+      - type: matching
+        id: zeitalter-zuordnen
+        text: In welches Zeitalter gehört jeder Fund? Ordne nach seinem Alter zu.
+        pairs:
+          - left: Ein Fossil, etwa 545 Millionen Jahre alt
+            right: Präkambrium
+          - left: Ein Fossil, etwa 255 Millionen Jahre alt
+            right: Paläozoikum
+          - left: Ein Fossil, etwa 245 Millionen Jahre alt
+            right: Mesozoikum
+          - left: Ein Fossil, etwa 62 Millionen Jahre alt
+            right: Känozoikum
+        explanation: Die Grenzen liegen bei 539, 252 und 66 Millionen Jahren vor heute. 545 ist älter als 539, 255 liegt knapp vor 252, 245 knapp danach und noch vor 66, und 62 ist jünger als 66.
+      - type: single-choice
+        id: fossil-devon
+        text: Ein Fossil aus dem Devon hat Schuppen, Kiemen und Flossen mit kräftigen Knochen. Es wurde in Schichten eines flachen Gewässers gefunden. Was schließt du daraus?
+        options:
+          - text: Es lebte als Landtier, weil Knochen in den Flossen zum Laufen dienen.
+            correct: false
+            info: Kiemen brauchen Wasser. Knochen in den Flossen können auch zum Abstützen im flachen Wasser dienen.
+          - text: Es ist der direkte Vorfahr aller heutigen Landwirbeltiere und lief schon an Land.
+            correct: false
+            info: Ein Fund mit Merkmalen zweier Gruppen zeigt, wie ein Übergang aussehen konnte. Ob er der direkte Vorfahr ist, lässt sich so nicht sagen.
+          - text: Es lebte im Flachwasser und stützte sich mit den Flossen am Grund ab.
+            correct: true
+            info: Richtig. Kiemen und Schuppen gehören zum Wasser, Knochen in den Flossen tragen Gewicht.
+          - text: Es war ein gewöhnlicher Strahlenflosser, denn Schuppen und Kiemen passen zu jedem Fisch.
+            correct: false
+            info: Die meisten Fische haben Flossen mit dünnen Strahlen. Knochen, die Gewicht tragen, passen zu Tieren auf dem Weg an Land.
+        explanation: Bau und Umwelt hängen zusammen. Kiemen verlangen Wasser, tragende Knochen in den Flossen erlauben das Abstützen.
+  - type: section
+    id: ausblick
+    title: Wie es weitergeht
+    blocks:
+      - type: text
+        text: |
+          Auf der Zeitleiste fehlen noch die Verwandtschaften: Wer ist mit wem näher verwandt? Das zeigt im nächsten Kapitel ein
+          Stammbaum.

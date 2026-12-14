@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Darwins Idee
+summary: |
+  Käfer in zwei Farben, hungrige Vögel und viele Generationen: Daran siehst du, wie Variation und Selektion die
+  Vielfalt verschieben.
+pages: [recap, darwin, selektion, mutation-modifikation]
+selfAssessment:
+  pages:
+    - exercises:
+        - /darwin-idee/darwin/#lava-maeuse
+        - /darwin-idee/darwin/#naechste-generation
+        - /darwin-idee/darwin/#reiher
+    - exercises:
+        - /darwin-idee/selektion/#rueckgang
+        - /darwin-idee/selektion/#anteil-dunkel
+        - /darwin-idee/selektion/#heft-fehler
+    - exercises:
+        - /darwin-idee/mutation-modifikation/#mutationen-finden
+        - /darwin-idee/mutation-modifikation/#ableger
+        - /darwin-idee/mutation-modifikation/#mutation-urteil
