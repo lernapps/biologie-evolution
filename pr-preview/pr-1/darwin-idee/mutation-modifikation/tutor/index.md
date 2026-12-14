@@ -112,7 +112,7 @@ siehst du die Spuren dieser Geschichte im Gestein: Fossilien und die Zeitleiste 
 
 ### Aufgabe mutationen-finden
 
-- Aufgabe: Welche Fälle sind Mutationen?
+- Aufgabe: Bei welchen Fällen ist eine Veränderung im Erbgut, also eine Mutation, die wahrscheinlichste Erklärung?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Ein Hund wird bei reichlich Futter größer und schwerer als sein Bruder, der wenig bekam. – Das Futter verändert den Körper, nicht die DNA. Das ist eine Modifikation durch die Umwelt.
@@ -120,7 +120,7 @@ siehst du die Spuren dieser Geschichte im Gestein: Fossilien und die Zeitleiste 
   - ✓ Unter vielen gleich gepflegten Weizenpflanzen wächst eine mit kurzem Halm, die auch bei bester Düngung kurz bleibt. – Richtig. Bei gleicher Pflege und Düngung liegt die Ursache im Erbgut und nicht in der Umwelt.
   - ✗ Eine Läuferin trainiert mehrere Jahre lang und hat danach deutlich kräftigere Beinmuskeln als vorher. – Training verändert den Körper, nicht das Erbgut. Das ist eine Modifikation.
 - Lösung: Eine Mäusezucht war viele Generationen lang grau. Nun kommt ein gelbes Junges zur Welt, obwohl alle gleich gehalten wurden.; Unter vielen gleich gepflegten Weizenpflanzen wächst eine mit kurzem Halm, die auch bei bester Düngung kurz bleibt.
-- Erklärung: Eine Mutation verändert das Erbgut. Ändert sich ein Merkmal bei gleicher Umwelt, liegt die Ursache im Erbgut. Was die Umwelt ändert, wird nicht vererbt.
+- Erklärung: Eine Mutation verändert das Erbgut. Ändert sich ein Merkmal, obwohl die Umwelt gleich blieb, spricht das für eine Veränderung im Erbgut. Was die Umwelt ändert, wird nicht vererbt.
 - Link: [../?via=tutor#mutationen-finden](../?via=tutor#mutationen-finden)
 
 ### Aufgabe ableger

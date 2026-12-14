@@ -147,9 +147,9 @@ einen Tag mit 24 Stunden dar und siehst, wann Tiktaalik, die Dinosaurier und wir
 - Lösung: 11 500 Jahre (erlaubte Abweichung: 100 Jahre)
 - Erklärung: Nach einer Halbwertszeit sind 50 % übrig, nach zwei Halbwertszeiten 25 %. Zwei mal 5 730 Jahre sind 11 460 Jahre.
 - Typische Fehler und was die App sagt:
-  - 5700: 5 730 Jahre ist nur eine Halbwertszeit. Dann wären noch 50 % übrig. Ein Viertel bedeutet, dass die Hälfte zweimal zerfallen ist.
-  - 17200: 17 190 Jahre sind drei Halbwertszeiten. Dann wären nur noch 12,5 % übrig.
-  - 22900: 22 920 Jahre sind vier Halbwertszeiten. Dann wäre nur noch ein Sechzehntel übrig.
+  - 5730: 5 730 Jahre ist nur eine Halbwertszeit. Dann wären noch 50 % übrig. Ein Viertel bedeutet, dass die Hälfte zweimal zerfallen ist.
+  - 17190: 17 190 Jahre sind drei Halbwertszeiten. Dann wären nur noch 12,5 % übrig.
+  - 22920: 22 920 Jahre sind vier Halbwertszeiten. Dann wäre nur noch ein Sechzehntel übrig.
 - Link: [../?via=tutor#kohlenstoff](../?via=tutor#kohlenstoff)
 
 ### Aufgabe leitfossil

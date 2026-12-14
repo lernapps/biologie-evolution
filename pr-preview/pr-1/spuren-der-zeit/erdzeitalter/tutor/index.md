@@ -153,7 +153,7 @@ Stammbaum.
 - Aufgabe: Die internationale Tafel von 2024 setzt den Beginn der Kreide bei 143 Millionen Jahren vor heute, ältere Schulbücher bei 145. Wie viele Sekunden der Uhr entsprechen diesen 2 Millionen Jahren? Eine Minute der Uhr sind etwa 3,2 Millionen Jahre. Auf ganze Sekunden gerundet.
 - Antwortformat: eine Zahl eintippen (Sekunden)
 - Lösung: 38 Sekunden (erlaubte Abweichung: 2 Sekunden)
-- Erklärung: 2 geteilt durch 3,2 sind etwa 0,63 Minuten, das sind etwa 38 Sekunden. So wenig Unterschied in der Uhr ist der Unterschied der Messwerte.
+- Erklärung: 2 geteilt durch 3,2 sind etwa 0,63 Minuten, das sind etwa 38 Sekunden. Ein Unterschied der Messwerte von 2 Millionen Jahren ist auf der Uhr nur eine halbe Minute.
 - Typische Fehler und was die App sagt:
   - 0.6: 0,6 sind Minuten. Gefragt sind Sekunden: Multipliziere mit 60.
   - 120: 120 hast du erhalten, wenn du 2 mit 60 multiplizierst, ohne durch 3,2 zu teilen.
