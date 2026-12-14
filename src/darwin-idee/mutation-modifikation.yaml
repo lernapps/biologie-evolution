@@ -84,7 +84,7 @@ blocks:
     blocks:
       - type: multiple-choice
         id: mutationen-finden
-        text: Welche Fälle sind Mutationen?
+        text: Bei welchen Fällen ist eine Veränderung im Erbgut, also eine Mutation, die wahrscheinlichste Erklärung?
         options:
           - text: Ein Hund wird bei reichlich Futter größer und schwerer als sein Bruder, der wenig bekam.
             correct: false
@@ -98,7 +98,7 @@ blocks:
           - text: Eine Läuferin trainiert mehrere Jahre lang und hat danach deutlich kräftigere Beinmuskeln als vorher.
             correct: false
             info: Training verändert den Körper, nicht das Erbgut. Das ist eine Modifikation.
-        explanation: Eine Mutation verändert das Erbgut. Ändert sich ein Merkmal bei gleicher Umwelt, liegt die Ursache im Erbgut. Was die Umwelt ändert, wird nicht vererbt.
+        explanation: Eine Mutation verändert das Erbgut. Ändert sich ein Merkmal, obwohl die Umwelt gleich blieb, spricht das für eine Veränderung im Erbgut. Was die Umwelt ändert, wird nicht vererbt.
       - type: single-choice
         id: ableger
         text: Von einer Erdbeerpflanze werden zwei Ableger mit demselben Erbgut abgetrennt, einer im Schatten, einer in der Sonne. Der Schattenableger hat große, dünne Blätter, der Sonnenableger kleinere, dickere. Dann wird der Schattenableger in die Sonne gesetzt. Was erwartest du?

@@ -23,7 +23,7 @@ blocks:
           Fälle. Achte auf die Spalte mit den Nachkommen.
       - type: table
         caption: Was bei Kreuzungen herauskommt
-        header: [Kreuzung, Nachkommen, Fruchtbar?]
+        header: [Kreuzung, Nachkommen, "Fruchtbar?"]
         rowHeaders: true
         rows:
           - ["Pferd × Esel", "Maultier", "meist nein"]

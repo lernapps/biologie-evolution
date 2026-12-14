@@ -164,7 +164,7 @@ blocks:
             message: "120 hast du erhalten, wenn du 2 mit 60 multiplizierst, ohne durch 3,2 zu teilen."
           - answer: 2
             message: "2 sind die Millionen Jahre. Auf der Uhr ist das viel weniger, weil eine ganze Minute für 3,2 Millionen Jahre steht."
-        explanation: 2 geteilt durch 3,2 sind etwa 0,63 Minuten, das sind etwa 38 Sekunden. So wenig Unterschied in der Uhr ist der Unterschied der Messwerte.
+        explanation: 2 geteilt durch 3,2 sind etwa 0,63 Minuten, das sind etwa 38 Sekunden. Ein Unterschied der Messwerte von 2 Millionen Jahren ist auf der Uhr nur eine halbe Minute.
       - type: matching
         id: zeitalter-zuordnen
         text: In welches Zeitalter gehört jeder Fund? Ordne nach seinem Alter zu.

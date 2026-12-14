@@ -128,11 +128,11 @@ blocks:
         tolerance: 100
         unit: Jahre
         mistakes:
-          - answer: 5700
+          - answer: 5730
             message: "5 730 Jahre ist nur eine Halbwertszeit. Dann wären noch 50 % übrig. Ein Viertel bedeutet, dass die Hälfte zweimal zerfallen ist."
-          - answer: 17200
+          - answer: 17190
             message: "17 190 Jahre sind drei Halbwertszeiten. Dann wären nur noch 12,5 % übrig."
-          - answer: 22900
+          - answer: 22920
             message: "22 920 Jahre sind vier Halbwertszeiten. Dann wäre nur noch ein Sechzehntel übrig."
         explanation: Nach einer Halbwertszeit sind 50 % übrig, nach zwei Halbwertszeiten 25 %. Zwei mal 5 730 Jahre sind 11 460 Jahre.
       - type: single-choice
