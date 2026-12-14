@@ -108,18 +108,18 @@ blocks:
         id: muschel-qualle
         text: In einem Steinbruch findet man tausende Fossilien von Muscheln, aber nur ganz wenige Abdrücke von Quallen. Wie erklärst du das?
         options:
-          - text: Muscheln gab es früher häufiger als Quallen.
+          - text: Muscheln gab es früher viel häufiger als Quallen, darum blieb von ihnen mehr übrig.
             correct: false
             info: Das wäre möglich, ist hier aber nicht der Grund. Quallen sind heute und früher zahlreich, sie hinterlassen nur selten Spuren.
-          - text: Eine Muschelschale ist hart und bleibt nach dem Tod lange erhalten, ein Quallenkörper zerfällt rasch.
-            correct: true
-            info: Richtig. Hartteile bleiben länger erhalten, Weichteile verwesen schnell. Darum ist der Fossilbericht verzerrt.
-          - text: Quallen leben im Wasser, und im Wasser entstehen keine Fossilien.
-            correct: false
-            info: Die meisten Fossilien stammen aus ehemaligen Meeren oder Seen. Schlamm am Grund bettet Körper schnell ein.
-          - text: Quallen sind giftig, darum frisst sie niemand und sie verwesen nicht.
+          - text: Quallen sind giftig, darum frisst sie kein Tier, und ihr Körper verwest nicht so schnell.
             correct: false
             info: Auch giftige Tiere verwesen. Das Fehlen von Hartteilen ist der Grund.
+          - text: Eine Muschelschale ist hart und hält lange, ein Quallenkörper verwest meist rasch.
+            correct: true
+            info: Richtig. Hartteile bleiben länger erhalten, Weichteile verwesen schnell. Darum ist der Fossilbericht verzerrt.
+          - text: Quallen leben im Meer, und im Wasser können Körper nicht zu Fossilien werden.
+            correct: false
+            info: Die meisten Fossilien stammen aus ehemaligen Meeren oder Seen. Schlamm am Grund bettet Körper schnell ein.
         explanation: Hartteile bleiben erhalten, Weichteile fast nie. Darum findet man viel mehr Muscheln als Quallen.
       - type: number
         id: kohlenstoff
@@ -137,50 +137,50 @@ blocks:
         explanation: Nach einer Halbwertszeit sind 50 % übrig, nach zwei Halbwertszeiten 25 %. Zwei mal 5 730 Jahre sind 11 460 Jahre.
       - type: single-choice
         id: leitfossil
-        text: Zwei Steinbrüche liegen 800 Kilometer auseinander. In beiden steckt in einer Schicht dieselbe Ammonitenart, die nur wenige Millionen Jahre lebte und in vielen Meeren vorkam. Was folgt daraus?
+        text: Zwei Steinbrüche liegen 800 Kilometer auseinander. In beiden steckt in einer Schicht dieselbe Ammonitenart. Was folgt daraus?
         options:
-          - text: Die beiden Schichten sind etwa gleich alt.
+          - text: Die beiden Schichten sind ungefähr gleich alt, auch wenn die Orte weit entfernt sind.
             correct: true
             info: Richtig. Eine kurzlebige, weit verbreitete Art ist ein Leitfossil. Wo sie vorkommt, ist die Schicht etwa so alt wie die Art.
-          - text: Die Schicht im weiter entfernten Steinbruch ist viel älter.
+          - text: Die Schicht im weiter entfernten Steinbruch ist deutlich älter als die im anderen.
             correct: false
             info: Die Entfernung sagt nichts über das Alter. Entscheidend ist, wie lange die Art lebte.
-          - text: Beide Schichten sind gleich dick.
+          - text: Man kann nichts sagen, denn Schichten entstehen an jedem Ort verschieden schnell.
             correct: false
-            info: Wie dick eine Schicht ist, hängt vom Ort ab. Mit Leitfossilien vergleicht man das Alter, nicht die Dicke.
-          - text: Die Ammoniten sind erst später in den zweiten Steinbruch gewandert.
+            info: Wie dick eine Schicht ist, hängt vom Ort ab. Das Alter lässt sich trotzdem vergleichen, wenn dieselbe kurzlebige, weit verbreitete Art darin steckt.
+          - text: Die Ammoniten wanderten später in den zweiten Steinbruch, darum ist dort die Schicht jünger.
             correct: false
-            info: Wenn sie dort in derselben Zeit lebten, liegen sie in gleich alten Schichten. Das Wandern ändert das nicht.
-        explanation: Eine Art, die weit verbreitet war und nur kurz lebte, kennzeichnet einen bestimmten Zeitabschnitt.
+            info: Wenn die Art dort in derselben Zeit lebte, liegt sie in gleich alten Schichten. Das Wandern ändert das nicht.
+        explanation: Eine Art, die weit verbreitet war und nur kurz lebte, ist ein Leitfossil. Sie kennzeichnet einen bestimmten Zeitabschnitt.
       - type: matching
         id: fossilarten
         text: Welche Art von Fossil ist das? Ordne zu.
         pairs:
-          - left: Ein Knochen, dessen Material nach und nach durch Minerale ersetzt wurde
+          - left: Ein Knochen, der heute so schwer ist wie Gestein, aber noch genau die Form des Knochens hat
             right: Versteinerung
-          - left: Eine Fußspur im einst weichen Schlamm
+          - left: Eine Vertiefung im Gestein in der Form eines Farnblatts, ohne dass noch Pflanzenreste darin sind
             right: Abdruck
-          - left: Ein Käfer, den Baumharz umschloss
+          - left: Eine winzige Fliege, ganz erhalten in einem durchsichtigen, goldgelben Klumpen
             right: Einschluss im Bernstein
-          - left: Ein im Dauerfrost erhaltenes Tier
+          - left: Ein Tier mit Haut, Fell und Mageninhalt, das in Sibirien tief im Boden gefunden wurde, wo es seit Jahrtausenden kalt ist
             right: Einfrieren
         explanation: Versteinerung ersetzt das Material, ein Abdruck bildet eine Form ab, ein Einschluss umschließt das Tier, und Kälte konserviert es.
       - type: single-choice
         id: brueckentier-fehler
         text: Lena schreibt in ihr Heft, der Archaeopteryx sei der direkte Vorfahr aller heutigen Vögel, und deshalb belege er die Evolution. Was an dieser Begründung stimmt nicht?
         options:
-          - text: Ein Fossil kann gar nichts über die Evolution zeigen, weil es tot ist.
+          - text: Archaeopteryx konnte nicht fliegen, darum ist er kein Vogel und sagt nichts über Vögel.
             correct: false
-            info: Fossilien sind Zeugen früherer Lebewesen und können Verwandtschaft zeigen.
-          - text: Der Archaeopteryx belegt Verwandtschaft, weil er Merkmale von Reptilien und Vögeln hat. Er muss aber nicht der direkte Vorfahr der heutigen Vögel sein.
-            correct: true
-            info: Richtig. Ein Brückentier zeigt, dass Gruppen verwandt sind. Ob es ein Vorfahr oder ein Seitenzweig ist, lässt sich so nicht sagen.
-          - text: Archaeopteryx hatte gar keine Federn.
+            info: Federn und Flügel sind Vogelmerkmale, auch wenn unsicher ist, wie gut er flog. Verwandtschaft zeigt sich an Merkmalen, nicht an der Flugleistung.
+          - text: Archaeopteryx hatte gar keine Federn, sondern nur Schuppen wie ein heutiges Reptil.
             correct: false
             info: Neben den Knochen sind Federn im Kalkstein abgedrückt. Das ist ein Kennzeichen der Vögel.
-          - text: Vögel stammen nicht von Reptilien ab, sondern von Säugetieren.
+          - text: Vögel stammen nicht von Reptilien ab, sondern von frühen Säugetieren, die fliegen lernten.
             correct: false
             info: Vögel haben Merkmale mit Reptilien gemeinsam, zum Beispiel Eier mit Schale und Schuppen an den Füßen.
+          - text: Er zeigt Verwandtschaft, kann aber auch ein Seitenzweig ohne Nachkommen sein.
+            correct: true
+            info: Richtig. Ein Brückentier zeigt, dass Gruppen verwandt sind. Ob es ein Vorfahr oder ein Seitenzweig ist, lässt sich so nicht sagen.
         explanation: Ein Brückentier vereint Merkmale zweier Gruppen und zeigt Verwandtschaft. Direkter Vorfahre muss es nicht sein.
   - type: section
     id: ausblick

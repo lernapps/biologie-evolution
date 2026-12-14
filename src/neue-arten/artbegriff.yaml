@@ -95,16 +95,16 @@ blocks:
         id: liger
         text: Ein Ligerweibchen in einem Zoo bekommt Junge. Lena sagt, damit seien Löwe und Tiger eine einzige Art. Was ist dazu richtig?
         options:
-          - text: Lena hat recht, denn fruchtbare Nachkommen beweisen immer dieselbe Art.
-            correct: false
-            info: Das Wort "immer" ist zu stark. Liger gibt es nur in Menschenhand, und die Männchen sind unfruchtbar.
-          - text: Lena hat nicht recht. Löwe und Tiger kreuzen sich in der Natur nicht, nur in Zoos, und nur ein Teil der Nachkommen ist fruchtbar. Die Gruppen tauschen in der Natur keine Erbanlagen aus.
+          - text: "Nein: Löwe und Tiger mischen sich in der Natur nicht, nur in Zoos entstehen Liger."
             correct: true
-            info: "Richtig. Entscheidend ist das Gesamtbild: Ob sie sich in der Natur mischen und ob die Nachkommen meist fruchtbar sind."
-          - text: Lena hat nicht recht, denn Löwen und Tiger sehen verschieden aus.
+            info: "Richtig. Entscheidend ist das Gesamtbild: Ob sie sich in der Natur mischen und ob die Nachkommen meist fruchtbar sind. Die Männchen der Liger sind unfruchtbar."
+          - text: Lena hat recht, denn wenn Nachkommen fruchtbar sind, ist das der Beweis für dieselbe Art.
+            correct: false
+            info: Das ist zu stark. Liger gibt es nur in Menschenhand, und die Männchen sind unfruchtbar.
+          - text: Lena hat nicht recht, denn Löwen und Tiger sehen sehr verschieden aus und leben anders.
             correct: false
             info: Das Aussehen entscheidet nicht. Dackel und Schäferhund sehen sehr verschieden aus und sind trotzdem eine Art.
-          - text: Lena hat recht, denn Raubkatzen sind alle eine Art.
+          - text: Lena hat recht, denn alle Raubkatzen sind nur Rassen derselben Art, wie bei Hunden.
             correct: false
             info: Raubkatzen sind eine Familie mit vielen Arten.
         explanation: Der Artbegriff verlangt, dass Nachkommen meist fruchtbar sind und dass die Gruppen sich in der Natur mischen. Das trifft für Löwe und Tiger nicht zu.
@@ -112,33 +112,33 @@ blocks:
         id: rassen-arten
         text: Welche Aussagen über Hunde und Wölfe stimmen?
         options:
-          - text: Chihuahua und Deutsche Dogge gehören zur selben Art, auch wenn sie sehr verschieden aussehen.
-            correct: true
-            info: Richtig. Rassen sind vom Menschen gezüchtete Formen einer Art. Ihre Nachkommen sind fruchtbar.
           - text: Haushund und Wolf sind verschiedene Arten, weil der Hund gezüchtet wurde.
             correct: false
             info: Der Haushund gilt als Form des Wolfs. Die Kreuzungen sind fruchtbar.
-          - text: Eine Rasse unterscheidet sich von einer Art dadurch, dass Rassen untereinander fruchtbar sind.
+          - text: Wenn der Mensch lange genug züchtet, wird aus einer Rasse von selbst eine neue Art.
+            correct: false
+            info: Zuchtformen bleiben untereinander fruchtbar. Rassen einer Art sind keine eigenen Arten.
+          - text: Chihuahua und Deutsche Dogge gehören zur selben Art, auch wenn sie sehr verschieden aussehen.
+            correct: true
+            info: Richtig. Rassen sind vom Menschen gezüchtete Formen einer Art. Ihre Nachkommen sind fruchtbar.
+          - text: Rassen einer Art sind untereinander fruchtbar, verschiedene Arten sind es in der Regel nicht.
             correct: true
             info: Richtig. Verschiedene Arten haben in der Regel keine fruchtbaren Nachkommen oder mischen sich in der Natur nicht.
-          - text: Wer verschieden aussieht, gehört auch zu verschiedenen Arten.
-            correct: false
-            info: Das Aussehen sagt nichts über die Art. Entscheidend ist die Fortpflanzung.
         explanation: Rassen sind Formen einer Art. Verschiedene Arten tauschen in der Natur keine Erbanlagen aus.
       - type: single-choice
         id: fossil-art
         text: In einem Steinbruch findet man Knochen zweier Tiere, die sich im Körperbau leicht unterscheiden. Eine Forscherin will wissen, ob es zwei Arten waren. Warum hilft der biologische Artbegriff hier wenig?
         options:
-          - text: Weil man bei Fossilien nicht prüfen kann, ob sich zwei Tiere fruchtbar gepaart hätten, und deshalb den Körperbau vergleicht.
-            correct: true
-            info: Richtig. Der Artbegriff verlangt eine Prüfung der Fortpflanzung. Bei Fossilien bleibt nur der Vergleich der Merkmale.
-          - text: Weil Fossilien immer zu verschiedenen Arten gehören.
+          - text: Weil Knochen verschiedener Tiere immer zu verschiedenen Arten gehören.
             correct: false
             info: Das stimmt nicht. Tiere derselben Art können im Körperbau etwas verschieden sein.
-          - text: Weil alle Fossilien ungeschlechtlich entstanden.
+          - text: Weil sich die Fortpflanzung bei Fossilien nicht mehr prüfen lässt.
+            correct: true
+            info: Richtig. Der Artbegriff verlangt eine Prüfung der Fortpflanzung. Bei Fossilien bleibt nur der Vergleich der Merkmale.
+          - text: Weil alle Tiere, die zu Fossilien wurden, sich ungeschlechtlich fortgepflanzt haben.
             correct: false
             info: Das ist falsch. Die Fortpflanzung ist am Fossil nur nicht mehr zu beobachten.
-          - text: Weil man fossile Tiere nicht datieren kann.
+          - text: Weil man bei Fossilien nicht herausfinden kann, wie alt sie sind.
             correct: false
             info: Das Alter lässt sich bestimmen, wie du auf einer früheren Seite gesehen hast. Es sagt aber nichts über die Fortpflanzung.
         explanation: Der biologische Artbegriff braucht Beobachtungen zur Fortpflanzung. Bei Fossilien sind sie nicht möglich.

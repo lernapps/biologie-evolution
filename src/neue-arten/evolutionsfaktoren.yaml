@@ -116,31 +116,32 @@ blocks:
         id: faktor-zuordnen
         text: Welcher Evolutionsfaktor passt zu jedem Fall? Ordne zu.
         pairs:
-          - left: Eine Dürre tötet vor allem Vögel mit kleinen Schnäbeln.
+          - left: Nach einer Dürre leben fast nur noch Vögel mit kräftigen Schnäbeln.
             right: Selektion
-          - left: Ein Waldbrand lässt zufällig nur drei Tiere einer Insektenart übrig.
+          - left: Ein Waldbrand lässt von einer Insektenart nur drei Tiere übrig, und eine Farbvariante fehlt danach ganz.
             right: Gendrift
-          - left: Pollen weht über eine Wiese auf eine andere Insel.
+          - left: Jedes Jahr wandern einige Männchen einer Vogelart in ein Nachbartal und paaren sich dort.
             right: Genfluss
-          - left: Ein Bach teilt eine Population, die Tiere kommen nicht mehr zusammen.
+          - left: Eine Hochwasserwelle trennt zwei Teile einer Echsenpopulation, die sich danach nicht mehr begegnen.
             right: Isolation
-          - left: Im Erbgut eines Tieres entsteht eine neue Fellfarbe.
+          - left: Beim Kopieren der DNA entsteht ein Fehler, und ein Junges hat eine ganz neue Fellfarbe.
             right: Mutation
-        explanation: Selektion wählt nach der Umwelt aus. Gendrift ist Zufall. Genfluss bewegt Erbanlagen, Isolation hält sie getrennt, und Mutation schafft Neues.
+        distractors: [Rekombination]
+        explanation: Selektion wählt nach der Umwelt aus. Gendrift ist Zufall bei wenigen Tieren. Genfluss bewegt Erbanlagen, Isolation hält sie getrennt, und Mutation schafft Neues. Rekombination mischt nur vorhandene Erbanlagen neu.
       - type: single-choice
         id: drift-daten
         text: In einer eigenen Modellrechnung ohne Auswahl verschob sich der Anteil einer Käferfarbe nach 10 Generationen bei 10 Käfern im Mittel um etwa 37 Prozent, bei 50 Käfern um etwa 17 und bei 100 Käfern um etwa 13. Was zeigt das?
         options:
-          - text: Je kleiner die Population, desto stärker wirkt der Zufall auf die Anteile.
-            correct: true
-            info: Richtig. Bei wenigen Tieren verschiebt Zufall die Anteile stark, bei vielen gleicht er sich aus.
-          - text: Die Farbe, die verschwindet, war schlechter angepasst.
+          - text: Die Farbe, die zuerst verschwindet, war die schlechter angepasste.
             correct: false
             info: Im Modell gab es keine Auswahl. Welche Farbe verschwindet, entscheidet allein der Zufall.
-          - text: Große Populationen entwickeln sich schneller als kleine.
+          - text: Große Populationen entwickeln sich schneller, weil mehr Tiere mehr Veränderungen bringen.
             correct: false
             info: Die Zahlen zeigen nur, wie stark Zufall wirkt, nicht wie schnell eine Population sich entwickelt.
-          - text: In kleinen Populationen wirkt die Selektion stärker.
+          - text: Der Zufall verschiebt Anteile bei wenigen Tieren viel stärker als bei vielen.
+            correct: true
+            info: Richtig. Bei wenigen Tieren verschiebt Zufall die Anteile stark, bei vielen gleicht er sich aus.
+          - text: In kleinen Populationen wirkt die Selektion stärker, weil jedes Tier einzeln ausgewählt wird.
             correct: false
             info: Im Modell gibt es keine Selektion. Gezeigt wird die Gendrift.
         explanation: Gendrift wirkt in kleinen Populationen stark, in großen schwach.
@@ -148,33 +149,33 @@ blocks:
         id: seeelefant
         text: Nach einem Flaschenhals wuchs eine Tierart wieder auf Zehntausende Tiere, hat aber wenig Variation im Erbgut. Wie erklärst du das?
         options:
-          - text: Wenn eine Population nur noch aus wenigen Tieren besteht, geht durch Zufall Variation verloren. Danach vermehrt sich nur noch, was übrig blieb.
-            correct: true
-            info: Richtig. Verlorene Varianten kommen durch das Wachsen der Population nicht zurück. Neue entstehen nur durch Mutation.
-          - text: Mit der Zahl der Tiere wächst automatisch auch die Variation.
+          - text: Sobald die Art wieder wächst, kommt die verlorene Variation von selbst zurück.
             correct: false
-            info: Variation wächst nicht mit der Zahl. Sie muss neu entstehen, durch Mutation.
-          - text: Die Tiere haben sich durch den Flaschenhals nicht verändert.
+            info: Variation wächst nicht mit der Zahl der Tiere. Verlorene Varianten kommen nicht zurück, neue entstehen nur durch Mutation.
+          - text: Die Tiere haben sich im Flaschenhals nicht verändert, sie wurden nur weniger.
             correct: false
             info: Genau der Zufall im Flaschenhals hat die Anteile der Varianten stark verändert.
-          - text: Die Selektion hat im Flaschenhals die besten Varianten behalten.
+          - text: Selektion sorgte dafür, dass im Flaschenhals nur die besten Varianten übrig blieben.
             correct: false
-            info: Wer überlebt, entscheidet in so einem Fall oft der Zufall, nicht die Eignung.
+            info: Wer bei so einer Katastrophe überlebt, entscheidet oft der Zufall, nicht die Eignung.
+          - text: Bei wenigen Überlebenden gingen Varianten zufällig verloren, nur Mutationen schaffen neue.
+            correct: true
+            info: Richtig. Verlorene Varianten kommen durch das Wachsen der Population nicht zurück. Neue entstehen nur durch Mutation.
         explanation: Ein Flaschenhals verkleinert die Variation durch Zufall, und sie wächst nur langsam durch Mutation wieder.
       - type: single-choice
         id: drift-fehler
         text: Ida sieht im Modell ohne Vögel, dass die dunklen Käfer nach 12 Generationen 90 % ausmachen. Sie schließt daraus, dass dunkle Käfer besser angepasst sind. Was stimmt daran nicht?
         options:
-          - text: Ohne Vögel gibt es keine Auswahl. Die Verschiebung kann reiner Zufall sein, und ein zweiter Lauf kann anders enden.
+          - text: Ohne Vögel wählt niemand aus, es kann Zufall sein, und ein zweiter Lauf kann anders enden.
             correct: true
             info: Richtig. Erst wenn ein Ergebnis bei vielen Wiederholungen in dieselbe Richtung geht, spricht das für Selektion.
-          - text: Dunkle Käfer sind nie besser angepasst als helle.
+          - text: Dunkle Käfer sind nie besser angepasst, sie fallen auf jedem Boden stärker auf als helle.
             correct: false
             info: Das hängt von der Umwelt ab. Auf dunklem Boden sind sie besser getarnt.
-          - text: Man darf aus Modellen nichts schließen.
+          - text: Aus einem Modell darf man nie etwas über die Natur schließen, es ist ja nur gerechnet.
             correct: false
             info: Modelle helfen beim Erklären. Man muss nur wissen, was sie enthalten.
-          - text: Der Anteil kann sich nur durch Mutation ändern.
+          - text: Der Anteil kann sich nur durch eine Mutation ändern, darum muss im Modell eine passiert sein.
             correct: false
             info: Im Modell gibt es keine Mutation. Der Anteil ändert sich durch Zufall bei der Fortpflanzung.
         explanation: Ein einzelner Lauf ohne Auswahl zeigt Zufall. Selektion erkennt man daran, dass viele Läufe in dieselbe Richtung gehen.

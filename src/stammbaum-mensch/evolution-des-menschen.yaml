@@ -101,33 +101,33 @@ blocks:
         id: vom-affen
         text: In einer Zeitung steht, der Mensch stamme vom Schimpansen ab. Wie widerlegst du das mit dem, was du über Stammbäume weißt?
         options:
-          - text: Heutige Schimpansen sind eine Spitze des Baums und kein Vorfahr. Beide Linien gehen auf einen gemeinsamen Vorfahren zurück, der keiner von beiden war.
-            correct: true
-            info: Richtig. Beide Linien haben sich seit der Trennung weiterentwickelt.
-          - text: Der Mensch stammt vom Gorilla ab, nicht vom Schimpansen.
+          - text: Das stimmt nicht, denn der Mensch stammt vom Gorilla ab, nicht vom Schimpansen.
             correct: false
             info: Auch Gorillas sind eine heutige Spitze und kein Vorfahr des Menschen.
-          - text: Das stimmt, denn Schimpansen sind einfacher gebaut und deshalb älter.
+          - text: Das stimmt, denn Schimpansen sind einfacher gebaut und darum die älteren Verwandten.
             correct: false
             info: Einfacher gebaut heißt nicht älter. Schimpansen hatten seit der Trennung genauso lange Zeit wie wir.
-          - text: Der Mensch hat keine Verwandten unter den heutigen Tieren.
+          - text: Schimpansen sind kein Vorfahr. Beide Linien teilen einen gemeinsamen Vorfahren.
+            correct: true
+            info: Richtig. Beide Linien haben sich seit der Trennung weiterentwickelt.
+          - text: Das stimmt nicht, weil Menschen und Schimpansen nicht verwandt sind, sondern nur ähnlich aussehen.
             correct: false
-            info: Der Mensch ist mit den Menschenaffen verwandt. Sein nächster lebender Verwandter ist der Schimpanse.
+            info: Der Mensch gehört selbst zu den Menschenaffen. Sein nächster lebender Verwandter ist der Schimpanse.
         explanation: Verwandtschaft liest man an den Knoten. Mensch und Schimpanse haben einen gemeinsamen Vorfahren.
       - type: single-choice
         id: busch-tabelle
         text: Ida zeichnet für die Tabelle der Fossilfunde eine Reihe mit Pfeilen von Sahelanthropus bis Homo sapiens. Was zeigt die Tabelle, das gegen diese Reihe spricht?
         options:
-          - text: Homo habilis und Homo erectus lebten teilweise zur selben Zeit, und Neandertaler und Homo sapiens ebenfalls.
+          - text: Das Gehirn wird von Art zu Art immer größer, und das passt nicht zu einer Reihe.
+            correct: false
+            info: "Das stimmt nicht: Der Neandertaler hatte im Mittel ein größeres Gehirn als Homo sapiens. Ein Gegenargument zur Reihe ist das aber nicht."
+          - text: Arten wie Neandertaler und Homo sapiens lebten zeitgleich nebeneinander.
             correct: true
             info: Richtig. Wenn mehrere Arten gleichzeitig lebten, passt eine Reihe, in der eine Art in die nächste übergeht, nicht.
-          - text: Das Gehirn wird von Art zu Art immer größer.
+          - text: Jede Art hat ein anderes Gehirnvolumen, also können sie nicht verwandt sein.
             correct: false
-            info: "Das stimmt nicht: Der Neandertaler hatte im Mittel ein größeres Gehirn als Homo sapiens."
-          - text: Die Tabelle nennt keine Zahlen für die Zeit.
-            correct: false
-            info: Die Tabelle nennt Zeiten. Gegen die Reihe spricht, dass sie überlappen.
-          - text: Alle Arten kommen nur in Afrika vor.
+            info: Verschiedene Merkmale zeigen nur, dass sich Arten verändert haben. Gegen die Reihe spricht, dass die Zeiten überlappen.
+          - text: Alle Arten kommen nur in Afrika vor, darum kann keine in die nächste übergehen.
             correct: false
             info: Der Neandertaler lebte in Europa und Westasien. Das spricht aber nicht gegen eine Reihe.
         explanation: Mehrere Arten lebten gleichzeitig. Darum ist die Evolution des Menschen ein Busch.
@@ -135,18 +135,18 @@ blocks:
         id: schaedel-neu
         text: Ein neu gefundener Schädel ist etwa 4 Millionen Jahre alt. Sein Hinterhauptsloch liegt weit unten an der Schädelbasis. Was ist die beste Vermutung?
         options:
-          - text: Das Tier hielt den Kopf aufrecht auf der Wirbelsäule und ging wahrscheinlich zweibeinig. Becken und Beinknochen sollten das prüfen.
-            correct: true
-            info: Richtig. Die Lage des Lochs ist ein Hinweis auf aufrechte Haltung. Weitere Knochen sichern den Schluss ab.
-          - text: Das Tier lebte im Wasser, weil das Loch so liegt.
+          - text: Das Tier lebte im Wasser, weil das Loch bei Wasserlebewesen so weit unten liegt.
             correct: false
             info: Die Lage des Hinterhauptslochs hat mit dem Leben im Wasser nichts zu tun.
-          - text: Das Tier hatte schon ein so großes Gehirn wie der Mensch heute.
+          - text: Das Tier hatte schon ein so großes Gehirn wie wir, denn das Loch sitzt unter dem Gehirn.
             correct: false
             info: Dazu sagt das Loch nichts. Das Hirnvolumen misst man an der Schädelkapsel.
-          - text: Das Tier wollte aufrecht gehen und hat sich deshalb so entwickelt.
+          - text: Das Tier war schon ein Mensch der Gattung Homo, denn nur Menschen gehen aufrecht.
             correct: false
-            info: Kein Tier verändert seinen Körper, weil es etwas will. Merkmale entstehen durch Variation und Selektion.
+            info: Aufrechter Gang ist älter als die Gattung Homo. Die Fußspuren von Laetoli sind etwa 3,6 Millionen Jahre alt.
+          - text: Der Kopf saß aufrecht auf der Wirbelsäule, das spricht für Gehen auf zwei Beinen.
+            correct: true
+            info: Richtig. Die Lage des Lochs ist ein Hinweis auf aufrechte Haltung. Becken und Beinknochen sichern den Schluss ab.
         explanation: Ein Hinterhauptsloch weit unten spricht für aufrechte Haltung. Sicher wird der Schluss erst durch weitere Knochen.
       - type: multiple-choice
         id: schaedel-lesen
@@ -167,18 +167,18 @@ blocks:
             author: Oliver Jägle
             licence: CC-BY-SA-4.0
         options:
+          - text: Der Hirnschädel des Neandertalers ist im Bild deutlich kleiner als der des Schimpansen.
+            correct: false
+            info: Im Bild und in der Tabelle ist der Neandertaler-Schädel deutlich größer als der des Schimpansen.
+          - text: Das Bild zeigt, dass der Mensch vom Schimpansen abstammt, weil die Schädel so ähnlich sind.
+            correct: false
+            info: Das Bild vergleicht Merkmale. Die Reihenfolge der Schädel sagt nichts über Abstammung.
+          - text: Homo erectus hat einen deutlich kräftigeren Wulst über den Augen als Homo sapiens.
+            correct: true
+            info: Richtig. Der Homo sapiens hat kaum einen Wulst, Homo erectus einen deutlichen.
           - text: Schimpanse und Australopithecus haben einen weiter vorstehenden Kiefer als Homo sapiens.
             correct: true
             info: Richtig. Der Kiefer ragt bei beiden weit nach vorn, beim Homo sapiens liegt das Gesicht eher unter dem Hirnschädel.
-          - text: Der Hirnschädel des Neandertalers ist kleiner als der des Schimpansen.
-            correct: false
-            info: Im Bild und in der Tabelle ist der Neandertaler-Schädel deutlich größer als der des Schimpansen.
-          - text: Homo erectus hat einen kräftigeren Wulst über den Augen als Homo sapiens.
-            correct: true
-            info: Richtig. Der Homo sapiens hat kaum einen Wulst, Homo erectus einen deutlichen.
-          - text: Das Bild zeigt, dass der Mensch vom Schimpansen abstammt.
-            correct: false
-            info: Das Bild vergleicht Merkmale. Die Reihenfolge der Schädel sagt nichts über Abstammung.
         explanation: "Am Bild lassen sich Merkmale vergleichen: Kiefer, Wulst über den Augen und Größe des Hirnschädels. Die Anordnung zeigt keine Abstammung."
       - type: number
         id: gehirn-zuwachs

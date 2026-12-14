@@ -83,18 +83,18 @@ blocks:
         id: rueckgang
         text: Nach 1962 sinkt in Manchester der Anteil der dunklen Birkenspanner, obwohl sich kein einziger Falter verändert hat. Was erklärt das am besten?
         options:
-          - text: Die dunklen Falter wurden schwächer und starben an der sauberen Luft.
+          - text: Die dunklen Falter wurden schwächer und starben, weil die saubere Luft ihrem Körper schadete.
             correct: false
             info: Saubere Luft schadet den dunklen Faltern nicht. Es hat sich ihre Tarnung verändert.
-          - text: Die Falter haben sich der saubereren Luft angepasst und wurden wieder heller.
-            correct: false
-            info: Ein einzelner Falter ändert seine Farbe nicht. Der Anteil der hellen Form stieg, nicht ihre Farbe.
-          - text: Die Rinden wurden wieder heller, darum fielen dunkle Falter den Vögeln auf und hatten weniger Nachkommen.
+          - text: Die Rinden wurden heller, darum wurden dunkle Tiere öfter gefressen und hatten weniger Junge.
             correct: true
             info: Richtig. Dieselbe Auswahl durch Vögel wirkt nun in die andere Richtung.
-          - text: Vögel fressen lieber dunkle Falter, weil sie besser schmecken.
+          - text: Eine Mutation machte viele Falter wieder hell, weil die Luft nicht mehr voller Ruß war.
             correct: false
-            info: Dafür gibt es keinen Beleg. Vögel fressen, was sie sehen, und das hängt vom Untergrund ab.
+            info: Mutationen entstehen zufällig und nicht, weil sich die Umwelt ändert. Die helle Form war in der Population ohnehin noch da.
+          - text: Helle Falter waren von Natur aus stärker und haben die dunklen im Kampf verdrängt.
+            correct: false
+            info: Falter kämpfen nicht um ihre Farbe. Entscheidend ist, welche Farbe die Vögel besser sehen.
         explanation: Wenn der Untergrund sich ändert, ändert sich, welche Farbe auffällt. Der Anteil verschiebt sich über Generationen.
       - type: single-choice
         id: zahlen-deuten
@@ -108,56 +108,58 @@ blocks:
               - ["hell", "62 von 100 übrig", "38 von 100 übrig"]
               - ["dunkel", "31 von 100 übrig", "59 von 100 übrig"]
         options:
-          - text: Helle Falter sind besser angepasst als dunkle, weil auf beiden Rinden gleich viele überleben.
+          - text: Helle Falter sind besser angepasst als dunkle, denn auf heller Rinde überleben mehr von ihnen.
             correct: false
             info: Auf der dunklen Rinde überleben mehr dunkle Falter. Eine Farbe ist nicht überall besser.
-          - text: Auf heller Rinde überleben die hellen öfter, auf dunkler Rinde die dunklen. Der Vorteil hängt vom Untergrund ab.
-            correct: true
-            info: "Richtig. Das passt zur Tarnung: Die Farbe, die zum Untergrund passt, schützt besser."
-          - text: Die Vögel mögen dunkle Falter lieber, deshalb sind auf hellen Rinden weniger übrig.
+          - text: Vögel mögen dunkle Falter lieber, darum sind auf heller Rinde weniger von ihnen übrig.
             correct: false
             info: Auf der dunklen Rinde sind es die hellen Falter, die öfter fehlen. Vögel fressen, was sie sehen.
-          - text: Die Falter haben im Versuch ihre Farbe an die Rinde angepasst.
+          - text: Dunkle Falter sind überlegen, denn auf dunkler Rinde überleben sie am häufigsten.
             correct: false
-            info: Im Versuch ändert kein Falter seine Farbe. Es überleben nur unterschiedlich viele.
+            info: Die Zahl 59 ist die größte Zahl der Tabelle, aber sie gilt nur für die dunkle Rinde. Auf heller Rinde überleben die hellen öfter.
+          - text: Wessen Farbe zur Rinde passt, überlebt öfter. Der Vorteil hängt vom Untergrund ab.
+            correct: true
+            info: "Richtig. Das passt zur Tarnung: Die Farbe, die zum Untergrund passt, schützt besser."
         explanation: Auf jeder Rinde überleben mehr Falter, deren Farbe zum Untergrund passt. Eine Farbe ist nur in einer bestimmten Umwelt ein Vorteil.
       - type: number
         id: anteil-dunkel
-        text: Auf heller Rinde wurden je 100 helle und 100 dunkle Falter ausgesetzt. Wie viel Prozent aller übrig gebliebenen Falter sind dunkel? Auf ganze Prozent gerundet.
+        text: In einem zweiten Versuch wurden auf heller Rinde 100 helle und 50 dunkle Falter ausgesetzt. Wie viel Prozent aller übrig gebliebenen Falter sind dunkel? Auf ganze Prozent gerundet.
         material:
           - type: table
             caption: Zahlenbeispiel, erfunden nach dem Muster solcher Versuche
             header: [Rinde, Helle Falter, Dunkle Falter]
             rowHeaders: true
             rows:
-              - ["hell", "62 von 100 übrig", "38 von 100 übrig"]
-        answer: 38
+              - ["hell", "62 von 100 übrig", "19 von 50 übrig"]
+        answer: 23
         tolerance: 1
         unit: "%"
         mistakes:
-          - answer: 62
-            message: "62 % ist der Anteil der hellen Falter an den Übriggebliebenen. Gefragt sind die dunklen."
+          - answer: 38
+            message: "38 % der ausgesetzten dunklen Falter blieben übrig. Das ist ihre Überlebensrate. Gefragt ist ihr Anteil an allen Übriggebliebenen."
           - answer: 50
-            message: "50 % war der Anteil zu Beginn. Weil auf heller Rinde mehr dunkle Falter gefressen wurden, hat er sich verschoben."
-          - answer: 76
-            message: "Du hast die Zahlen der beiden Formen mit dem falschen Ganzen verglichen. Das Ganze sind alle übrig gebliebenen Falter, hier 100."
-        explanation: Es bleiben 62 helle und 38 dunkle Falter, zusammen 100. Der Anteil der dunklen ist 38 von 100, also 38 %. Zu Beginn waren es 50 %.
+            message: "50 ist die Zahl der ausgesetzten dunklen Falter, keine Prozentzahl. Gefragt ist ihr Anteil an allen Übriggebliebenen."
+          - answer: 19
+            message: "19 ist die Zahl der übrig gebliebenen dunklen Falter, keine Prozentzahl. Setze sie ins Verhältnis zu allen Übriggebliebenen."
+          - answer: 31
+            message: "Du hast die dunklen Falter nur mit den hellen verglichen (19 zu 62). Das Ganze sind alle übrig gebliebenen Falter, hier 81."
+        explanation: Es bleiben 62 helle und 19 dunkle Falter, zusammen 81. Der Anteil der dunklen ist 19 von 81, also etwa 23 %. Zu Beginn waren es 50 von 150, also 33 %.
       - type: single-choice
         id: heft-fehler
         text: In Karims Heft steht, die Birkenspanner seien dunkel geworden, weil der Ruß ihre Flügel geschwärzt habe und sie diese Farbe weitergegeben hätten. Was stimmt daran nicht?
         options:
-          - text: Ruß kann Falter gar nicht schwärzen, weil Falter nur nachts fliegen.
-            correct: false
-            info: Es geht nicht darum, ob Ruß an Flügeln haftet, sondern darum, dass erworbene Veränderungen nicht vererbt werden.
-          - text: Eine Veränderung durch Ruß wird nicht vererbt. Die dunkle Form war in der Population schon da und wurde häufiger, weil sie auf rußiger Rinde besser getarnt war.
+          - text: Erworbenes wird nicht vererbt. Die dunkle Form gab es schon, sie wurde häufiger, weil sie getarnt war.
             correct: true
             info: Richtig. Selektion macht keine neuen Merkmale, sie sortiert vorhandene.
-          - text: Es gab nie dunkle Birkenspanner, bis die Fabriken kamen.
+          - text: Ruß kann Falter gar nicht schwärzen, weil Falter nur nachts fliegen und der Ruß sie dann nicht erreicht.
             correct: false
-            info: Dunkle Falter gab es schon vor der Industrie, aber nur wenige.
-          - text: Die Vögel haben die hellen Falter entfernt, weil sie das so wollten.
+            info: Es geht nicht darum, ob Ruß an Flügeln haftet, sondern darum, dass erworbene Veränderungen nicht vererbt werden.
+          - text: Die dunkle Form gab es vor den Fabriken nicht, sie entstand erst durch den Ruß in der Luft.
             correct: false
-            info: Vögel haben kein Ziel. Sie fressen, was sie am besten sehen.
+            info: Dunkle Falter gab es schon vor der Industrie, aber nur wenige. Der Ruß hat die Farbe nicht erzeugt.
+          - text: Die dunklen Falter waren stärker als die hellen und haben sich deshalb durchgesetzt.
+            correct: false
+            info: Es geht um Tarnung, nicht um Stärke. Auf rußiger Rinde sahen Vögel die dunklen Falter schlechter.
         explanation: Was ein Lebewesen im Leben erwirbt, steht nicht im Erbgut. Der Anteil einer Form, die schon da ist, ändert sich durch Selektion.
       - type: single-choice
         id: stabschrecke
@@ -166,13 +168,13 @@ blocks:
           - text: Die Vorfahren saßen so lange auf Zweigen, bis ihr Körper die Form eines Zweigs annahm.
             correct: false
             info: Eine Form, die sich im Leben ändert, wird nicht vererbt. Das ist der Gedanke von Lamarck.
-          - text: Unter den Vorfahren gab es unterschiedlich zweigähnliche Tiere. Wer Zweigen ähnlicher war, wurde seltener gefressen und hatte mehr Nachkommen.
-            correct: true
-            info: Richtig. Variation, Auswahl durch Feinde und Vererbung erklären die Angepasstheit ohne Absicht.
           - text: Die Stabschrecke wollte nicht gefressen werden und hat sich deshalb zweigähnlich gemacht.
             correct: false
             info: Kein Tier verändert seinen Körper, weil es etwas will.
-          - text: Die Natur hat die Stabschrecke für das Leben auf Büschen geplant.
+          - text: Manche Vorfahren glichen Zweigen mehr, wurden seltener gefressen und hatten mehr Junge.
+            correct: true
+            info: Richtig. Variation, Auswahl durch Feinde und Vererbung erklären die Angepasstheit ohne Absicht.
+          - text: Die Natur hat die Stabschrecke von Anfang an so geplant, dass sie auf Büschen leben kann.
             correct: false
             info: Selektion hat kein Ziel und keinen Plan. Sie wirkt auf Unterschiede, die schon da sind.
         explanation: Angepasstheiten entstehen durch Variation, natürliche Selektion und Vererbung, nicht durch Wollen oder Plan.

@@ -136,36 +136,36 @@ blocks:
         id: lava-maeuse
         text: Auf einer Insel mit schwarzem Lavagestein stieg der Anteil dunkler Mäuse von 10 % auf 80 %. Greifvögel jagen die Mäuse. Dann bedeckt ein Vulkanausbruch die Insel mit hellem Aschesand. Was erwartest du für die nächsten Generationen?
         options:
-          - text: Die dunklen Mäuse passen sich dem Sand an und werden schon in der nächsten Woche hell.
+          - text: Die dunklen Mäuse färben sich dem Sand an und sind schon nach wenigen Tagen alle hell.
             correct: false
             info: Ein einzelnes Tier verändert sein Fell nicht, weil sich der Boden ändert. Fell gehört zum Erbgut, es ändert sich nur der Anteil in der Population.
-          - text: Der Anteil dunkler Mäuse steigt weiter, weil dunkle Mäuse sich auf der Insel bewährt haben.
+          - text: Der Anteil dunkler Mäuse steigt weiter, weil sich ihr dunkles Fell auf der Insel bewährt hat.
             correct: false
             info: Dunkle Mäuse haben sich nur auf dunklem Gestein bewährt. Auf hellem Sand fallen sie den Greifvögeln auf.
-          - text: Der Anteil dunkler Mäuse sinkt über Generationen, weil sie auf dem hellen Sand öfter gefressen werden.
+          - text: Der Anteil bleibt bei 80 %, denn eine einmal angepasste Population ändert sich nicht mehr.
+            correct: false
+            info: Angepasst ist eine Population immer nur an die Umwelt von heute. Ändert sich der Boden, ändert sich auch, wer überlebt.
+          - text: Helle Tiere sind nun besser getarnt, haben mehr Junge und werden dadurch häufiger.
             correct: true
             info: Richtig. Dieselbe Auswahl wirkt jetzt in die andere Richtung, weil der Boden sich geändert hat. Die helle Fellfarbe war in der Population noch da.
-          - text: Der Anteil bleibt bei 80 %, weil sich das Fell der Mäuse nicht mehr ändern kann.
-            correct: false
-            info: Das Fell einzelner Mäuse ändert sich nie. Aber die Auswahl durch die Greifvögel geht weiter, und der Anteil verschiebt sich.
         explanation: Welche Farbe überlebt, hängt vom Boden ab. Mit hellem Sand werden die hellen Mäuse getarnt, darum haben sie mehr Nachkommen.
       - type: single-choice
         id: fehler-finden
         text: Ida schreibt vier Sätze zu Faltern auf Baumrinde. Welcher enthält den Fehler?
         options:
-          - text: Auf heller Rinde fallen dunkle Falter den Vögeln eher auf.
+          - text: Auf heller Rinde werden alle dunklen Falter gefressen und kein heller.
+            correct: true
+            info: "Das ist der Fehler. Tarnung schützt nur zum Teil: Auch auffällige Falter überleben manchmal, getarnte werden manchmal gefressen. Selektion ändert die Wahrscheinlichkeiten, nicht alles auf einmal."
+          - text: Auf heller Rinde fallen dunkle Falter den Vögeln eher auf als helle.
             correct: false
             info: Das stimmt. Wie gut ein Falter getarnt ist, hängt vom Hintergrund ab.
-          - text: Die Farbe ist erblich, die Nachkommen sehen den Eltern meist ähnlich.
+          - text: Die Farbe ist erblich, darum sehen die Nachkommen den Eltern meist ähnlich.
             correct: false
             info: Das stimmt. Nur was erblich ist, kann sich über Generationen in der Population verschieben.
-          - text: Darum färbte sich jeder helle Falter im Lauf seines Lebens dunkel, und seine Kinder erbten das.
-            correct: true
-            info: Das ist der Fehler. Was ein Falter im Leben an sich ändert, wird nicht vererbt. Der Anteil dunkler Falter steigt, weil sie öfter überleben.
-          - text: Wird der Wald dunkler, steigt mit der Zeit der Anteil dunkler Falter.
+          - text: Ein einzelner Falter ändert seine Farbe nie, nur der Anteil in der Population verschiebt sich.
             correct: false
-            info: Das stimmt. Auf dunkler Rinde sind dunkle Falter besser getarnt und haben mehr Nachkommen.
-        explanation: Kein Falter wird im Leben dunkel und gibt das weiter. Der Anteil verschiebt sich, weil die besser getarnten Falter mehr Nachkommen haben.
+            info: Das stimmt. Was ein Falter im Leben an sich ändert, wird nicht vererbt. Der Anteil verschiebt sich, weil manche Farben öfter überleben.
+        explanation: "Selektion arbeitet mit Wahrscheinlichkeiten: Auffällige Falter werden öfter gefressen, aber nicht alle. Darum verschiebt sich der Anteil erst über viele Generationen."
       - type: number
         id: naechste-generation
         text: "Im Modell mit 30 % und 10 % fressen die Vögel auf hellem Boden von 50 dunklen Käfern 15 und von 50 hellen Käfern 5. Die Überlebenden haben zusammen so viele Nachkommen, dass wieder 100 Käfer leben. Wie viele davon sind im Mittel dunkel? Auf ganze Käfer gerundet."
@@ -184,18 +184,18 @@ blocks:
         id: reiher
         text: Stell dir einen Teich vor, in dem ein Raubfisch nur die größten Fische jagt. Die Körpergröße der Fische ist erblich. Nach 20 Jahren sind die Fische im Durchschnitt kleiner. Wer hat recht?
         options:
-          - text: Ida sagt, es sei Züchtung, weil der Raubfisch die Fische auswählt.
+          - text: Ida sagt, es sei Züchtung, weil der Raubfisch bestimmte Fische gezielt auswählt.
             correct: false
-            info: Bei der Züchtung wählt ein Mensch mit einem Ziel aus. Ein Raubfisch hat kein Ziel, er jagt nur.
-          - text: Lena sagt, es sei Selektion, weil die kleineren Fische öfter übrig bleiben und mehr Nachkommen haben.
+            info: Bei der Züchtung wählt ein Mensch mit einem Ziel aus. Ein Raubfisch hat kein Ziel, er jagt nur, und doch wirkt seine Auswahl.
+          - text: Tarik sagt, es sei Zufall, weil ein Raubfisch kein Ziel hat und deshalb nichts auswählen kann.
+            correct: false
+            info: Auswahl braucht kein Ziel. Hier trifft es vor allem die großen Fische, darum verschiebt sich der Durchschnitt in eine Richtung. Reiner Zufall träfe große und kleine gleich oft.
+          - text: Lena sagt, es sei Selektion, weil kleinere Fische öfter überleben und mehr Junge haben.
             correct: true
             info: Richtig. Die Fische unterscheiden sich in der Größe, die Größe ist erblich, und der Raubfisch wählt aus, ohne ein Ziel zu haben.
-          - text: Karim sagt, jeder Fisch sei kleiner geworden, weil er weniger Platz hatte.
+          - text: Karim sagt, jeder Fisch sei kleiner geworden, weil das Wasser zu wenig Futter bot.
             correct: false
             info: Wer im Leben kleiner bleibt, vererbt das nicht. Es erklärt auch nicht, warum der Durchschnitt über Generationen sinkt.
-          - text: Tarik sagt, die Fische seien kleiner geworden, damit der Raubfisch sie übersieht.
-            correct: false
-            info: Kein Fisch kann kleiner werden, weil er das will. Das ist die Fehlvorstellung, dass Lebewesen etwas wollen.
         explanation: Der Raubfisch wählt aus, ohne Ziel. Die kleineren Fische haben mehr Nachkommen. Das ist Selektion, keine Züchtung.
   - type: section
     id: ausblick

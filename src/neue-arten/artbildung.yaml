@@ -108,50 +108,50 @@ blocks:
         id: bruecke
         text: Im Käfermodell wurde eine Brücke über den Fluss gebaut, und in jeder Generation wechseln einige Käfer das Ufer. Was erwartest du für die Farbanteile auf beiden Seiten im Vergleich zum Modell ohne Brücke?
         options:
-          - text: Die Unterschiede bleiben kleiner, weil durch den Wechsel Erbanlagen von einem Ufer zum anderen gelangen.
-            correct: true
-            info: Richtig. Genfluss gleicht die Anteile aus und wirkt der Trennung entgegen.
-          - text: Die Unterschiede werden größer, weil sich die Käfer besser verteilen.
+          - text: Die Unterschiede werden größer, weil sich die Käfer mit der Brücke besser auf beide Ufer verteilen.
             correct: false
             info: Wechselnde Käfer bringen Erbanlagen mit und gleichen die Anteile aus, sie vergrößern die Unterschiede nicht.
-          - text: Es ändert sich nichts, weil die Vögel auf beiden Seiten dieselben sind.
+          - text: Sie bleiben kleiner, weil wechselnde Käfer Erbanlagen auf das andere Ufer bringen.
+            correct: true
+            info: Richtig. Genfluss gleicht die Anteile aus und wirkt der Trennung entgegen.
+          - text: Es ändert sich nichts, denn die Vögel sind auf beiden Seiten dieselben und jagen gleich.
             correct: false
             info: Die Brücke mischt die Populationen, das ändert die Entwicklung deutlich.
-          - text: Alle Käfer werden hell, weil das Westufer größer ist.
+          - text: Es entstehen schneller zwei Arten, weil sich auf der Brücke verschiedene Käfer begegnen.
             correct: false
-            info: Beide Ufer haben die gleiche Größe. Das Ergebnis hängt von der Auswahl auf dem jeweiligen Boden ab.
+            info: Eine Brücke wirkt der Trennung entgegen. Zwei Arten entstehen, wenn Gruppen getrennt bleiben, nicht durch Begegnung.
         explanation: Genfluss wirkt gegen Isolation. Erst wenn der Austausch fehlt, können sich Teilpopulationen verschieden entwickeln.
       - type: single-choice
         id: finken-deuten
         text: Nach der Dürre von 1977 hatten die Finken-Nachkommen im Mittel einen etwa 3 bis 4 % tieferen Schnabel. Karim sagt, die Vögel hätten ihre Schnäbel angestrengt benutzt und sie so stärker gemacht. Was ist die Erklärung nach dem, was du gelernt hast?
         options:
-          - text: Karim hat recht, denn was man stark benutzt, wird stärker und das wird vererbt.
+          - text: Karim hat recht, denn Körperteile, die man oft benutzt, werden kräftiger und das wird vererbt.
             correct: false
             info: Eine durch Gebrauch erworbene Veränderung wird nicht vererbt.
-          - text: Vögel mit tieferen Schnäbeln überlebten die Dürre öfter und hatten mehr Nachkommen, die den Schnabel erbten. Kein einzelner Vogel hat sich verändert.
-            correct: true
-            info: Richtig. Das ist Selektion. Die Tiefe des Schnabels war in der Population verschieden und erblich.
-          - text: Die Finken haben beschlossen, größere Schnäbel zu entwickeln.
+          - text: Die Finken wollten überleben und haben ihre Schnäbel deshalb gezielt größer wachsen lassen.
             correct: false
             info: Kein Tier kann das beschließen. Variation und Auswahl erklären die Verschiebung.
-          - text: Es kamen tiefere Schnäbel durch eine Mutation während der Dürre zustande, weil die Vögel sie brauchten.
+          - text: Während der Dürre entstanden durch Mutationen tiefere Schnäbel, weil die Vögel sie brauchten.
             correct: false
             info: Mutationen entstehen zufällig und nicht, weil ein Lebewesen sie braucht.
+          - text: Tiefschnäbler überlebten öfter und vererbten das Merkmal. Kein einzelner Vogel veränderte sich.
+            correct: true
+            info: Richtig. Das ist Selektion. Die Tiefe des Schnabels war in der Population verschieden und erblich.
         explanation: Die Dürre wählte unter vorhandenen Unterschieden aus. Die Überlebenden gaben ihre Schnabeltiefe weiter.
       - type: single-choice
         id: neue-art-pruefen
         text: Zwei Käferpopulationen lebten viele Generationen lang getrennt, die eine hell, die andere dunkel. Dann kommen sie wieder zusammen. Wie prüfst du, ob eine oder zwei Arten vorliegen?
         options:
-          - text: Ich sehe, ob sie unterschiedlich aussehen. Dann sind es zwei Arten.
+          - text: Ich prüfe, ob sie sich in der Natur mischen und fruchtbare Nachkommen haben.
+            correct: true
+            info: Richtig. Das ist der biologische Artbegriff. Mischen sie sich fruchtbar, sind es noch eine Art. Nur wenn nicht mehr, sind es zwei.
+          - text: Ich vergleiche Farbe und Körperbau. Unterscheiden sie sich deutlich, sind es zwei Arten.
             correct: false
             info: Aussehen entscheidet nicht. Rassen einer Art sehen sehr verschieden aus.
-          - text: Ich beobachte, ob sie sich in der Natur paaren und ob die Nachkommen fruchtbar sind. Mischen sie sich fruchtbar, sind es noch eine Art.
-            correct: true
-            info: Richtig. Das ist der biologische Artbegriff. Nur wenn sie sich nicht mehr fruchtbar mischen, sind es zwei Arten.
           - text: Ich zähle, wie viele Jahre sie getrennt waren. Nach 1000 Jahren sind es zwei Arten.
             correct: false
             info: Es gibt keine feste Zeit. Manche Gruppen brauchen Hunderttausende Jahre, andere nur wenige Hundert.
-          - text: Ich prüfe nur, welcher Boden dunkler ist.
+          - text: Ich prüfe nur, welcher Boden dunkler ist, denn der Boden bestimmt, welche Art entsteht.
             correct: false
             info: Der Boden erklärt die Farbe, sagt aber nichts darüber, ob sie sich fruchtbar mischen.
         explanation: Zwei Arten sind getrennte Fortpflanzungsgemeinschaften. Das prüft man an der Fortpflanzung, nicht am Aussehen.
@@ -159,16 +159,16 @@ blocks:
         id: apfelfliege
         text: Die Apfelfliege legte früher Eier nur an Weißdorn. Seit etwa 160 Jahren, belegt ab 1864, legen in Nordamerika manche Fliegen ihre Eier auch an Äpfeln, die Einwanderer mitbrachten. Die Weibchen suchen die Frucht, an der sie selbst geschlüpft sind, und die Männchen warten dort auf Partner. Welche Aussagen sind richtig?
         options:
-          - text: Weil Weibchen und Männchen verschiedener Früchte jeweils bei ihrer Frucht bleiben, tauschen beide Gruppen weniger Erbanlagen aus.
-            correct: true
-            info: Richtig. Das ist ein Anfang von Isolation, auch ohne Fluss oder Gebirge.
           - text: Es gibt schon eine vollständig neue Art, weil Fliegen verschiedene Früchte bevorzugen.
             correct: false
             info: Es sind erste genetische Unterschiede. Der Prozess ist nicht abgeschlossen.
-          - text: Eine Trennung von Fortpflanzungsgemeinschaften kann auch ohne geografische Barriere beginnen.
+          - text: Fliegen, die an verschiedenen Früchten bleiben, tauschen weniger Erbanlagen aus.
+            correct: true
+            info: Richtig. Das ist ein Anfang von Isolation, auch ohne Fluss oder Gebirge.
+          - text: Eine Trennung kann auch beginnen, ohne dass Fluss oder Gebirge dazwischen liegen.
             correct: true
             info: Richtig. Sie kann hier mit der Wahl der Frucht beginnen.
-          - text: Artbildung dauert immer genau 200 Jahre.
+          - text: Artbildung ist nach wenigen hundert Jahren abgeschlossen, das zeigt auch dieses Beispiel.
             correct: false
             info: Es gibt keine feste Dauer. Manche Fälle brauchen viel länger.
         explanation: Die Fliegen zeigen, wie eine Trennung beginnen kann. Ob daraus zwei Arten werden, lässt sich erst später sagen.

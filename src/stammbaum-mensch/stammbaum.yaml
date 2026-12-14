@@ -122,35 +122,35 @@ blocks:
         id: lesen-baum
         text: Im Stammbaum der Wirbeltiere von oben stehen die Gruppen Fische, Lurche, Säugetiere, Kriechtiere und Vögel. Tarik sagt, die Vögel seien am weitesten entwickelt, weil sie ganz unten stehen. Was stimmt?
         options:
-          - text: Die Reihenfolge der Spitzen sagt nichts über Rang, weil Äste vertauscht werden dürfen. Verwandtschaft liest man an den Knoten ab.
+          - text: "Ein Stammbaum ist keine Leiter: Die Lage der Spitzen sagt nichts über den Rang."
             correct: true
-            info: Richtig. Alle heutigen Gruppen hatten seit ihrer Verzweigung gleich viel Zeit. Ein Stammbaum ist keine Leiter.
+            info: Richtig. Alle heutigen Gruppen hatten seit ihrer Verzweigung gleich viel Zeit. Verwandtschaft liest man an den Knoten ab.
           - text: Tarik hat recht, denn die Vögel sind zuletzt entstanden und deshalb höher entwickelt.
             correct: false
             info: Später abgespalten heißt nicht höher entwickelt. Auch die Fische haben sich seitdem weiterentwickelt.
-          - text: Die Fische sind die Vorfahren aller anderen Gruppen im Baum.
+          - text: Die Fische stehen ganz oben, darum sind sie die Vorfahren aller anderen Gruppen.
             correct: false
             info: Heutige Fische sind eine Spitze des Baums, kein Vorfahr. Die gemeinsamen Vorfahren sind die Knoten.
-          - text: Ein Stammbaum zeigt die Größe der Tiere von klein nach groß.
+          - text: "Die Reihenfolge zeigt das Alter der Gruppen: Wer ganz oben steht, ist die älteste."
             correct: false
-            info: Die Größe wird nicht dargestellt. Der Baum zeigt Verzweigungen in der Zeit.
+            info: Alle heutigen Gruppen sind gleich lang eine eigene Linie. Die Reihenfolge der Spitzen ist beliebig, Äste dürfen vertauscht werden.
         explanation: Verwandtschaft steht an den Knoten. Die Reihenfolge der Spitzen spielt keine Rolle.
       - type: multiple-choice
         id: homolog-analog
-        text: Welche Paare sind homolog? Du erkennst sie daran, dass der Bau denselben Ursprung hat, auch wenn die Aufgabe verschieden ist.
+        text: Welche Paare sind homolog?
         options:
-          - text: der Arm eines Menschen und der Flügel einer Fledermaus
-            correct: true
-            info: Richtig. Beide haben Oberarmknochen, Unterarmknochen und Fingerknochen.
           - text: der Flügel eines Vogels und der Flügel eines Schmetterlings
             correct: false
             info: Beide dienen dem Fliegen, haben aber einen ganz anderen Bau und Ursprung. Das ist eine Analogie.
-          - text: die Brustflosse eines Delfins und das Vorderbein eines Hundes
+          - text: der Arm eines Menschen und der Flügel einer Fledermaus
             correct: true
-            info: Richtig. Beide Säugetiere haben dieselben Knochen. Der Delfin nutzt sie zum Schwimmen, der Hund zum Laufen.
+            info: Richtig. Beide haben Oberarmknochen, Unterarmknochen und Fingerknochen.
           - text: die Rückenflosse eines Hais und die Rückenflosse eines Delfins
             correct: false
             info: Beide dienen der Stabilität im Wasser, aber die Delfinflosse hat keine Knochen, die Haiflosse Knorpelstrahlen. Der Ursprung ist verschieden, das ist eine Analogie.
+          - text: die Brustflosse eines Delfins und das Vorderbein eines Hundes
+            correct: true
+            info: Richtig. Beide Säugetiere haben dieselben Knochen. Der Delfin nutzt sie zum Schwimmen, der Hund zum Laufen.
         explanation: Homolog sind Organe mit gleichem Ursprung. Ähnliche Aufgabe bei verschiedenem Ursprung ist Analogie.
       - type: single-choice
         id: gegenwart-vorfahr
@@ -159,15 +159,15 @@ blocks:
           - text: Das stimmt, weil Moose einfacher gebaut sind und deshalb früher auftraten.
             correct: false
             info: Einfacher gebaut heißt nicht früher. Beide Linien hatten seit ihrer Verzweigung gleich viel Zeit zur Entwicklung.
-          - text: Das stimmt nicht. Heutige Moose sind eine Spitze, der gemeinsame Vorfahr liegt am Knoten, an dem sich beide Linien trennten.
-            correct: true
-            info: Richtig. Moose und Blütenpflanzen sind Verwandte mit einem gemeinsamen Vorfahren, keine Vorfahren voneinander.
           - text: Das stimmt nicht, weil Moose und Blütenpflanzen gar nicht verwandt sind.
             correct: false
             info: Alle Landpflanzen gehen auf einen gemeinsamen Vorfahren zurück. Sie sind also verwandt.
-          - text: Das lässt sich nicht beurteilen, weil man die Größe der Pflanzen nicht kennt.
+          - text: Das stimmt, denn Moose sitzen am Rand und liegen darum näher an der Wurzel.
             correct: false
-            info: Die Größe spielt für die Verwandtschaft keine Rolle. Wichtig ist, wo der gemeinsame Knoten liegt.
+            info: Die Lage am Rand der Zeichnung sagt nichts über das Alter. Äste dürfen vertauscht werden, die Vorfahren liegen an den Knoten.
+          - text: "Das stimmt nicht: Heutige Moose sind Spitzen. Vorfahren liegen an den Knoten."
+            correct: true
+            info: Richtig. Moose und Blütenpflanzen sind Verwandte mit einem gemeinsamen Vorfahren, keine Vorfahren voneinander.
         explanation: Heutige Gruppen sind Spitzen des Baums. Gemeinsame Vorfahren sind die Knoten, an denen sich die Linien trennten.
   - type: section
     id: ausblick

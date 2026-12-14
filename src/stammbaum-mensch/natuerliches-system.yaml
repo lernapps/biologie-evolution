@@ -92,10 +92,10 @@ blocks:
           - text: Tarik hat recht, denn Aussehen und Lebensweise zeigen die Verwandtschaft am besten.
             correct: false
             info: Aussehen und Lebensweise können täuschen. Das System ordnet nach gemeinsamen Vorfahren.
-          - text: Der Fuchs steht mit dem Wolf in einer Familie und ist ihm näher verwandt. Die Katze teilt mit ihnen nur die Ordnung.
+          - text: Wolf und Fuchs teilen eine Familie, die Katze gehört nur zur selben Ordnung.
             correct: true
             info: Richtig. Wolf und Fuchs teilen mehr Stufen, ihr gemeinsamer Vorfahr liegt näher an der Gegenwart.
-          - text: Alle drei sind gleich eng verwandt, weil sie Raubtiere sind.
+          - text: Alle drei sind gleich eng verwandt, denn alle drei gehören zu den Raubtieren.
             correct: false
             info: Raubtiere ist die Ordnung, die alle drei teilen. Wolf und Fuchs teilen darüber hinaus die Familie.
           - text: Verwandtschaft lässt sich mit dem System nicht ablesen, es dient nur dem Benennen.
@@ -104,35 +104,35 @@ blocks:
         explanation: Wer mehr Stufen teilt, ist näher verwandt. Wolf und Fuchs teilen eine Familie, die Katze nur die Ordnung.
       - type: single-choice
         id: gattung
-        text: Welche zwei Tiere gehören sicher in dieselbe Gattung?
+        text: Der Goldschakal heißt Canis aureus, der Wolf Canis lupus. Was folgt daraus für ihre Stellung im System?
         options:
-          - text: Löwe (Panthera leo) und Tiger (Panthera tigris)
+          - text: Beide sind dieselbe Art, nur mit verschiedenen Namen, denn beide tragen den Namen Canis.
+            correct: false
+            info: Eine Art hat einen eigenen zweiten Namen. Wolf und Goldschakal sind zwei Arten, die zu einer Gattung gehören.
+          - text: Sie gehören in dieselbe Familie, aber in verschiedene Gattungen, weil ihre zweiten Namen verschieden sind.
+            correct: false
+            info: Der erste Name nennt die Gattung. Ist er gleich, ist die Gattung gleich. Der zweite Name trennt nur die Arten.
+          - text: Sie gehören zur selben Gattung. Damit gehören sie auch in dieselbe Familie und Ordnung.
             correct: true
-            info: Richtig. Der erste Name, der Gattungsname, ist gleich. Er bedeutet dieselbe Gattung, auch wenn die Arten verschieden sind.
-          - text: Wolf (Canis lupus) und Rotfuchs (Vulpes vulpes)
+            info: Richtig. Der erste Name ist der Gattungsname. Jede Gattung steckt in einer Familie, diese in einer Ordnung.
+          - text: Sie sind nur entfernt verwandt, weil sich ihre Artnamen unterscheiden und Arten getrennte Gruppen sind.
             correct: false
-            info: Die Gattungsnamen Canis und Vulpes sind verschieden. Sie teilen die Familie, nicht die Gattung.
-          - text: Rotfuchs (Vulpes vulpes) und Hauskatze (Felis catus)
-            correct: false
-            info: Beide haben verschiedene Gattungsnamen und gehören nicht einmal zur selben Familie.
-          - text: Hauskatze (Felis catus) und Wolf (Canis lupus)
-            correct: false
-            info: Verschiedene Gattungsnamen, und auch verschiedene Familien.
-        explanation: Der erste Teil des wissenschaftlichen Namens ist die Gattung. Gleicher Gattungsname heißt gleiche Gattung.
+            info: Zwei Arten derselben Gattung sind eng verwandt. Je mehr Stufen zwei Lebewesen teilen, desto näher sind sie verwandt.
+        explanation: Der erste Teil des wissenschaftlichen Namens ist die Gattung. Wer die Gattung teilt, teilt auch alle größeren Gruppen.
       - type: single-choice
         id: wal-system
         text: Ein Wal lebt im Wasser, hat eine Flosse und eine stromlinienförmige Gestalt wie ein Hai. Trotzdem steht er im System bei den Säugetieren. Warum?
         options:
-          - text: Weil Wale an Land geboren werden und später ins Wasser wechseln.
-            correct: false
-            info: Wale leben ihr ganzes Leben im Wasser, auch bei der Geburt.
-          - text: Weil das System nach der Lebensweise ordnet und Säugetiere im Wasser vorkommen.
-            correct: false
-            info: Das System ordnet nicht nach der Lebensweise, sondern nach Verwandtschaft.
-          - text: Die Stromlinienform ist eine Analogie. Lungen, Milchdrüsen und der Knochenbau der Flosse sind homolog zu denen anderer Säugetiere.
+          - text: Die Form ist nur ähnlich. Lungen, Milchdrüsen und Flossenknochen sind homolog zu Säugetieren.
             correct: true
             info: Richtig. Homologe Merkmale zeigen den gemeinsamen Vorfahren, ähnliche Formen durch gleiche Umwelt täuschen.
-          - text: Weil die Wissenschaft Wale aus Gewohnheit so einordnet, obwohl sie Fischen ähneln.
+          - text: Weil Wale an Land geboren werden, später ins Wasser wechseln und dort wie Fische leben.
+            correct: false
+            info: Wale leben ihr ganzes Leben im Wasser, auch bei der Geburt.
+          - text: Weil das System nach der Lebensweise ordnet und es auch Säugetiere im Wasser gibt.
+            correct: false
+            info: Das System ordnet nicht nach der Lebensweise, sondern nach Verwandtschaft.
+          - text: Weil man Wale aus alter Gewohnheit so einordnet, obwohl sie eigentlich Fischen ähneln.
             correct: false
             info: Die Einordnung beruht auf Merkmalen, die gemeinsamen Ursprung zeigen.
         explanation: Das System ordnet nach homologen Merkmalen. Äußere Ähnlichkeit durch gleiche Umwelt zählt nicht.

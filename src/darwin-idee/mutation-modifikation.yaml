@@ -84,21 +84,21 @@ blocks:
     blocks:
       - type: multiple-choice
         id: mutationen-finden
-        text: Welche Fälle sind Mutationen? Du erkennst sie daran, dass sich das Erbgut verändert und die Veränderung weitergegeben wird.
+        text: Welche Fälle sind Mutationen?
         options:
-          - text: In einer Familie dunkler Mäuse, in der es nie weiße gab, wird ein weißes Junges geboren, und auch seine Jungen sind weiß.
-            correct: true
-            info: Richtig. Eine Veränderung im Erbgut, die an die nächste Generation weitergegeben wird, ist eine Mutation.
-          - text: Eine Bergpflanze bleibt klein, ihre Samen wachsen im Tal zu großen Pflanzen.
+          - text: Ein Hund wird bei reichlich Futter größer und schwerer als sein Bruder, der wenig bekam.
             correct: false
-            info: Hier bleibt das Erbgut gleich. Das ist eine Modifikation durch die Umwelt.
-          - text: Eine Läuferin trainiert und bekommt kräftige Beinmuskeln. Ihre Tochter hat normale Muskeln.
-            correct: false
-            info: Training verändert den Körper, nicht das Erbgut. Das Kind erbt die Muskeln nicht.
-          - text: In einer Käferpopulation erscheint plötzlich ein grüner Käfer, und seine Nachkommen sind auch grün.
+            info: Das Futter verändert den Körper, nicht die DNA. Das ist eine Modifikation durch die Umwelt.
+          - text: Eine Mäusezucht war viele Generationen lang grau. Nun kommt ein gelbes Junges zur Welt, obwohl alle gleich gehalten wurden.
             correct: true
-            info: Richtig. Eine neue Farbe, die auch die Nachkommen haben, entstand durch eine Veränderung im Erbgut.
-        explanation: Eine Mutation verändert das Erbgut und kann weitergegeben werden. Was die Umwelt ändert, wird nicht vererbt.
+            info: "Richtig. Gleiche Haltung, aber ein neues Merkmal in einer lange gleichen Linie: Das spricht für eine Veränderung im Erbgut."
+          - text: Unter vielen gleich gepflegten Weizenpflanzen wächst eine mit kurzem Halm, die auch bei bester Düngung kurz bleibt.
+            correct: true
+            info: Richtig. Bei gleicher Pflege und Düngung liegt die Ursache im Erbgut und nicht in der Umwelt.
+          - text: Eine Läuferin trainiert mehrere Jahre lang und hat danach deutlich kräftigere Beinmuskeln als vorher.
+            correct: false
+            info: Training verändert den Körper, nicht das Erbgut. Das ist eine Modifikation.
+        explanation: Eine Mutation verändert das Erbgut. Ändert sich ein Merkmal bei gleicher Umwelt, liegt die Ursache im Erbgut. Was die Umwelt ändert, wird nicht vererbt.
       - type: single-choice
         id: ableger
         text: Von einer Erdbeerpflanze werden zwei Ableger mit demselben Erbgut abgetrennt, einer im Schatten, einer in der Sonne. Der Schattenableger hat große, dünne Blätter, der Sonnenableger kleinere, dickere. Dann wird der Schattenableger in die Sonne gesetzt. Was erwartest du?
@@ -106,30 +106,30 @@ blocks:
           - text: Seine neuen Blätter bleiben groß und dünn, weil die Pflanze das von ihren Eltern geerbt hat.
             correct: false
             info: Die Blätter wurden durch den Schatten geformt, nicht durch das Erbgut. Das Erbgut ist ja dasselbe.
-          - text: Seine neuen Blätter werden kleiner und dicker wie beim Sonnenableger, weil das Erbgut gleich ist und die Umwelt das Merkmal prägt.
-            correct: true
-            info: Richtig. Beide Pflanzen haben dasselbe Erbgut. Der Unterschied ist eine Modifikation.
-          - text: Die Pflanze stirbt, weil sich ihr Erbgut an die Sonne anpassen muss.
+          - text: Die Pflanze geht ein, weil sich ihr Erbgut nicht so schnell an die Sonne anpassen kann.
             correct: false
             info: Das Erbgut passt sich nicht an. Die Reaktionsnorm der Pflanze erlaubt beide Blattformen.
-          - text: Die Pflanze bekommt eine Mutation, weil sich ihre Umwelt geändert hat.
+          - text: Die Pflanze bildet in der Sonne eine passende Mutation und hat darum neue Blätter.
             correct: false
             info: Mutationen entstehen nicht, weil das Lebewesen sie braucht. Eine neue Umwelt löst keine passende Mutation aus.
+          - text: Die neuen Blätter werden kleiner und dicker, denn dasselbe Erbgut reagiert auf die Sonne.
+            correct: true
+            info: Richtig. Beide Pflanzen haben dasselbe Erbgut. Der Unterschied ist eine Modifikation.
         explanation: Das Erbgut legt fest, wie weit ein Merkmal sich ändern kann. In der Sonne bildet die Pflanze andere Blätter als im Schatten.
       - type: single-choice
         id: mutation-urteil
-        text: Ida behauptet, Mutationen seien immer schädlich. Karim sagt, sie träten auf, wenn ein Tier etwas Neues braucht. Welche Aussage über Mutationen stimmt?
+        text: Welche Aussage über Mutationen stimmt?
         options:
-          - text: Sie sind zufällig. Ob sie nützen, schaden oder nichts ausmachen, hängt von der Umwelt ab.
+          - text: Jede Mutation geht auf die Kinder über, denn alles, was im Erbgut steht, wird vererbt.
+            correct: false
+            info: Vererbt wird eine Mutation nur, wenn sie in einer Keimzelle liegt. Eine Mutation in einer Hautzelle bleibt beim Menschen, bei dem sie entstand.
+          - text: Sie entstehen zufällig. Ob sie nützen, schaden oder nichts ausmachen, hängt von der Umwelt ab.
             correct: true
             info: Richtig. Die dunkle Form des Birkenspanners nützte auf rußiger Rinde und schadete auf heller Rinde.
-          - text: Sie entstehen, damit sich das Lebewesen besser an die Umwelt anpassen kann.
-            correct: false
-            info: Mutationen haben kein Ziel. Sie entstehen zufällig, auch wenn das Lebewesen sie nicht braucht.
-          - text: Sie sind immer schädlich, weil sie die geordnete DNA durcheinanderbringen.
+          - text: Sie sind immer schädlich, weil sie die geordnete Reihenfolge der DNA durcheinanderbringen.
             correct: false
             info: Viele Mutationen bleiben ohne Folgen, manche schaden, manche nützen je nach Umwelt.
-          - text: Sie treten nur auf, wenn Strahlung oder Gift auf das Lebewesen wirkt.
+          - text: Sie treten nur auf, wenn Strahlung oder Gift auf das Lebewesen wirkt, sonst bleibt das Erbgut gleich.
             correct: false
             info: Mutationen können auch spontan entstehen, wenn beim Kopieren der DNA ein Fehler passiert.
         explanation: Mutationen sind zufällig und ungerichtet. Die Umwelt entscheidet über ihren Nutzen.
