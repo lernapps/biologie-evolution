@@ -104,7 +104,7 @@ blocks:
           - text: Lena hat nicht recht, denn Löwen und Tiger sehen sehr verschieden aus und leben anders.
             correct: false
             info: Das Aussehen entscheidet nicht. Dackel und Schäferhund sehen sehr verschieden aus und sind trotzdem eine Art.
-          - text: Lena hat recht, denn alle Raubkatzen sind nur Rassen derselben Art, wie bei Hunden.
+          - text: Lena hat recht, denn Raubkatzen sind Rassen derselben Art, wie bei Hunden.
             correct: false
             info: Raubkatzen sind eine Familie mit vielen Arten.
         explanation: Der Artbegriff verlangt, dass Nachkommen meist fruchtbar sind und dass die Gruppen sich in der Natur mischen. Das trifft für Löwe und Tiger nicht zu.
@@ -129,13 +129,13 @@ blocks:
         id: fossil-art
         text: In einem Steinbruch findet man Knochen zweier Tiere, die sich im Körperbau leicht unterscheiden. Eine Forscherin will wissen, ob es zwei Arten waren. Warum hilft der biologische Artbegriff hier wenig?
         options:
-          - text: Weil Knochen verschiedener Tiere immer zu verschiedenen Arten gehören.
+          - text: Weil Knochen verschiedener Tiere zu verschiedenen Arten gehören.
             correct: false
             info: Das stimmt nicht. Tiere derselben Art können im Körperbau etwas verschieden sein.
           - text: Weil sich die Fortpflanzung bei Fossilien nicht mehr prüfen lässt.
             correct: true
             info: Richtig. Der Artbegriff verlangt eine Prüfung der Fortpflanzung. Bei Fossilien bleibt nur der Vergleich der Merkmale.
-          - text: Weil alle Tiere, die zu Fossilien wurden, sich ungeschlechtlich fortgepflanzt haben.
+          - text: Weil Tiere, die zu Fossilien wurden, sich ungeschlechtlich fortgepflanzt haben.
             correct: false
             info: Das ist falsch. Die Fortpflanzung ist am Fossil nur nicht mehr zu beobachten.
           - text: Weil man bei Fossilien nicht herausfinden kann, wie alt sie sind.

@@ -106,21 +106,21 @@ blocks:
     blocks:
       - type: single-choice
         id: muschel-qualle
-        text: In einem Steinbruch findet man tausende Fossilien von Muscheln, aber nur ganz wenige Abdrücke von Quallen. Wie erklärst du das?
+        text: In einem Steinbruch findet man tausende Muschelschalen, aber keinen einzigen Abdruck einer Qualle. Was lässt sich daraus schließen?
         options:
-          - text: Muscheln gab es früher viel häufiger als Quallen, darum blieb von ihnen mehr übrig.
+          - text: Quallen gab es damals noch nicht, sonst wären sie im Gestein zu finden.
             correct: false
-            info: Das wäre möglich, ist hier aber nicht der Grund. Quallen sind heute und früher zahlreich, sie hinterlassen nur selten Spuren.
-          - text: Quallen sind giftig, darum frisst sie kein Tier, und ihr Körper verwest nicht so schnell.
+            info: Das Fehlen im Gestein beweist nicht, dass es sie nicht gab. Quallen bestehen fast nur aus Wasser und hinterlassen kaum Spuren.
+          - text: Quallen lebten in anderen Gewässern, darum liegen ihre Reste in anderen Steinbrüchen.
             correct: false
-            info: Auch giftige Tiere verwesen. Das Fehlen von Hartteilen ist der Grund.
-          - text: Eine Muschelschale ist hart und hält lange, ein Quallenkörper verwest meist rasch.
+            info: Das könnte sein, ist aber nicht der Grund, der hier zwingend ist. Auch im selben Meer findet man kaum Quallen.
+          - text: Das Fehlen beweist nichts. Quallen haben keine Hartteile und zerfallen rasch, darum werden sie kaum Fossilien.
             correct: true
-            info: Richtig. Hartteile bleiben länger erhalten, Weichteile verwesen schnell. Darum ist der Fossilbericht verzerrt.
-          - text: Quallen leben im Meer, und im Wasser können Körper nicht zu Fossilien werden.
+            info: "Richtig. Der Fossilbericht ist verzerrt: Tiere mit Hartteilen bleiben viel häufiger erhalten als Weichtiere."
+          - text: Die Muscheln haben die Quallen verdrängt, darum blieben von ihnen keine Reste.
             correct: false
-            info: Die meisten Fossilien stammen aus ehemaligen Meeren oder Seen. Schlamm am Grund bettet Körper schnell ein.
-        explanation: Hartteile bleiben erhalten, Weichteile fast nie. Darum findet man viel mehr Muscheln als Quallen.
+            info: Verdrängung erklärt nicht, warum Reste fehlen. Auch verdrängte Arten würden Reste hinterlassen, wenn sie Hartteile hätten.
+        explanation: Wer keine Hartteile hat, wird selten Fossil. Aus dem Fehlen eines Fossils folgt nicht, dass es die Art nicht gab.
       - type: number
         id: kohlenstoff
         text: Eine Holzprobe aus einer Höhle enthält nur noch ein Viertel (25 %) des Kohlenstoff-14, das lebendes Holz enthält. Die Halbwertszeit von Kohlenstoff-14 beträgt 5 730 Jahre. Wie alt ist die Probe ungefähr? Auf hundert Jahre genau.
@@ -145,7 +145,7 @@ blocks:
           - text: Die Schicht im weiter entfernten Steinbruch ist deutlich älter als die im anderen.
             correct: false
             info: Die Entfernung sagt nichts über das Alter. Entscheidend ist, wie lange die Art lebte.
-          - text: Man kann nichts sagen, denn Schichten entstehen an jedem Ort verschieden schnell.
+          - text: Man kann nichts sagen, denn Schichten entstehen an verschiedenen Orten verschieden schnell.
             correct: false
             info: Wie dick eine Schicht ist, hängt vom Ort ab. Das Alter lässt sich trotzdem vergleichen, wenn dieselbe kurzlebige, weit verbreitete Art darin steckt.
           - text: Die Ammoniten wanderten später in den zweiten Steinbruch, darum ist dort die Schicht jünger.
@@ -172,7 +172,7 @@ blocks:
           - text: Archaeopteryx konnte nicht fliegen, darum ist er kein Vogel und sagt nichts über Vögel.
             correct: false
             info: Federn und Flügel sind Vogelmerkmale, auch wenn unsicher ist, wie gut er flog. Verwandtschaft zeigt sich an Merkmalen, nicht an der Flugleistung.
-          - text: Archaeopteryx hatte gar keine Federn, sondern nur Schuppen wie ein heutiges Reptil.
+          - text: Archaeopteryx hatte keine Federn, sondern Schuppen wie ein heutiges Reptil.
             correct: false
             info: Neben den Knochen sind Federn im Kalkstein abgedrückt. Das ist ein Kennzeichen der Vögel.
           - text: Vögel stammen nicht von Reptilien ab, sondern von frühen Säugetieren, die fliegen lernten.

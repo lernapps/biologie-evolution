@@ -151,7 +151,7 @@ blocks:
           - text: Erworbenes wird nicht vererbt. Die dunkle Form gab es schon, sie wurde häufiger, weil sie getarnt war.
             correct: true
             info: Richtig. Selektion macht keine neuen Merkmale, sie sortiert vorhandene.
-          - text: Ruß kann Falter gar nicht schwärzen, weil Falter nur nachts fliegen und der Ruß sie dann nicht erreicht.
+          - text: Ruß kann Falter nicht schwärzen, weil Falter nachts fliegen und der Ruß sie dann nicht erreicht.
             correct: false
             info: Es geht nicht darum, ob Ruß an Flügeln haftet, sondern darum, dass erworbene Veränderungen nicht vererbt werden.
           - text: Die dunkle Form gab es vor den Fabriken nicht, sie entstand erst durch den Ruß in der Luft.
@@ -165,9 +165,9 @@ blocks:
         id: stabschrecke
         text: Eine Stabschrecke sieht aus wie ein dünner Zweig und sitzt tagsüber ruhig an Büschen. Wie entstand diese Angepasstheit?
         options:
-          - text: Die Vorfahren saßen so lange auf Zweigen, bis ihr Körper die Form eines Zweigs annahm.
+          - text: Die Stabschrecken wurden zweigähnlich, damit ihre Art nicht ausstirbt.
             correct: false
-            info: Eine Form, die sich im Leben ändert, wird nicht vererbt. Das ist der Gedanke von Lamarck.
+            info: Eine Art hat kein Ziel. Selektion wirkt auf einzelne Tiere, die mehr Nachkommen haben, nicht zum Wohl der Art.
           - text: Die Stabschrecke wollte nicht gefressen werden und hat sich deshalb zweigähnlich gemacht.
             correct: false
             info: Kein Tier verändert seinen Körper, weil es etwas will.

@@ -88,7 +88,7 @@ blocks:
             alt: Schwarz-weiß-Foto von Charles Darwin als Mann mittleren Alters mit hoher Stirn und Koteletten. Er sitzt und blickt zur Seite.
             caption: Charles Darwin (1809 bis 1882), Foto, vermutlich von 1854.
             source: "Wikimedia Commons, Charles Darwin seated crop (Ausschnitt verkleinert), https://commons.wikimedia.org/wiki/File:Charles_Darwin_seated_crop.jpg"
-            author: Henry Maull (Maull & Polyblank)
+            author: Maull & Fox (Henry Maull und John Fox)
             licence: gemeinfrei
       - type: section
         id: tarnung
@@ -136,9 +136,9 @@ blocks:
         id: lava-maeuse
         text: Auf einer Insel mit schwarzem Lavagestein stieg der Anteil dunkler Mäuse von 10 % auf 80 %. Greifvögel jagen die Mäuse. Dann bedeckt ein Vulkanausbruch die Insel mit hellem Aschesand. Was erwartest du für die nächsten Generationen?
         options:
-          - text: Die dunklen Mäuse färben sich dem Sand an und sind schon nach wenigen Tagen alle hell.
+          - text: Die Greifvögel suchen sich nun andere Beute, darum ändert sich bei den Mäusen nichts.
             correct: false
-            info: Ein einzelnes Tier verändert sein Fell nicht, weil sich der Boden ändert. Fell gehört zum Erbgut, es ändert sich nur der Anteil in der Population.
+            info: Auf hellem Sand sehen die Greifvögel dunkle Mäuse besser. Sie fressen dann mehr dunkle, und der Anteil ändert sich.
           - text: Der Anteil dunkler Mäuse steigt weiter, weil sich ihr dunkles Fell auf der Insel bewährt hat.
             correct: false
             info: Dunkle Mäuse haben sich nur auf dunklem Gestein bewährt. Auf hellem Sand fallen sie den Greifvögeln auf.
@@ -193,7 +193,7 @@ blocks:
           - text: Lena sagt, es sei Selektion, weil kleinere Fische öfter überleben und mehr Junge haben.
             correct: true
             info: Richtig. Die Fische unterscheiden sich in der Größe, die Größe ist erblich, und der Raubfisch wählt aus, ohne ein Ziel zu haben.
-          - text: Karim sagt, jeder Fisch sei kleiner geworden, weil das Wasser zu wenig Futter bot.
+          - text: Karim sagt, die Fische seien kleiner geworden, weil das Wasser zu wenig Futter bot.
             correct: false
             info: Wer im Leben kleiner bleibt, vererbt das nicht. Es erklärt auch nicht, warum der Durchschnitt über Generationen sinkt.
         explanation: Der Raubfisch wählt aus, ohne Ziel. Die kleineren Fische haben mehr Nachkommen. Das ist Selektion, keine Züchtung.

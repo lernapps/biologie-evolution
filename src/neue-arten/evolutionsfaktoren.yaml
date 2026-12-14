@@ -141,7 +141,7 @@ blocks:
           - text: Der Zufall verschiebt Anteile bei wenigen Tieren viel stärker als bei vielen.
             correct: true
             info: Richtig. Bei wenigen Tieren verschiebt Zufall die Anteile stark, bei vielen gleicht er sich aus.
-          - text: In kleinen Populationen wirkt die Selektion stärker, weil jedes Tier einzeln ausgewählt wird.
+          - text: In kleinen Populationen wirkt die Selektion stärker, weil Tiere einzeln ausgewählt werden.
             correct: false
             info: Im Modell gibt es keine Selektion. Gezeigt wird die Gendrift.
         explanation: Gendrift wirkt in kleinen Populationen stark, in großen schwach.
@@ -152,10 +152,10 @@ blocks:
           - text: Sobald die Art wieder wächst, kommt die verlorene Variation von selbst zurück.
             correct: false
             info: Variation wächst nicht mit der Zahl der Tiere. Verlorene Varianten kommen nicht zurück, neue entstehen nur durch Mutation.
-          - text: Die Tiere haben sich im Flaschenhals nicht verändert, sie wurden nur weniger.
+          - text: Die Tiere haben sich im Flaschenhals nicht verändert, sie wurden weniger.
             correct: false
             info: Genau der Zufall im Flaschenhals hat die Anteile der Varianten stark verändert.
-          - text: Selektion sorgte dafür, dass im Flaschenhals nur die besten Varianten übrig blieben.
+          - text: Selektion sorgte dafür, dass im Flaschenhals die besten Varianten übrig blieben.
             correct: false
             info: Wer bei so einer Katastrophe überlebt, entscheidet oft der Zufall, nicht die Eignung.
           - text: Wenige Überlebende verloren zufällig Varianten, und neue schafft nur Mutation.
@@ -169,13 +169,13 @@ blocks:
           - text: Ohne Vögel wählt niemand aus, es kann Zufall sein, und ein zweiter Lauf kann anders enden.
             correct: true
             info: Richtig. Erst wenn ein Ergebnis bei vielen Wiederholungen in dieselbe Richtung geht, spricht das für Selektion.
-          - text: Dunkle Käfer sind nie besser angepasst, sie fallen auf jedem Boden stärker auf als helle.
+          - text: Dunkle Käfer sind schlechter angepasst, sie fallen auf dem Boden stärker auf als helle.
             correct: false
             info: Das hängt von der Umwelt ab. Auf dunklem Boden sind sie besser getarnt.
-          - text: Aus einem Modell darf man nie etwas über die Natur schließen, es ist ja nur gerechnet.
+          - text: Aus einem Modell kann man wenig über die Natur schließen, es ist ja gerechnet.
             correct: false
             info: Modelle helfen beim Erklären. Man muss nur wissen, was sie enthalten.
-          - text: Der Anteil kann sich nur durch eine Mutation ändern, darum muss im Modell eine passiert sein.
+          - text: Der Anteil ändert sich durch eine Mutation, darum muss im Modell eine passiert sein.
             correct: false
             info: Im Modell gibt es keine Mutation. Der Anteil ändert sich durch Zufall bei der Fortpflanzung.
         explanation: Ein einzelner Lauf ohne Auswahl zeigt Zufall. Selektion erkennt man daran, dass viele Läufe in dieselbe Richtung gehen.

@@ -95,10 +95,10 @@ blocks:
           - text: Wolf und Fuchs teilen eine Familie, die Katze gehört nur zur selben Ordnung.
             correct: true
             info: Richtig. Wolf und Fuchs teilen mehr Stufen, ihr gemeinsamer Vorfahr liegt näher an der Gegenwart.
-          - text: Alle drei sind gleich eng verwandt, denn alle drei gehören zu den Raubtieren.
+          - text: Die drei sind gleich eng verwandt, denn sie gehören zu den Raubtieren.
             correct: false
             info: Raubtiere ist die Ordnung, die alle drei teilen. Wolf und Fuchs teilen darüber hinaus die Familie.
-          - text: Verwandtschaft lässt sich mit dem System nicht ablesen, es dient nur dem Benennen.
+          - text: Verwandtschaft lässt sich mit dem System nicht ablesen, es dient dem Benennen.
             correct: false
             info: Das natürliche System bildet Verwandtschaft ab. Jede Gruppe entspricht einem Ast im Stammbaum.
         explanation: Wer mehr Stufen teilt, ist näher verwandt. Wolf und Fuchs teilen eine Familie, die Katze nur die Ordnung.
@@ -106,7 +106,7 @@ blocks:
         id: gattung
         text: Der Goldschakal heißt Canis aureus, der Wolf Canis lupus. Was folgt daraus für ihre Stellung im System?
         options:
-          - text: Beide sind dieselbe Art, nur mit verschiedenen Namen, denn beide tragen den Namen Canis.
+          - text: Beide sind dieselbe Art, mit verschiedenen Namen, denn beide tragen den Namen Canis.
             correct: false
             info: Eine Art hat einen eigenen zweiten Namen. Wolf und Goldschakal sind zwei Arten, die zu einer Gattung gehören.
           - text: Sie gehören in dieselbe Familie, aber in verschiedene Gattungen, weil ihre zweiten Namen verschieden sind.
@@ -115,27 +115,27 @@ blocks:
           - text: Sie gehören zur selben Gattung. Damit gehören sie auch in dieselbe Familie und Ordnung.
             correct: true
             info: Richtig. Der erste Name ist der Gattungsname. Jede Gattung steckt in einer Familie, diese in einer Ordnung.
-          - text: Sie sind nur entfernt verwandt, weil sich ihre Artnamen unterscheiden und Arten getrennte Gruppen sind.
+          - text: Sie sind entfernt verwandt, weil sich ihre Artnamen unterscheiden und Arten getrennte Gruppen sind.
             correct: false
             info: Zwei Arten derselben Gattung sind eng verwandt. Je mehr Stufen zwei Lebewesen teilen, desto näher sind sie verwandt.
         explanation: Der erste Teil des wissenschaftlichen Namens ist die Gattung. Wer die Gattung teilt, teilt auch alle größeren Gruppen.
       - type: single-choice
         id: wal-system
-        text: Ein Wal lebt im Wasser, hat eine Flosse und eine stromlinienförmige Gestalt wie ein Hai. Trotzdem steht er im System bei den Säugetieren. Warum?
+        text: "Ein Wal hat eine Stromlinienform, atmet mit Lungen, säugt seine Jungen mit Milchdrüsen und hat in der Flosse Knochen wie in einem Arm. Welche Zuordnung stimmt?"
         options:
-          - text: Die Form täuscht. Lungen, Milchdrüsen und Flossenknochen sind homolog zu Säugetieren.
+          - text: Lunge, Milchdrüsen und Flossenknochen zeigen Verwandtschaft mit Säugetieren. Die Stromlinienform ist eine Anpassung ans Wasser.
             correct: true
-            info: Richtig. Homologe Merkmale zeigen den gemeinsamen Vorfahren, ähnliche Formen durch gleiche Umwelt täuschen.
-          - text: Weil Wale an Land geboren werden, später ins Wasser wechseln und dort wie Fische leben.
+            info: Richtig. Homologe Merkmale zeigen den gemeinsamen Vorfahren, die Form ähnelt Fischen durch gleiche Umwelt.
+          - text: Die Stromlinienform zeigt Verwandtschaft mit Fischen. Lunge und Milchdrüsen sind Anpassungen ans Wasser.
             correct: false
-            info: Wale leben ihr ganzes Leben im Wasser, auch bei der Geburt.
-          - text: Weil das System nach der Lebensweise ordnet und es auch Säugetiere im Wasser gibt.
+            info: Lungen und Milchdrüsen gehören zu den Säugetieren. Die Stromlinienform gleicht nur die Umwelt an.
+          - text: Die Flossenknochen zeigen Verwandtschaft mit Fischen. Die Milchdrüsen sind ein Zufall ohne Bedeutung.
             correct: false
-            info: Das System ordnet nicht nach der Lebensweise, sondern nach Verwandtschaft.
-          - text: Weil man Wale aus alter Gewohnheit so einordnet, obwohl sie eigentlich Fischen ähneln.
+            info: Die Knochen in der Walflosse entsprechen den Armknochen anderer Säugetiere, nicht den Flossenstrahlen der Fische.
+          - text: Alle vier Merkmale sind Anpassungen ans Wasser und sagen nichts über Verwandtschaft.
             correct: false
-            info: Die Einordnung beruht auf Merkmalen, die gemeinsamen Ursprung zeigen.
-        explanation: Das System ordnet nach homologen Merkmalen. Äußere Ähnlichkeit durch gleiche Umwelt zählt nicht.
+            info: Lunge, Milchdrüsen und Flossenknochen sind keine Anpassungen ans Wasser, sie sind von Säugetier-Vorfahren geerbt.
+        explanation: Verwandtschaft zeigen Merkmale mit gemeinsamem Ursprung. Eine ähnliche Form durch gleiche Umwelt täuscht sie nur vor.
   - type: section
     id: ausblick
     title: Wie es weitergeht

@@ -88,7 +88,7 @@ blocks:
 
               Dass Selektion messbar ist, zeigten Forschende auf der Insel Daphne Major. In einer Dürre 1977 starben von etwa 1 200 Mittleren
               Grundfinken über 1 000. Es überlebten vor allem Vögel mit großen Schnäbeln, die auch harte Samen knacken konnten. Die Nachkommen
-              hatten im Mittel einen etwa 3 bis 4 % tieferen Schnabel als die Vögel vor der Dürre (die Schnabeltiefe ist die Höhe des Schnabels am Ansatz). Kein einzelner Vogel hatte seinen Schnabel verändert.
+              hatten im Mittel einen etwas tieferen Schnabel als die Vögel vor der Dürre (die Schnabeltiefe ist die Höhe des Schnabels am Ansatz). Kein einzelner Vogel hatte seinen Schnabel verändert.
       - type: definition
         term: Geografische Isolation
         explanation: Geografische Isolation heißt, dass eine Barriere wie ein Fluss, ein Gebirge oder Meer eine Population in Teile trennt, die keine Erbanlagen mehr austauschen.
@@ -123,7 +123,7 @@ blocks:
         explanation: Genfluss wirkt gegen Isolation. Erst wenn der Austausch fehlt, können sich Teilpopulationen verschieden entwickeln.
       - type: single-choice
         id: finken-deuten
-        text: Nach der Dürre von 1977 hatten die Finken-Nachkommen im Mittel einen etwa 3 bis 4 % tieferen Schnabel. Karim sagt, die Vögel hätten ihre Schnäbel angestrengt benutzt und sie so stärker gemacht. Was ist die Erklärung nach dem, was du gelernt hast?
+        text: Nach der Dürre von 1977 hatten die Finken-Nachkommen im Mittel einen etwas tieferen Schnabel. Karim sagt, die Vögel hätten ihre Schnäbel angestrengt benutzt und sie so stärker gemacht. Was ist die Erklärung nach dem, was du gelernt hast?
         options:
           - text: Karim hat recht, denn Körperteile, die man oft benutzt, werden kräftiger und das wird vererbt.
             correct: false
@@ -151,7 +151,7 @@ blocks:
           - text: Ich zähle, wie viele Jahre sie getrennt waren. Nach 1000 Jahren sind es zwei Arten.
             correct: false
             info: Es gibt keine feste Zeit. Manche Gruppen brauchen Hunderttausende Jahre, andere nur wenige Hundert.
-          - text: Ich prüfe nur, welcher Boden dunkler ist, denn der Boden bestimmt, welche Art entsteht.
+          - text: Ich prüfe, welcher Boden dunkler ist, denn der Boden bestimmt, welche Art entsteht.
             correct: false
             info: Der Boden erklärt die Farbe, sagt aber nichts darüber, ob sie sich fruchtbar mischen.
         explanation: Zwei Arten sind getrennte Fortpflanzungsgemeinschaften. Das prüft man an der Fortpflanzung, nicht am Aussehen.

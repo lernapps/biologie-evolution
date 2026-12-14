@@ -147,7 +147,7 @@ blocks:
           - text: Dass Menschen und Dinosaurier eine Zeit lang gleichzeitig auf der Erde gelebt haben.
             correct: false
             info: Den Homo sapiens gibt es erst seit etwa 300 000 Jahren, also lange nach den Dinosauriern.
-          - text: Dass die Uhr nur die Dinosaurierzeit zeigt, der Mensch kommt auf ihr gar nicht vor.
+          - text: Dass die Uhr die Dinosaurierzeit zeigt und der Mensch auf ihr nicht vorkommt.
             correct: false
             info: Die Uhr zeigt die ganze Erdgeschichte. Der Homo sapiens erscheint um 23:59:54 Uhr.
         explanation: Zeit auf der Uhr ist stark gestaucht. Eine Minute der Uhr steht für etwa 3,2 Millionen Jahre, 20 Minuten also für etwa 66 Millionen Jahre.
@@ -182,7 +182,7 @@ blocks:
         id: fossil-devon
         text: Ein Fossil aus dem Devon hat Schuppen, Kiemen und Flossen mit kräftigen Knochen. Es wurde in Schichten eines flachen Gewässers gefunden. Was schließt du daraus?
         options:
-          - text: Es lebte als reines Landtier, weil Knochen in den Flossen nur zum Laufen dienen.
+          - text: Es lebte als Landtier, weil Knochen in den Flossen zum Laufen dienen.
             correct: false
             info: Kiemen brauchen Wasser. Knochen in den Flossen können auch zum Abstützen im flachen Wasser dienen.
           - text: Es ist der direkte Vorfahr aller heutigen Landwirbeltiere und lief schon an Land.
@@ -191,7 +191,7 @@ blocks:
           - text: Es lebte im Flachwasser und stützte sich mit den Flossen am Grund ab.
             correct: true
             info: Richtig. Kiemen und Schuppen gehören zum Wasser, Knochen in den Flossen tragen Gewicht.
-          - text: Es war ein ganz gewöhnlicher Fisch, denn Knochen in den Flossen haben alle Fische.
+          - text: Es war ein gewöhnlicher Strahlenflosser, denn Schuppen und Kiemen passen zu jedem Fisch.
             correct: false
             info: Die meisten Fische haben Flossen mit dünnen Strahlen. Knochen, die Gewicht tragen, passen zu Tieren auf dem Weg an Land.
         explanation: Bau und Umwelt hängen zusammen. Kiemen verlangen Wasser, tragende Knochen in den Flossen erlauben das Abstützen.
