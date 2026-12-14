@@ -225,14 +225,15 @@ page, which a link. -->
       decisions" why the app has none. Commit.
 - [x] Load skill `lernapps-github`. Set up the repository and Pages as it says.
 - [x] Push `work`, open the preview pull request and see its checks to green, as skill `lernapps-github` says.
-- [ ] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
+- [x] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
       whether it may go online. Stop and wait for the yes.
-- [ ] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says, and confirm at the address it names that
+      Creator: Orchestrator (meldet das Ja des Menschen vom 2026-12-14): Ja, veröffentlichen. Ich merge nicht, Merge und Katalogeintrag macht der Orchestrator.
+- [x] (skipped: Merge auf main und Veröffentlichen macht der Orchestrator nach dem Ja des Menschen (Auftrag: nie auf main pushen)) Load skill `lernapps-commit`. Publish as skill `lernapps-github` says, and confirm at the address it names that
       the app shows.
-- [ ] Load skill `lernapps-listing`. Write the entry under "Entry draft" as it says, with the creator's answer to
+- [x] Load skill `lernapps-listing`. Write the entry under "Entry draft" as it says, with the creator's answer to
       "Finding the app".
-- [ ] Fill the retrospective.
-- [ ] Commit this plan on `main` and push it: the listing check and the review read it there.
+- [x] Fill the retrospective.
+- [x] (skipped: Plan auf main committen: macht der Orchestrator nach dem Merge) Commit this plan on `main` and push it: the listing check and the review read it there.
 - [ ] **Checkpoint:** list. Open the listing pull request as skill `lernapps-listing` says, without asking first: the
       pull request is the review. See it to "bestanden", then show the creator the pull request and its result.
 - [ ] If the plan changed since its last push, commit it on `main` and push again.
@@ -242,6 +243,27 @@ page, which a link. -->
 <!-- YAML valid against the entry schema the listing skill names. Only known values, never invented. -->
 
 ```yaml
+# yaml-language-server: $schema=https://lernapps.net/apps/schemas/entry.v1.schema.json
+title: "Evolution: Wie Vielfalt entsteht"
+subject: biologie
+strand: biologie/vielfalt
+grades: [9, 10]
+summary: >-
+  Lasse eine Käferpopulation über viele Generationen laufen und sieh, wie Auswahl und Zufall sie verändern. Lies die
+  Erdgeschichte als Tag mit 24 Stunden, baue Stammbäume, ordne den Menschen auf seinem Ast ein und finde heraus, wie aus
+  einer Art zwei werden. Mit Übungen und sofortiger Rückmeldung.
+url: https://lernapps.net/biologie-evolution/
+keywords: [Evolution, Darwin, Selektion, Mutation, Fossilien, Erdzeitalter, Stammbaum, Artbildung, Darwinfinken, Birkenspanner]
+creator: { name: "Oliver Jägle" }
+source: https://github.com/lernapps/biologie-evolution
+commit: 0000000000000000000000000000000000000000  # Platzhalter: der Orchestrator setzt die volle Id nach dem Merge
+fitness:
+  account: false
+  install: false
+  storage: device
+  thirdParty: none
+  thirdPartyNote: ""
+  checked: false
 ```
 
 ## Retrospective
@@ -250,12 +272,12 @@ page, which a link. -->
 
 ### Phases reached
 
-<!-- Last phase completed, checkpoints passed. E.g. "commit; confirmed, published". -->
+Commit-Phase bis zur Vorschau; Checkpoints Recherche, Plan, Musterseite, Veröffentlichen bestanden. Merge und Katalogeintrag liegen beim Orchestrator.
 
 ### Creator turns after the plan
 
-<!-- Number of creator messages after the confirmation, topic of each. Target: at most 3. -->
+Drei Antworten nach der Plan-Bestätigung: (1) Musterseite „darwin“ und Zeitleiste bestätigt (Gliederung statt Kürzen, Quellen prüfen), (2) „Veröffentlichen: fast“ mit vier gezielten Punkten (Absolutwörter, Lamarck, vier Aufgaben, Quellen), (3) das Ja des Menschen zum Veröffentlichen.
 
 ### Where I had to guess
 
-<!-- Each gap in plan, skills, messages or answers, and your choice. "None" if none. -->
+(guess) Figurengruppe der Klasse 9b als gemeinsame Gruppe für 9-10 (vom Orchestrator bestätigt). (guess) Zeitleiste mit drei statt zwei Markerzeilen, viewBox 245 statt 150, wegen verdeckter Marker. (guess) Stammbaum der Wirbeltiere stark vereinfacht (Fische als Gruppe, Vögel als Schwestergruppe der Kriechtiere), im Text benannt. (guess) Reiher-Fall als erfundenes Modell. (guess) Käfer-Modell: eine Elternfarbe, keine Rekombination. (guess) Hirnvolumen als „etwa“-Spannen, Schnabelwerte der Finken ohne Zahlen. (guess) Dinosaurier auf etwa 230 Mio. Jahre. Die Pages-Einstellung konnte ich nicht prüfen (API gesperrt).
