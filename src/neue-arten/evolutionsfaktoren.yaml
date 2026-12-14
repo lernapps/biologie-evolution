@@ -158,7 +158,7 @@ blocks:
           - text: Selektion sorgte dafür, dass im Flaschenhals nur die besten Varianten übrig blieben.
             correct: false
             info: Wer bei so einer Katastrophe überlebt, entscheidet oft der Zufall, nicht die Eignung.
-          - text: Bei wenigen Überlebenden gingen Varianten zufällig verloren, nur Mutationen schaffen neue.
+          - text: Wenige Überlebende verloren zufällig Varianten, und neue schafft nur Mutation.
             correct: true
             info: Richtig. Verlorene Varianten kommen durch das Wachsen der Population nicht zurück. Neue entstehen nur durch Mutation.
         explanation: Ein Flaschenhals verkleinert die Variation durch Zufall, und sie wächst nur langsam durch Mutation wieder.

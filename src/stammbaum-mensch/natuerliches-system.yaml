@@ -123,7 +123,7 @@ blocks:
         id: wal-system
         text: Ein Wal lebt im Wasser, hat eine Flosse und eine stromlinienförmige Gestalt wie ein Hai. Trotzdem steht er im System bei den Säugetieren. Warum?
         options:
-          - text: Die Form ist nur ähnlich. Lungen, Milchdrüsen und Flossenknochen sind homolog zu Säugetieren.
+          - text: Die Form täuscht. Lungen, Milchdrüsen und Flossenknochen sind homolog zu Säugetieren.
             correct: true
             info: Richtig. Homologe Merkmale zeigen den gemeinsamen Vorfahren, ähnliche Formen durch gleiche Umwelt täuschen.
           - text: Weil Wale an Land geboren werden, später ins Wasser wechseln und dort wie Fische leben.

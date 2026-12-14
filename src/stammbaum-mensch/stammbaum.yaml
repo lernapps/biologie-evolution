@@ -165,7 +165,7 @@ blocks:
           - text: Das stimmt, denn Moose sitzen am Rand und liegen darum näher an der Wurzel.
             correct: false
             info: Die Lage am Rand der Zeichnung sagt nichts über das Alter. Äste dürfen vertauscht werden, die Vorfahren liegen an den Knoten.
-          - text: "Das stimmt nicht: Heutige Moose sind Spitzen. Vorfahren liegen an den Knoten."
+          - text: "Das stimmt nicht: Moose sind Spitzen, Vorfahren liegen an den Knoten."
             correct: true
             info: Richtig. Moose und Blütenpflanzen sind Verwandte mit einem gemeinsamen Vorfahren, keine Vorfahren voneinander.
         explanation: Heutige Gruppen sind Spitzen des Baums. Gemeinsame Vorfahren sind die Knoten, an denen sich die Linien trennten.

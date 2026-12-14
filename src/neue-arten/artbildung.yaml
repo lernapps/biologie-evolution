@@ -134,7 +134,7 @@ blocks:
           - text: Während der Dürre entstanden durch Mutationen tiefere Schnäbel, weil die Vögel sie brauchten.
             correct: false
             info: Mutationen entstehen zufällig und nicht, weil ein Lebewesen sie braucht.
-          - text: Tiefschnäbler überlebten öfter und vererbten das Merkmal. Kein einzelner Vogel veränderte sich.
+          - text: Tiefschnäbler überlebten öfter und vererbten das Merkmal. Kein Vogel veränderte sich.
             correct: true
             info: Richtig. Das ist Selektion. Die Tiefe des Schnabels war in der Population verschieden und erblich.
         explanation: Die Dürre wählte unter vorhandenen Unterschieden aus. Die Überlebenden gaben ihre Schnabeltiefe weiter.

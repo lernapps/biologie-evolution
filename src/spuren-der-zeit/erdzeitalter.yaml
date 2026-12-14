@@ -141,7 +141,7 @@ blocks:
           - text: Dass sich die Dinosaurier länger gehalten haben, als es auf der Uhr aussieht.
             correct: false
             info: Die Uhr zeigt die Zeit maßstabsgetreu. Dinosaurier ohne Vögel sind vor etwa 66 Millionen Jahren ausgestorben.
-          - text: "Dass der Maßstab stark staucht: Schon eine einzige Minute dort sind Millionen Jahre."
+          - text: "Dass der Maßstab stark staucht: Eine einzige Minute dort sind Millionen Jahre."
             correct: true
             info: Richtig. Die Uhr verkürzt stark. Gut 20 Minuten auf der Uhr sind mehr als 60 Millionen Jahre.
           - text: Dass Menschen und Dinosaurier eine Zeit lang gleichzeitig auf der Erde gelebt haben.

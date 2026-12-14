@@ -86,7 +86,7 @@ blocks:
           - text: Die dunklen Falter wurden schwächer und starben, weil die saubere Luft ihrem Körper schadete.
             correct: false
             info: Saubere Luft schadet den dunklen Faltern nicht. Es hat sich ihre Tarnung verändert.
-          - text: Die Rinden wurden heller, darum wurden dunkle Tiere öfter gefressen und hatten weniger Junge.
+          - text: Die Rinden wurden heller, dunkle Tiere wurden öfter gefressen und hatten weniger Junge.
             correct: true
             info: Richtig. Dieselbe Auswahl durch Vögel wirkt nun in die andere Richtung.
           - text: Eine Mutation machte viele Falter wieder hell, weil die Luft nicht mehr voller Ruß war.
