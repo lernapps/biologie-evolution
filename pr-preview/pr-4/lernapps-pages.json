@@ -1,0 +1,101 @@
+{
+  "format": 1,
+  "strand": "biologie/vielfalt",
+  "recapSkip": true,
+  "pages": [
+    {
+      "path": "darwin-idee/recap/",
+      "title": "Das brauchst du hier",
+      "recap": [
+        "biologie/zuechtung",
+        "biologie/angepasstheit-fortbewegung",
+        "biologie/dna-modell"
+      ]
+    },
+    {
+      "path": "darwin-idee/darwin/",
+      "title": "Variation und Selektion",
+      "competencies": [
+        "evolutionstheorie-darwin"
+      ]
+    },
+    {
+      "path": "darwin-idee/selektion/",
+      "title": "Angepasstheit durch Selektion",
+      "competencies": [
+        "angepasstheit-selektion"
+      ]
+    },
+    {
+      "path": "darwin-idee/mutation-modifikation/",
+      "title": "Mutation und Modifikation",
+      "competencies": [
+        "mutation-und-modifikation"
+      ]
+    },
+    {
+      "path": "spuren-der-zeit/fossilien/",
+      "title": "Fossilien",
+      "competencies": [
+        "fossilien"
+      ]
+    },
+    {
+      "path": "spuren-der-zeit/erdzeitalter/",
+      "title": "Die Erdgeschichte als ein Tag",
+      "competencies": [
+        "erdzeitalter"
+      ]
+    },
+    {
+      "path": "stammbaum-mensch/stammbaum/",
+      "title": "Stammbäume lesen und bauen",
+      "competencies": [
+        "stammbaum"
+      ]
+    },
+    {
+      "path": "stammbaum-mensch/natuerliches-system/",
+      "title": "Das natürliche System",
+      "competencies": [
+        "natuerliches-system"
+      ]
+    },
+    {
+      "path": "stammbaum-mensch/evolution-des-menschen/",
+      "title": "Die Evolution des Menschen",
+      "competencies": [
+        "evolution-des-menschen"
+      ]
+    },
+    {
+      "path": "neue-arten/recap/",
+      "title": "Das brauchst du hier",
+      "recap": [
+        "biologie/meiose",
+        "biologie/fortpflanzung-wirbeltiere"
+      ]
+    },
+    {
+      "path": "neue-arten/artbegriff/",
+      "title": "Was ist eine Art?",
+      "competencies": [
+        "artbegriff"
+      ]
+    },
+    {
+      "path": "neue-arten/evolutionsfaktoren/",
+      "title": "Die Evolutionsfaktoren",
+      "competencies": [
+        "evolutionsfaktoren"
+      ]
+    },
+    {
+      "path": "neue-arten/artbildung/",
+      "title": "Wie aus einer Art zwei werden",
+      "competencies": [
+        "artbildung"
+      ]
+    }
+  ]
+}
